@@ -1,0 +1,11 @@
+# El Congreso nacional en la presidencia de Milei
+
+Recorrido de formación y sanción de cada ley 27739-27842, con documentos originales.
+
+**Sitio:** https://martinparatz.github.io/repositorio-leyes/ (GitHub Pages, carpeta raíz)
+
+| Ley | Ficha | Informe | Interactivo | Datos |
+|---|---|---|---|---|
+| 27742 Bases | [ficha](leyes/27742/ficha.html) | [informe](leyes/27742/informe.html) | [interactivo](leyes/27742/interactivo.html) | [json](leyes/27742/ley.json) |
+
+Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.
