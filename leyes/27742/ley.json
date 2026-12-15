@@ -58,7 +58,7 @@
                         "fecha":  "2024-06-13",
                         "titulo":  "Sesión del Senado (12 y 13 de junio)",
                         "camara":  "Senado",
-                        "detalle":  "La votación en general terminó con 36 votos afirmativos y 36 negativos (empate). Se repitió por reglamento (art. 213 RHSN) con el mismo resultado, 36 votos afirmativos y 36 negativos, y la presidenta del Senado desempató a favor. El texto vuelve a Diputados con cambios.",
+                        "detalle":  "La votación en general terminó con 36 votos afirmativos y 36 negativos (empate). Se repitió por reglamento (art. 213 RHSN) con el mismo resultado, 36 votos afirmativos y 36 negativos, y la presidenta del Senado desempató a favor. El texto vuelve a Diputados con modificaciones.",
                         "codigos":  [
                                         "5.4",
                                         "5.5"
@@ -66,7 +66,7 @@
                     },
                     {
                         "fecha":  "2024-06-27",
-                        "titulo":  "Diputados acepta los cambios: sanción definitiva",
+                        "titulo":  "Diputados acepta las modificaciones: sanción definitiva",
                         "camara":  "Diputados",
                         "detalle":  "Aceptación de las modificaciones del Senado con 147 votos afirmativos, 107 negativos y 2 abstenciones (Orden del Día 156/2024).",
                         "codigos":  [
