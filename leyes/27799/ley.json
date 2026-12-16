@@ -17,7 +17,7 @@
    "fecha": "2025-06-05",
    "titulo": "Ingreso a Diputados",
    "camara": "Diputados",
-   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Francos y los ministros Caputo y Cúneo Libarona) envía el proyecto sobre reformas al procedimiento tributario y al Régimen Penal Tributario y modificación del Código Civil y Comercial (expediente 0003-PE-2025; 45 artículos): actualiza los montos de la Ley 11.683 y del Régimen Penal Tributario, acorta en ciertos casos los plazos de prescripción y crea un régimen de declaración jurada simplificada de Ganancias. Se publica en el Trámite Parlamentario N.º 68 y se gira a Presupuesto y Hacienda y a Legislación Penal.",
+   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Francos y los ministros Caputo y Cúneo Libarona) envía el proyecto sobre reformas al procedimiento tributario y al Régimen Penal Tributario y modificación del Código Civil y Comercial (expediente 0003-PE-2025; 45 artículos): actualiza los montos de la Ley 11.683 y del Régimen Penal Tributario, acorta en ciertos casos los plazos de prescripción y crea un régimen de declaración jurada simplificada de Ganancias. El Mensaje 14/2025 es del 4 de junio. Se publica en el Trámite Parlamentario N.º 68 y se gira a Presupuesto y Hacienda y a Legislación Penal.",
    "codigos": [
     "1.1",
     "1.2",
@@ -29,7 +29,7 @@
    "fecha": "2025-12-16",
    "titulo": "Dictamen de comisión (Orden del Día 3)",
    "camara": "Diputados",
-   "detalle": "Las comisiones de Presupuesto y Hacienda y de Legislación Penal firman un dictamen de mayoría con modificaciones (41 firmas), que agrega al proyecto un párrafo final en el artículo 40 y un artículo nuevo, el 43, de actualización anual de los montos por la UVA; con 46 artículos. Se firman además un dictamen de minoría con modificaciones (28 firmas), que gradúa las multas según el tamaño de la empresa, y otro de minoría, de la diputada Bregman, que aconseja el rechazo.",
+   "detalle": "Las comisiones de Presupuesto y Hacienda y de Legislación Penal firman un dictamen de mayoría con modificaciones (41 firmas), que agrega al proyecto un párrafo final en el artículo 40 y un artículo nuevo, el 43, de actualización anual de los montos por la UVA, y cambia además dos artículos (el 12 y el 35); con 46 artículos. Se firman además un dictamen de minoría con modificaciones (28 firmas), que gradúa las multas según el tamaño de la empresa, y otro de minoría, de la diputada Bregman, que aconseja el rechazo.",
    "codigos": [
     "2.4",
     "3.1"
@@ -204,16 +204,16 @@
   "articulos_dictamen": 46,
   "articulos_media_sancion": 46,
   "articulos_texto_final": 46,
-  "sin_cambios_de_fondo": 44,
-  "ajustes_de_redaccion": 1,
-  "reformulados": 0,
-  "nuevos": 0,
+  "sin_cambios_de_fondo": 40,
+  "ajustes_de_redaccion": 2,
+  "reformulados": 3,
+  "nuevos": 1,
   "eliminados": 0,
   "cambios_en_el_recinto_de_diputados": 1,
   "cambios_en_el_senado": 0
  },
  "principales_cambios": [
-  "El proyecto del Poder Ejecutivo (0003-PE-2025) tenía 45 artículos. El dictamen de mayoría de Diputados (16 de diciembre de 2025) llegó a 46, según su informe, con «ajustes puntuales»: un párrafo final en el artículo 40 (quienes quedan alcanzados por la presunción de exactitud quedan liberados de toda acción civil y por delitos tributarios, aduaneros e infracciones administrativas) y un artículo nuevo, el 43, que actualiza cada año los montos de la ley por la variación de la UVA. Como el PDF del proyecto no está en la carpeta, el cuadro compara el dictamen con la ley.",
+  "El proyecto del Poder Ejecutivo (0003-PE-2025, Mensaje 14/2025) tenía 45 artículos. El dictamen de mayoría de Diputados (16 de diciembre de 2025) llegó a 46 y, según su informe, introdujo «ajustes puntuales»; el cotejo con el proyecto muestra cuatro cambios: un párrafo final nuevo en el artículo 40 (quienes quedan alcanzados por la presunción de exactitud quedan liberados de toda acción civil y por delitos tributarios, aduaneros e infracciones administrativas); un artículo nuevo, el 43, que actualiza cada año los montos de la ley por la variación de la UVA; en el artículo 12, la exclusión de la extinción de la acción penal por conciliación o reparación integral (art. 59, inc. 6, del Código Penal) pasa de alcanzar a todo el Régimen Penal Tributario a regir solo «en los casos del primer párrafo del artículo 16»; y en el artículo 35 (Ley 23.660) el plazo reducido de prescripción baja de cinco a tres años. Los demás artículos son iguales al proyecto, salvo dos ajustes de redacción (arts. 1 y 4: «de pesos» pasa a «pesos»).",
   "En el recinto, el 17 de diciembre de 2025, se modificó un solo artículo: el 43, al que se agregó que no resultan aplicables a esa actualización los artículos 7 y 10 de la ley 23.928, de convertibilidad (a sugerencia, según la miembro informante, del diputado Michel). Los demás cambios del texto de la ley respecto del dictamen son de forma: en el artículo 46 el dictamen decía «Comuníquese al Poder Ejecutivo» y la ley dice «Poder Ejecutivo Nacional».",
   "La ley eleva los montos del Régimen Penal Tributario (por ejemplo, el de la evasión simple, de 1,5 millones a 100 millones de pesos, y el de la evasión agravada, de 15 millones a 1.000 millones) y los de multas y sanciones de la Ley de Procedimiento Tributario 11.683; acorta en ciertos casos los plazos de prescripción de las acciones del fisco y de la seguridad social (modifica las leyes 11.683, 23.660, 23.661 y 14.236 y los artículos 2532 y 2560 del Código Civil y Comercial); regula la extinción de la acción penal por pago; crea un régimen de declaración jurada simplificada del impuesto a las Ganancias, con efecto liberatorio y presunción de exactitud; y ajusta anualmente los montos por la UVA desde el 1 de enero de 2027.",
   "El Senado no cambió el texto de Diputados. Lo aprobó el 26 de diciembre de 2025, a los 9 días de la media sanción, por 43 votos afirmativos contra 26, después de rechazar por 43 a 27 una moción de vuelta a comisión. El miembro informante, senador Pagotto, no aceptó ninguna modificación.",
@@ -231,24 +231,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27799_1.1_HCDN_2025-06-05_proyecto-y-mensaje-14-2025.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El PDF del proyecto 0003-PE-2025 no está en la carpeta (en el Trámite Parlamentario N.º 68 del 05/06/2025). Según el informe del dictamen y la miembro informante, tiene 45 artículos",
+   "nota": "Proyecto del Poder Ejecutivo (45 artículos) con la nota de remisión del 05/06/2025 y el Mensaje 14/2025 (04/06/2025), firmado por Milei, Francos, Caputo y Cúneo Libarona; PDF de la página de Trámite Parlamentario N.º 68 de Diputados (16 páginas)",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27799_1.1_HCDN_2025-06-05_proyecto-y-mensaje-14-2025.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El Mensaje no está en la carpeta; el dictamen lo cita como mensaje 14/25 (no verificado contra el original). Firmantes según la ficha: Milei, Francos, Caputo y Cúneo Libarona. No hay tratado adjunto",
+   "nota": "El Mensaje 14/2025 (04/06/2025) va dentro del mismo PDF del proyecto; la cita «14/25» del dictamen es correcta. No hay tratado adjunto",
    "url": ""
   },
   {
@@ -471,12 +471,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27799_5.3_HSN_2025-12-19_orden-del-dia-701.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 701/2025 del Senado (19/12/2025): el PDF no está en la carpeta",
+   "nota": "Orden del Día 701/2025 (19/12/2025): dictamen de la comisión de Justicia y Asuntos Penales, que aconseja la aprobación; lo firman diez senadores (Pagotto, Bullrich, Guzmán Coraita, Monte de Oca, Arrascaeta, Vischi, Losada, Arce, Espínola y Ávila), con disidencias parciales de Abad y Cristina, y pasa directamente al orden del día (art. 110 del reglamento). Incluye la comunicación de Diputados con el texto sancionado (22 páginas, escaneo)",
    "url": ""
   },
   {
@@ -536,7 +536,7 @@
    "archivo": "27799_6.3_ELAB_2026-12-16_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: dictamen de mayoría de Diputados y texto de la ley, artículo por artículo",
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo, dictamen de mayoría de Diputados y texto de la ley, artículo por artículo",
    "url": ""
   },
   {
