@@ -17,7 +17,7 @@
    "fecha": "2025-12-15",
    "titulo": "Ingreso al Senado (0161-PE-2025)",
    "camara": "Senado",
-   "detalle": "El Poder Ejecutivo (firmado por Javier Milei, Manuel Adorni, Luis Caputo y Diego Santilli, según la ficha de la HCDN) envía el proyecto que modifica la ley 26.639 de presupuestos mínimos de protección de los glaciares y del ambiente periglacial, uno de los temas del temario de sesiones extraordinarias del Decreto 865/2025. Ingresa al Senado el 15 de diciembre de 2025 (Diario de Asuntos Entrados N.º 104) y se gira a las comisiones de Ambiente y Desarrollo Sustentable, y de Minería, Energía y Combustibles.",
+   "detalle": "El Poder Ejecutivo (Mensaje 36/2025, firmado por el presidente Javier Milei, el jefe de Gabinete Manuel Adorni y los ministros Luis Caputo, de Economía, y Diego Santilli, del Interior) envía el proyecto que modifica la ley 26.639 de presupuestos mínimos de protección de los glaciares y del ambiente periglacial, uno de los temas del temario de sesiones extraordinarias del Decreto 865/2025. Ingresa al Senado el 15 de diciembre de 2025 (Diario de Asuntos Entrados N.º 104) y se gira a las comisiones de Ambiente y Desarrollo Sustentable, y de Minería, Energía y Combustibles.",
    "codigos": [
     "1.4",
     "2.1"
@@ -27,7 +27,7 @@
    "fecha": "2025-12-18",
    "titulo": "Dictamen en el Senado (Orden del Día 700)",
    "camara": "Senado",
-   "detalle": "Tras un plenario de ambas comisiones el 17 de diciembre, con la exposición de funcionarios del Poder Ejecutivo, y otro el 18, con invitados de organizaciones y especialistas, se firma el dictamen de mayoría: 19 firmas, 2 de ellas en disidencia, según la miembro informante. Pasa directamente al orden del día (art. 110 del Reglamento) como O.D. 700/2025.",
+   "detalle": "Tras un plenario de ambas comisiones el 17 de diciembre, con la exposición de funcionarios del Poder Ejecutivo, y otro el 18, con invitados de organizaciones y especialistas, se firma el dictamen, que aconseja aprobar el proyecto del Poder Ejecutivo sin cambios: 17 firmas y 2 disidencias (las senadoras Terenzi y Gadano). Pasa directamente al orden del día (art. 110 del Reglamento) como O.D. 700/2025.",
    "codigos": [
     "2.4",
     "3.1"
@@ -37,7 +37,7 @@
    "fecha": "2026-02-26",
    "titulo": "Sesión especial y media sanción del Senado",
    "camara": "Senado",
-   "detalle": "En la 15.ª reunión (4.ª sesión pública especial extraordinaria), abierta a las 11:11, el asunto es el punto 9 del sumario, después de un acuerdo para un embajador y del tratado Mercosur-Unión Europea. Informan la senadora Terenzi (presidenta de la comisión de Ambiente) y el senador Coto; hablan, entre otros, Bensusán, Salino, Olivera Lucero, Kirchner, Capitanich, Fullone, Soria, Marks, Abad, Bahl, Vigo, Juez, Carambia, Rojas Decut, Royón, Andrada, Fama y Bullrich. Senadores de la oposición critican que se haya repartido en las bancas un texto con modificaciones al dictamen sin leerlas antes de votar. Se vota primero en general (20:51: 40 votos afirmativos, 31 negativos y 1 abstención) y luego artículo por artículo, con el mismo resultado en las siete votaciones. La sesión se levanta a las 21:08 y el Senado comunica la sanción a Diputados.",
+   "detalle": "En la 15.ª reunión (4.ª sesión pública especial extraordinaria), abierta a las 11:11, el asunto es el punto 9 del sumario, después de un acuerdo para un embajador y del tratado Mercosur-Unión Europea. Informan la senadora Terenzi (presidenta de la comisión de Ambiente, que firmó el dictamen en disidencia) y el senador Coto; hablan, entre otros, Bensusán, Salino, Olivera Lucero, Kirchner, Capitanich, Fullone, Soria, Marks, Abad, Bahl, Vigo, Juez, Carambia, Rojas Decut, Royón, Andrada, Fama y Bullrich. Senadores de la oposición critican que se haya repartido en las bancas un texto con modificaciones al dictamen sin leerlas antes de votar; las modificaciones alcanzan a siete de los ocho artículos. Se vota primero en general (20:51: 40 votos afirmativos, 31 negativos y 1 abstención) y luego artículo por artículo, con el mismo resultado en las siete votaciones. La sesión se levanta a las 21:08 y el Senado comunica la sanción a Diputados.",
    "codigos": [
     "3.3",
     "3.4",
@@ -180,15 +180,20 @@
   "mas_rapida_que": 77
  },
  "cuadro_comparado": {
-  "articulos_texto_senado": 8,
+  "articulos_proyecto": 8,
+  "articulos_dictamen": 8,
+  "articulos_media_sancion": 8,
   "articulos_texto_final": 8,
-  "iguales": 8,
+  "sin_cambios_de_fondo": 1,
+  "modificados_en_el_senado": 7,
+  "nuevos": 0,
+  "eliminados": 0,
   "cambios_en_diputados": 0
  },
  "principales_cambios": [
-  "El proyecto del Poder Ejecutivo (0161-PE-2025) modificaba la ley 26.639 de presupuestos mínimos de protección de los glaciares y del ambiente periglacial. No se dispone del texto original ni del dictamen del Senado (Orden del Día 700), por lo que este informe no puede describir qué cambió entre el proyecto y el texto sancionado.",
+  "El proyecto del Poder Ejecutivo (0161-PE-2025, Mensaje 36/2025) tenía ocho artículos: sustituía los artículos 1, 3, 5, 6, 7 y 8 de la ley 26.639 e incorporaba un artículo 3 bis. El Mensaje explicaba que buscaba aclarar el alcance de la ley y reforzar las atribuciones de las provincias, sin reducir los estándares de protección. El dictamen del Senado (Orden del Día 700) aconsejó aprobarlo sin cambios.",
   "El texto que sancionó el Senado, y que es el de la ley, tiene ocho artículos. Sustituye los artículos 1 (objeto), 3 (inventario), 5 (realización del inventario), 6 (actividades prohibidas), 7 (evaluaciones ambientales) y 8 (autoridades competentes) de la ley 26.639 e incorpora un artículo 3 bis (principio precautorio). Entre otras cosas, el artículo 6 prohíbe las actividades que alteren de modo relevante a los glaciares y al ambiente periglacial identificados por la autoridad competente de cada jurisdicción, y el artículo 8 dispone que será autoridad competente la que determine cada jurisdicción.",
-  "Según senadores de la oposición, en la sesión del 26 de febrero de 2026 se repartió en las bancas, a las 15:32, un texto con modificaciones al dictamen que no se había discutido en comisión; el senador Coto, miembro informante, dijo que muchas de esas modificaciones se basaban en el diálogo de las dos jornadas de comisión. El Senado votó en general y luego cada artículo, siempre con 40 votos afirmativos, 31 negativos y 1 abstención.",
+  "En la sesión del 26 de febrero de 2026 se repartió en las bancas, a las 15:32 según un senador opositor, un texto con modificaciones al dictamen que no se había discutido en comisión: cambió siete de los ocho artículos (el único igual al proyecto es el de forma). El senador Coto dijo que muchas de esas modificaciones se basaban en el diálogo de las dos jornadas de comisión. El Senado votó en general y luego cada artículo, siempre con 40 votos afirmativos, 31 negativos y 1 abstención.",
   "Diputados realizó una audiencia pública los días 25 y 26 de marzo de 2026 y, el 7 de abril, firmó un dictamen de mayoría que aconseja sancionar el texto del Senado sin cambios. Lo sancionó en la madrugada del 9 de abril (la sesión había empezado el 8) por 137 votos afirmativos contra 111 y 3 abstenciones, en una sola votación en general y en particular.",
   "La ley se promulgó por el Decreto 271/2026 (23 de abril de 2026) y se publicó el 24 de abril. InfoLeg registra que modifica la ley 26.639 y que solo la complementa el decreto de promulgación; no registra reglamentación."
  ],
@@ -204,24 +209,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "PE",
+   "archivo": "27804_1.1_PE_2025-12-15_nota-mensaje-36-2025-y-proyecto.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está en la carpeta. El proyecto del Poder Ejecutivo ingresó al Senado el 15/12/2025 como 0161-PE-2025 (Diario de Asuntos Entrados N.º 104); la senadora Terenzi lo cita como mensaje 36/2025",
+   "nota": "Nota de elevación del 15/12/2025 (NO-2025-138709315-APN-SECAE#JGM), Mensaje 36/2025 (MEN-2025-36-APN-PTE) y proyecto de ley (8 artículos), firmados por Milei, Adorni, Caputo y Santilli, con el sello de la mesa de entradas del Senado del 15/12/2025 (11 páginas, escaneo)",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "PE",
+   "archivo": "27804_1.1_PE_2025-12-15_nota-mensaje-36-2025-y-proyecto.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está en la carpeta (ver 1.1). No hay tratado adjunto",
+   "nota": "El Mensaje 36/2025 está en el mismo PDF que el proyecto. No hay tratado adjunto",
    "url": ""
   },
   {
@@ -276,12 +281,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27804_2.4_HSN_2025-12-18_orden-del-dia-700.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "La Orden del Día 700/2025 (dictamen del 18/12/2025, con 19 firmas, 2 de ellas en disidencia, según la miembro informante) no está en la carpeta",
+   "nota": "Orden del Día 700/2025 (Sala de las comisiones, 18/12/2025): dictamen de las comisiones de Ambiente y Desarrollo Sustentable, y de Minería, Energía y Combustibles, que aconseja aprobar el proyecto del Poder Ejecutivo sin cambios; 17 firmas y 2 disidencias (Terenzi y Gadano); pasa directo al orden del día (art. 110 del Reglamento). Incluye el Mensaje y el proyecto (14 páginas, escaneo)",
    "url": ""
   },
   {
@@ -312,12 +317,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27804_2.4_HSN_2025-12-18_orden-del-dia-700.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "La Orden del Día 700/2025 no está en la carpeta (ver 2.4)",
+   "nota": "Orden del Día 700/2025 (ver 2.4)",
    "url": ""
   },
   {
@@ -509,7 +514,7 @@
    "archivo": "27804_6.3_ELAB_2026-12-16_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: texto sancionado por el Senado (según la lectura de la Secretaría en la sesión) y texto de la ley, artículo por artículo. No incluye el proyecto del Poder Ejecutivo ni el dictamen del Senado, que no están en la carpeta",
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo (que el dictamen del Senado aconsejó aprobar sin cambios), texto sancionado por el Senado y texto de la ley, artículo por artículo",
    "url": ""
   },
   {
