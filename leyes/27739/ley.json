@@ -1,0 +1,620 @@
+{
+ "ley": {
+  "numero": "27739",
+  "nombre": "Modificación del Código Penal y de la Ley 25.246: prevención y represión del lavado de activos, la financiación del terrorismo y el financiamiento de la proliferación de armas de destrucción masiva",
+  "expediente": "9-PE-2022 (en el Senado: CD-3/23)",
+  "origen": "Poder Ejecutivo (Alberto Fernández)",
+  "camara_origen": "Diputados",
+  "tipo": "formación simple con promulgación parcial (art. 80 CN): media sanción de Diputados el 19/04/2023; sanción del Senado sin modificaciones el 14/03/2024; Decreto 254/2024 (observa los artículos 5, 7 y 40)",
+  "sancion": "2024-03-14",
+  "promulgacion": "Decreto 254/2024 (promulgación parcial)",
+  "publicacion_bo": "2024-03-15",
+  "aviso_bo": "304764",
+  "infoleg_id": "397355"
+ },
+ "eventos": [
+  {
+   "fecha": "2022-05-31",
+   "titulo": "Ingreso a Diputados",
+   "camara": "Diputados",
+   "detalle": "El Poder Ejecutivo, a cargo de Alberto Fernández, envía con el mensaje 28/22 el proyecto 9-PE-2022, de 33 artículos, que modifica el Código Penal y la Ley 25.246 sobre prevención y represión del lavado de activos, la financiación del terrorismo y el financiamiento de la proliferación de armas de destrucción masiva. Se publica en el Trámite Parlamentario N.º 66 y se gira a las comisiones de Legislación General, de Finanzas y de Legislación Penal.",
+   "codigos": [
+    "1.1",
+    "1.2",
+    "1.4",
+    "2.1"
+   ]
+  },
+  {
+   "fecha": "2022-11-23",
+   "titulo": "Comisiones inician el estudio",
+   "camara": "Diputados",
+   "detalle": "Las tres comisiones inician el estudio del proyecto en reunión plenaria el 23 de noviembre y lo continúan el 30 de noviembre.",
+   "codigos": [
+    "1.4"
+   ]
+  },
+  {
+   "fecha": "2023-04-18",
+   "titulo": "Dictamen de comisión (Orden del Día 624)",
+   "camara": "Diputados",
+   "detalle": "Las comisiones firman un dictamen de mayoría con modificaciones, de 41 artículos, con 25 firmas y siete disidencias parciales, y un dictamen de minoría con modificaciones, de 39 artículos y 13 firmas. Se imprime como Orden del Día 624 el 19 de abril.",
+   "codigos": [
+    "2.4",
+    "3.1"
+   ]
+  },
+  {
+   "fecha": "2023-04-19",
+   "titulo": "Sesión especial y media sanción",
+   "camara": "Diputados",
+   "detalle": "La Cámara aprueba el dictamen de mayoría en general con 111 votos afirmativos, 96 negativos y 5 abstenciones. Los artículos se votan a mano alzada y se aprueban todos. El diputado López propone incorporar dos artículos del dictamen de minoría, sobre la designación y remoción de las autoridades de la UIF y sus facultades, y el miembro informante, el diputado Godoy, no los acepta, así que el texto no se modifica en el recinto.",
+   "codigos": [
+    "3.3",
+    "3.4",
+    "4.1"
+   ]
+  },
+  {
+   "fecha": "2023-04-20",
+   "titulo": "Ingreso al Senado",
+   "camara": "Senado",
+   "detalle": "El proyecto ingresa al Senado como CD-3/23 (se da cuenta el 20 de abril).",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2023-05-04",
+   "titulo": "Giro a comisiones del Senado",
+   "camara": "Senado",
+   "detalle": "Se gira a las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda.",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2024-02-07",
+   "titulo": "Dictamen en el Senado (Orden del Día 432)",
+   "camara": "Senado",
+   "detalle": "Las comisiones firman un dictamen favorable, sin modificaciones y con 16 firmas, que pasa directamente al orden del día (art. 110 del Reglamento). El texto es el que aprobó Diputados.",
+   "codigos": [
+    "5.3"
+   ]
+  },
+  {
+   "fecha": "2024-03-14",
+   "titulo": "Sanción en el Senado",
+   "camara": "Senado",
+   "detalle": "En una sesión pública especial, con el senador Pagotto como miembro informante, el Senado aprueba el proyecto en general y en particular, sin modificaciones, con 69 votos afirmativos y ninguno negativo ni abstención, por unanimidad de los presentes. Queda registrado como la ley 27.739.",
+   "codigos": [
+    "5.4",
+    "5.5",
+    "7.1"
+   ]
+  },
+  {
+   "fecha": "2024-03-14",
+   "titulo": "Promulgación parcial (Decreto 254/2024)",
+   "camara": "Poder Ejecutivo",
+   "detalle": "El mismo día, el Poder Ejecutivo, a cargo de Javier Milei, promulga la ley y observa los artículos 5, 7 y 40. Sostiene que el artículo 5 ubica a la UIF en el Ministerio de Economía y contradice el decreto de necesidad y urgencia 8/2023, que la puso en el Ministerio de Justicia; que el artículo 7 es incongruente con ese artículo 5 y con esa ubicación; y que el artículo 40 posterga la vigencia 30 días, cuando las reformas deben regir según el artículo 5 del Código Civil y Comercial.",
+   "codigos": [
+    "7.2",
+    "7.3"
+   ]
+  },
+  {
+   "fecha": "2024-03-15",
+   "titulo": "Publicación en el Boletín Oficial",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La ley y el decreto se publican en el Boletín Oficial N.º 35.383. InfoLeg señala en negrita en el texto los artículos observados.",
+   "codigos": [
+    "7.4",
+    "8.4"
+   ]
+  }
+ ],
+ "votos": [
+  {
+   "id": "3",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2023-04-19",
+   "hora": "17:24",
+   "que": "O.D. 624 - Prevención y represión del lavado de activos. Dictamen de mayoría. En general.",
+   "afirm": 111,
+   "neg": 96,
+   "abst": 5,
+   "aus": 44,
+   "sv": 1,
+   "url": "documentos/27739_3.3_HCDN_2023-04-19_diario-de-sesiones.pdf",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Los artículos se votaron después a mano alzada",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "2438",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2024-03-14",
+   "hora": "14:27",
+   "que": "O.D. 432/23. En general y en particular (sanción)",
+   "afirm": 69,
+   "neg": 0,
+   "abst": 0,
+   "aus": 3,
+   "sv": 0,
+   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2438",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Los 69 presentes votaron a favor; el acta registra como ausentes a los senadores Abad, Abdala y Olalla",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  }
+ ],
+ "tiempos": {
+  "dias_total": 653,
+  "dias_ingreso_a_media_sancion": 323,
+  "dias_senado": 329,
+  "dias_sancion_a_promulgacion": 0,
+  "mediana_universo": 758.5,
+  "n_universo": 94,
+  "mas_rapida_que": 52
+ },
+ "cuadro_comparado": {
+  "articulos_proyecto": 33,
+  "articulos_dictamen": 41,
+  "articulos_media_sancion": 41,
+  "articulos_texto_final": 41,
+  "cambios_en_el_recinto": 0,
+  "cambios_en_el_senado": 0
+ },
+ "principales_cambios": [
+  "El proyecto del Poder Ejecutivo (33 artículos) se convirtió en un dictamen de 41 artículos: se agregaron 8 artículos nuevos (control de la Comisión Bicameral de Fiscalización de Organismos y Actividades de Inteligencia, registro de proveedores de servicios de activos virtuales en la CNV y otros) y se reformularon 13.",
+  "Ni el recinto de Diputados ni el Senado modificaron el contenido del dictamen: solo hay ajustes de redacción.",
+  "El Decreto 254/2024 observó los artículos 5, 7 y 40 y promulgó el resto."
+ ],
+ "vida_posterior": {
+  "normas_vinculadas": 7,
+  "reglamentarias_relacionadas": 4,
+  "modifican_o_complementan": 7,
+  "decreto_promulgacion": 1,
+  "decreto_veto": 1,
+  "normas_que_modifica": 3
+ },
+ "documentos": [
+  {
+   "codigo": "1.1",
+   "etapa": "1 Origen",
+   "documento": "Proyecto de ley con sus fundamentos",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27739_1.1_HCDN_2022-05-31_proyecto-0009-PE-2022.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Proyecto 9-PE-2022 (Poder Ejecutivo), Trámite Parlamentario N.º 66",
+   "url": ""
+  },
+  {
+   "codigo": "1.2",
+   "etapa": "1 Origen",
+   "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27739_1.1_HCDN_2022-05-31_proyecto-0009-PE-2022.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Mensaje 28/22 incluido en el PDF del proyecto; no hay tratado adjunto",
+   "url": ""
+  },
+  {
+   "codigo": "1.3",
+   "etapa": "1 Origen",
+   "documento": "Proyectos acumulados o conexos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El dictamen se emitió sobre el proyecto del Poder Ejecutivo, sin otros proyectos acumulados",
+   "url": ""
+  },
+  {
+   "codigo": "1.4",
+   "etapa": "1 Origen",
+   "documento": "Ficha del expediente y Boletines de Asuntos Entrados",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27739_1.4_HCDN_s-f_ficha-expediente-0009-PE-2022.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente 0009-PE-2022",
+   "url": ""
+  },
+  {
+   "codigo": "2.1",
+   "etapa": "2 Comisiones origen",
+   "documento": "Giro a comisiones (Trámite Parlamentario)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27739_1.4_HCDN_s-f_ficha-expediente-0009-PE-2022.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Legislación General, Finanzas y Legislación Penal",
+   "url": ""
+  },
+  {
+   "codigo": "2.2",
+   "etapa": "2 Comisiones origen",
+   "documento": "Convocatorias y asistencia a reuniones de comisión",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.4",
+   "etapa": "2 Comisiones origen",
+   "documento": "Dictamen de comisión (mayoría y disidencias)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27739_3.1_HCDN_s-f_OD-624-2023.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El dictamen es el impreso como Orden del Día 624/2023",
+   "url": ""
+  },
+  {
+   "codigo": "2.5",
+   "etapa": "2 Comisiones origen",
+   "documento": "Informes técnicos (OPC, Biblioteca)",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.6",
+   "etapa": "2 Comisiones origen",
+   "documento": "Delegación en comisión (art. 79 CN)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en el recinto; no hubo delegación en comisión",
+   "url": ""
+  },
+  {
+   "codigo": "3.1",
+   "etapa": "3 Sesión origen",
+   "documento": "Orden del Día (dictamen impreso)",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27739_3.1_HCDN_s-f_OD-624-2023.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Orden del Día 624/2023 (impreso el 19/04/2023)",
+   "url": ""
+  },
+  {
+   "codigo": "3.2",
+   "etapa": "3 Sesión origen",
+   "documento": "Convocatoria, plan de labor y acta de Labor Parlamentaria",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Descartado por decisión de Martin (15/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "3.3",
+   "etapa": "3 Sesión origen",
+   "documento": "Versión taquigráfica o Diario de Sesiones",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27739_3.3_HCDN_2023-04-19_diario-de-sesiones.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Diario de Sesiones del 19/04/2023 (3.ª reunión, sesión especial); en CONGRESO\\HCDN\\141 - 2023",
+   "url": ""
+  },
+  {
+   "codigo": "3.4",
+   "etapa": "3 Sesión origen",
+   "documento": "Acta de votación nominal en general",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27739_3.3_HCDN_2023-04-19_diario-de-sesiones.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Acta Nº 3 en el Apéndice del Diario",
+   "url": ""
+  },
+  {
+   "codigo": "3.5",
+   "etapa": "3 Sesión origen",
+   "documento": "Actas de votación en particular",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Los artículos se votaron a mano alzada; no hay actas nominales en particular",
+   "url": ""
+  },
+  {
+   "codigo": "3.6",
+   "etapa": "3 Sesión origen",
+   "documento": "Composición de la cámara ese día",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27739_3.3_HCDN_2023-04-19_diario-de-sesiones.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Actas al final del Diario de Sesiones",
+   "url": ""
+  },
+  {
+   "codigo": "3.7",
+   "etapa": "3 Sesión origen",
+   "documento": "Moción de tratamiento sobre tablas y su votación",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Diario no registra una moción de tratamiento sobre tablas para este asunto",
+   "url": ""
+  },
+  {
+   "codigo": "3.8",
+   "etapa": "3 Sesión origen",
+   "documento": "Inserciones y fundamentos de voto escritos",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27739_3.3_HCDN_2023-04-19_diario-de-sesiones.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Apéndice del Diario de Sesiones",
+   "url": ""
+  },
+  {
+   "codigo": "4.1",
+   "etapa": "4 Media sanción",
+   "documento": "Texto aprobado por la cámara de origen",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "",
+   "ubicacion": "27739_4.1_HSN_2023-04-19_texto-media-sancion-cd-3-23.pdf",
+   "mas": 0,
+   "nota": "Texto de la media sanción comunicado al Senado (CD-3/23); 13,6 MB, en la carpeta del proyecto",
+   "url": ""
+  },
+  {
+   "codigo": "4.2",
+   "etapa": "4 Media sanción",
+   "documento": "Nota de remisión a la cámara revisora",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "5.1",
+   "etapa": "5 Cámara revisora",
+   "documento": "Giro y dictamen de comisión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27739_5.1_HSN_s-f_ficha-expediente-cd-3-23.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente CD-3/23",
+   "url": ""
+  },
+  {
+   "codigo": "5.3",
+   "etapa": "5 Cámara revisora",
+   "documento": "Orden del Día de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "",
+   "ubicacion": "27739_5.3_HSN_2024-02-07_OD-432-2023.pdf",
+   "mas": 0,
+   "nota": "Orden del Día 432/2023 (07/02/2024); 13,7 MB, en la carpeta del proyecto",
+   "url": ""
+  },
+  {
+   "codigo": "5.4",
+   "etapa": "5 Cámara revisora",
+   "documento": "Versión taquigráfica o Diario de la sesión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27739_5.4_HSN_2024-03-14_vt-sesion-especial.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Versión taquigráfica del 14/03/2024 (2.ª reunión, sesión pública especial); en CONGRESO\\HSN\\142 - 2024",
+   "url": ""
+  },
+  {
+   "codigo": "5.5",
+   "etapa": "5 Cámara revisora",
+   "documento": "Actas de votación nominal de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27739_5.5_HSN_2024-03-14_acta-2438.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Acta 2438 (sanción)",
+   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2438"
+  },
+  {
+   "codigo": "6.1",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Texto con las modificaciones de la revisora",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "6.2",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Sesión de aceptación o insistencia (taquigráfica y acta)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado sancionó el proyecto sin modificaciones y el Congreso no insistió sobre las observaciones",
+   "url": ""
+  },
+  {
+   "codigo": "6.3",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Cuadro comparado de versiones",
+   "estado": "encontrado",
+   "fuente": "ELAB",
+   "archivo": "27739_6.3_ELAB_2026-12-16_cuadro-comparado.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Elaboración propia: proyecto original frente al texto de la ley",
+   "url": ""
+  },
+  {
+   "codigo": "7.1",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27739_7.1_HSN_2024-03-14_texto-sancionado-ley-27739.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Texto sancionado, registrado bajo el N.º 27739",
+   "url": ""
+  },
+  {
+   "codigo": "7.2",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Decreto de promulgación o constancia de promulgación tácita",
+   "estado": "encontrado",
+   "fuente": "INFOLEG,BO",
+   "archivo": "27739_7.3_INFOLEG_2024-03-15_decreto-254-2024-poder-ejecutivo-nacional-p-e-n-texto.htm",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Decreto 254/2024 (14/03/2024): promulgación parcial",
+   "url": ""
+  },
+  {
+   "codigo": "7.3",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Veto, promulgación parcial e insistencia",
+   "estado": "encontrado",
+   "fuente": "INFOLEG,BO",
+   "archivo": "27739_7.3_INFOLEG_2024-03-15_decreto-254-2024-poder-ejecutivo-nacional-p-e-n-texto.htm",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Decreto 254/2024: observa los artículos 5, 7 y 40",
+   "url": ""
+  },
+  {
+   "codigo": "7.4",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Publicación en el Boletín Oficial",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27739_7.4_BO_2024-03-15_ley-27739-aviso-304764.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Boletín Oficial N.º 35.383 del 15/03/2024, aviso 304764",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/304764/20240315"
+  },
+  {
+   "codigo": "7.5",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Fe de erratas de la comunicación intercámaras",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se registran",
+   "url": ""
+  },
+  {
+   "codigo": "8.1",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Decretos reglamentarios y resoluciones",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27739_8.1_INFOLEG_2024-03-25_resolucion-48-2024-unidad-de-informacion-financiera-texto.htm",
+   "ubicacion": "",
+   "mas": 3,
+   "nota": "Resoluciones UIF 48/2024 y 95/2025, AFIP RG 5529/2024 y CNV RG 1025/2024",
+   "url": ""
+  },
+  {
+   "codigo": "8.2",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Normas que la modifican, complementan, derogan o suspenden",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27739_8.2_INFOLEG_s-f_normas-que-la-modifican-o-complementan-listado.html",
+   "ubicacion": "",
+   "mas": 3,
+   "nota": "Listados de InfoLeg y CNV RG 999/2024 y 1058/2025",
+   "url": ""
+  },
+  {
+   "codigo": "8.4",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Texto actualizado y ficha InfoLeg",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27739_8.4_INFOLEG_s-f_ficha-infoleg.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Ficha y texto original de InfoLeg (con los artículos observados señalados)",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=397355"
+  },
+  {
+   "codigo": "9.1",
+   "etapa": "9 Contexto",
+   "documento": "DNU previos o conexos y Comisión Bicameral",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "9.2",
+   "etapa": "9 Contexto",
+   "documento": "Cobertura de prensa y declaraciones oficiales",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  }
+ ],
+ "generado": "2026-12-16"
+}
