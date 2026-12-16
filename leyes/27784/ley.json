@@ -246,12 +246,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27784_3.3_HCDN_2025-02-06_diario-de-sesiones.pdf",
+   "archivo": "27784_2.4_HCDN_2024-11-20_orden-del-dia-679.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Dictamen de mayoría con modificaciones y tres disidencias parciales, y dos dictámenes de minoría (aconsejan el rechazo), todos del 19/11/2024; transcriptos en el Diario de Sesiones, págs. 189 a 200",
+   "nota": "Dictamen de mayoría con modificaciones y tres disidencias parciales, y dos dictámenes de minoría (aconsejan el rechazo), todos del 19/11/2024, en la Orden del Día 679",
    "url": ""
   },
   {
@@ -282,12 +282,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27784_3.3_HCDN_2025-02-06_diario-de-sesiones.pdf",
+   "archivo": "27784_2.4_HCDN_2024-11-20_orden-del-dia-679.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 679/2024 (20/11/2024): su texto está en el Diario de Sesiones del 06/02/2025; el PDF suelto no está en la carpeta",
+   "nota": "Orden del Día 679/2024, impresa el 20/11/2024 (término del art. 113 del reglamento: 29/11/2024)",
    "url": ""
   },
   {
