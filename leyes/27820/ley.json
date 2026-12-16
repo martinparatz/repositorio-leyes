@@ -19,17 +19,20 @@
    "camara": "Senado",
    "detalle": "La senadora Sandra Mendoza (Tucumán), con los senadores Guillermo Andrada y Carolina Moisés, todos del bloque Convicción Federal, presenta el proyecto que declara a la ciudad de San Miguel de Tucumán capital simbólica de la República Argentina todos los 9 de julio y dispone que los actos centrales del gobierno nacional por el aniversario de la Independencia se hagan allí. Reproduce el expediente 2298-S-24. Ingresa el 27 de marzo de 2026 (Diario de Asuntos Entrados N.º 16) y se gira a la comisión de Educación y Cultura.",
    "codigos": [
+    "1.1",
     "1.4",
     "2.1"
    ]
   },
   {
-   "fecha": "2026-06-25",
+   "fecha": "2026-06-09",
    "titulo": "Dictamen en el Senado (Orden del Día 152)",
    "camara": "Senado",
-   "detalle": "La comisión de Educación y Cultura dictamina, con modificaciones, sobre el proyecto de Mendoza y el S-564/26 de la senadora Beatriz Ávila (Tucumán), con el mismo objeto. Se imprime como Orden del Día 152/26.",
+   "detalle": "La comisión de Educación y Cultura firma el 9 de junio un dictamen, con nueve firmas y sin disidencias, que aconseja aprobar el texto del proyecto de Mendoza (S-320/26) y que considera también el S-564/26 de la senadora Beatriz Ávila (Tucumán), con el mismo objeto pero que decía «Capital de la República Argentina». Pasa directamente al orden del día (art. 110 del Reglamento) y se imprime el 25 de junio como Orden del Día 152/26.",
    "codigos": [
-    "2.4"
+    "2.4",
+    "3.1",
+    "1.3"
    ]
   },
   {
@@ -41,17 +44,19 @@
     "3.3",
     "3.4",
     "3.6",
-    "3.7"
+    "3.7",
+    "4.1"
    ]
   },
   {
-   "fecha": "2026-08-18",
+   "fecha": "2026-08-12",
    "titulo": "Dictamen de Diputados (Orden del Día 243)",
    "camara": "Diputados",
-   "detalle": "El proyecto pasa a Diputados como 0028-S-2026 y se gira a la comisión de Legislación General, que dictamina el 12 de agosto sin modificaciones. Se imprime como Orden del Día 243/2026 el 18 de agosto.",
+   "detalle": "El proyecto pasa a Diputados como 0028-S-2026 y se gira a la comisión de Legislación General, que dictamina el 12 de agosto, sin modificaciones, con 19 firmas y una disidencia parcial (el diputado Ferraro). Se imprime como Orden del Día 243/2026 el 18 de agosto.",
    "codigos": [
     "1.4",
-    "5.1"
+    "5.1",
+    "5.3"
    ]
   },
   {
@@ -131,15 +136,15 @@
   "mas_rapida_que": 73
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
-  "articulos_dictamen": null,
+  "articulos_proyecto": 3,
+  "articulos_dictamen": 3,
   "articulos_media_sancion": 3,
   "articulos_texto_final": 3,
   "cambios_en_diputados": 0,
-  "nota": "Faltan los textos del proyecto y del dictamen O.D. 152/26"
+  "cambios_de_fondo": 0
  },
  "principales_cambios": [
-  "El proyecto S-320/26 de la senadora Sandra Mendoza y otros, que reproduce el expediente 2298-S-24, declara a San Miguel de Tucumán capital simbólica de la República Argentina todos los 9 de julio. La comisión de Educación y Cultura del Senado lo dictaminó con modificaciones junto con el S-564/26 de la senadora Beatriz Ávila (Orden del Día 152/26).",
+  "El proyecto S-320/26 de la senadora Sandra Mendoza y otros, que reproduce el expediente 2298-S-24, declara a San Miguel de Tucumán capital simbólica de la República Argentina todos los 9 de julio. La comisión de Educación y Cultura del Senado lo dictaminó el 9 de junio, sin cambios al texto, junto con el S-564/26 de la senadora Beatriz Ávila (Orden del Día 152/26).",
   "La ley tiene tres artículos: declara a la ciudad de San Miguel de Tucumán «Capital simbólica de la República Argentina» todos los días 9 de julio (art. 1) y establece que los actos centrales que organice el gobierno nacional por el aniversario de la Declaración de la Independencia se harán en esa ciudad (art. 2); el tercero es de forma.",
   "El Senado lo aprobó el 16 de julio de 2026 por unanimidad (67 votos), tras adelantar su tratamiento con los dos tercios. Diputados lo sancionó sin modificaciones en la madrugada del 27 de agosto (sesión del 26), con 206 votos y ninguno en contra.",
   "La ley se promulgó por el Decreto 1006/2026 (14 de septiembre de 2026) y se publicó el 15 de septiembre. InfoLeg registra que no modifica ninguna norma y que solo la complementa el decreto de promulgación."
@@ -156,12 +161,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "SEN",
+   "archivo": "27820_1.1_SEN_2026-03-26_proyecto-s-320-26-mendoza.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto S-320/26 de la senadora Sandra Mendoza y otros (en Diputados, 0028-S-2026), reproducción del expediente 2298-S-24. La ficha de la HCDN enlaza el texto, pero el sitio no es accesible desde la nube; se pidió a Martin",
+   "nota": "Proyecto S-320/26 de la senadora Sandra Mendoza y otros (en Diputados, 0028-S-2026) con la nota del 26/03/2026 que pide reproducir el expediente S-2298/24, y sus fundamentos (5 páginas; el Senado lo marca como «versión preliminar susceptible de corrección»)",
    "url": ""
   },
   {
@@ -180,12 +185,12 @@
    "codigo": "1.3",
    "etapa": "1 Origen",
    "documento": "Proyectos acumulados o conexos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "SEN",
+   "archivo": "27820_1.3_SEN_s-f_proyecto-s-564-26-avila.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El dictamen del Senado (O.D. 152/26) trató junto con el S-320/26 el proyecto S-564/26 de la senadora Beatriz Ávila, con el mismo objeto (la ficha de la HCDN registra el trámite conjunto de ambos). Falta el PDF",
+   "nota": "Proyecto S-564/26 de la senadora Beatriz Ávila, que declara a San Miguel de Tucumán «Capital de la República Argentina» (sin «simbólica») todos los 9 de julio; reproduce el expediente 1755-D-2021 y antecedentes S-1993/22 y S-1102/24. Se dictaminó junto con el S-320/26 (4 páginas, versión preliminar)",
    "url": ""
   },
   {
@@ -228,12 +233,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27820_2.4_HSN_2026-06-25_orden-del-dia-152.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 152/26 del Senado (dictamen de la comisión de Educación y Cultura del 25/06/2026, con modificaciones, según la ficha de la HCDN); se pidió a Martin",
+   "nota": "Orden del Día 152/26 (25/06/2026): dictamen de la comisión de Educación y Cultura, firmado el 9/06/2026 por nueve senadores (Rojas Decut, Valenzuela, Arrascaeta, Almeida, Fama, Ávila, Fernández Sagasti, González y Salino), sin disidencias, que aconseja aprobar el texto del S-320/26; pasa directo al orden del día (art. 110 del Reglamento). Incluye los dos proyectos y sus fundamentos (8 páginas). La ficha de la HCDN lo registra «con modificaciones», pero el texto del dictamen es el del S-320/26",
    "url": ""
   },
   {
@@ -264,9 +269,9 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27820_2.4_HSN_2026-06-25_orden-del-dia-152.pdf",
    "ubicacion": "",
    "mas": 0,
    "nota": "Orden del Día 152/26 (ver 2.4)",
@@ -361,11 +366,11 @@
    "etapa": "4 Media sanción",
    "documento": "Texto aprobado por la cámara de origen",
    "estado": "encontrado en otro documento",
-   "fuente": "BO",
-   "archivo": "27820_7.4_BO_2026-09-15_ley-27820-aviso-347429.pdf",
+   "fuente": "HCDN",
+   "archivo": "27820_5.3_HCDN_2026-08-18_orden-del-dia-243.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No se dispone de la comunicación del Senado. Como Diputados lo aprobó sin modificaciones, el texto sancionado por el Senado es el de la ley publicada en el Boletín Oficial (3 artículos)",
+   "nota": "Comunicación del Senado a Diputados del 16/07/2026, firmada por Villarruel y Dolores Martínez, con el texto sancionado (3 artículos); está en la Orden del Día 243/2026",
    "url": ""
   },
   {
@@ -396,12 +401,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27820_5.3_HCDN_2026-08-18_orden-del-dia-243.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 243/2026 de Diputados; se pidió a Martin",
+   "nota": "Orden del Día 243/2026 (impresa el 18/08/2026): dictamen de la comisión de Legislación General del 12/08/2026, que aconseja la sanción, con 19 firmas y una disidencia parcial (Ferraro); incluye la comunicación del Senado y el informe (1 página)",
    "url": ""
   },
   {
@@ -461,7 +466,7 @@
    "archivo": "27820_6.3_ELAB_2026-12-16_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: texto de la ley (= sancionado por el Senado), artículo por artículo. Se completará con el proyecto y el dictamen cuando se disponga de sus PDF",
+   "nota": "Elaboración propia: proyecto S-320/26 (= dictamen del Senado), proyecto S-564/26 y texto de la ley, artículo por artículo",
    "url": ""
   },
   {
