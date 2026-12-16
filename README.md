@@ -16,5 +16,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27798 Presupuesto 2026 | [ficha](leyes/27798/ficha.html) | [informe](leyes/27798/informe.html) | [interactivo](leyes/27798/interactivo.html) | [json](leyes/27798/ley.json) |
 | 27805 Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [interactivo](leyes/27805/interactivo.html) | [json](leyes/27805/ley.json) |
 | 27831 Inviolabilidad de la propiedad privada | [ficha](leyes/27831/ficha.html) | [informe](leyes/27831/informe.html) | [interactivo](leyes/27831/interactivo.html) | [json](leyes/27831/ley.json) |
+| 27784 Juicio en ausencia del imputado | [ficha](leyes/27784/ficha.html) | [informe](leyes/27784/informe.html) | [interactivo](leyes/27784/interactivo.html) | [json](leyes/27784/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.
