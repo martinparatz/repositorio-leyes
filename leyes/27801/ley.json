@@ -228,20 +228,20 @@
   "mas_rapida_que": 53
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
+  "articulos_proyecto": 52,
   "articulos_dictamen": 53,
   "articulos_media_sancion": 53,
   "articulos_texto_final": 53,
-  "sin_cambios_de_fondo": 28,
-  "ajustes_de_redaccion": 21,
-  "reformulados": 0,
-  "nuevos": 0,
-  "eliminados": 0,
+  "sin_cambios_de_fondo": 0,
+  "ajustes_de_redaccion": 20,
+  "reformulados": 31,
+  "nuevos": 2,
+  "eliminados": 1,
   "cambios_en_el_recinto_de_diputados": 4,
   "cambios_en_el_senado": 0
  },
  "principales_cambios": [
-  "El proyecto del Poder Ejecutivo (0010-PE-2024) llegó a Diputados el 15 de julio de 2024 y no se trató en el recinto en el período ordinario: un primer dictamen (Orden del Día 787/2025, de mayo de 2025) quedó sin tratamiento. En el período extraordinario las comisiones firmaron un nuevo dictamen unificado (Orden del Día 4, del 11 de febrero de 2026), de 53 artículos en 11 capítulos, que reúne el proyecto con 16 proyectos de diputados. Como el PDF del proyecto no está en la carpeta, el cuadro compara el dictamen con la ley.",
+  "El proyecto del Poder Ejecutivo (0010-PE-2024, Mensaje 46/2024) tenía 52 artículos y fijaba la edad mínima de responsabilidad en 13 años. No se trató en el recinto en el período ordinario: un primer dictamen (Orden del Día 787/2025, de mayo de 2025) quedó sin tratamiento. En el período extraordinario las comisiones firmaron un nuevo dictamen unificado (Orden del Día 4, del 11 de febrero de 2026), de 53 artículos en 11 capítulos, que reúne el proyecto con 16 proyectos de diputados. Cotejada con el proyecto, la ley deja 15 artículos iguales, 13 con ajustes menores de redacción, 23 modificados (entre ellos la edad mínima, de 13 a 14 años; el tope de pena, de 20 a 15 años; y el financiamiento) y 2 nuevos (medidas de coerción, art. 39, y garantías del proceso acusatorio, art. 47); el artículo 26 del proyecto, sobre tratamiento educativo y curativo con internación, no llegó a la ley.",
   "En el recinto, el 12 de febrero de 2026, la miembro informante aceptó cuatro modificaciones: en el artículo 17 (penas privativas de la libertad) se quitó la posibilidad de cumplirlas en una sección separada de un establecimiento penitenciario; en el artículo 30 se cambió el título a «Condiciones de detención»; en el artículo 34 se quitó una mención a esa misma sección separada; y en el artículo 43 se eliminó «y la querella», de modo que solo el Ministerio Público Fiscal acepta la suspensión del proceso a prueba. Además, la Secretaría leyó correcciones de errores de impresión del Orden del Día en ocho artículos (5, 8, 11, 12, 36, 38, 41 y 50). Rechazó, en cambio, las propuestas de los diputados Farías (escalas penales y tope de diez años en lugar de quince), Ferraro (artículo 25, financiamiento y vigencia), Brügge y Martínez.",
   "La ley fija el régimen penal para adolescentes desde los 14 años hasta las 0 horas del día en que cumplen 18 (art. 1); prohíbe la prisión y la reclusión perpetuas y fija un máximo de 15 años de pena privativa de la libertad (art. 19); prevé penas alternativas, la suspensión del proceso a prueba y la mediación; crea la figura del supervisor (capítulo VI); destina $23.739 millones a su implementación en el primer ejercicio (art. 51, con convenios con las provincias); y rige a los 180 días de su publicación (art. 52). Deroga la ley 22.278 (art. 48) y, según InfoLeg, modifica o complementa además el Código Penal y las leyes 20.056 y 27.372.",
   "El Senado no cambió el texto de Diputados. Lo aprobó el 27 de febrero de 2026, a los 15 días de la media sanción, por 44 votos afirmativos contra 27, con una abstención, y votó cada uno de los once capítulos con el mismo resultado. El miembro informante, senador Guzmán Coraita, no aceptó las modificaciones que propuso el senador Soria en los artículos 25, 39 y 52.",
@@ -259,24 +259,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27801_1.1_HCDN_2024-07-15_proyecto-y-mensaje-46-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El PDF del proyecto 0010-PE-2024 no está en la carpeta (Trámite Parlamentario N.º 94 del 15/07/2024)",
+   "nota": "Proyecto del Poder Ejecutivo (52 artículos) con la nota de remisión del 15/07/2024 y el Mensaje 46/2024, firmado por Milei, Francos, Bullrich y Cúneo Libarona; 21 páginas",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27801_1.1_HCDN_2024-07-15_proyecto-y-mensaje-46-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El Mensaje no está en la carpeta; el dictamen lo cita como mensaje 46/24, de fecha 15/07/2024. Firmantes según la ficha: Milei, Francos, Cúneo Libarona y Bullrich. No hay tratado adjunto",
+   "nota": "El Mensaje 46/2024 (15/07/2024) va dentro del mismo PDF del proyecto; la cita «46/24» del dictamen es correcta. No hay tratado adjunto",
    "url": ""
   },
   {
@@ -335,8 +335,8 @@
    "fuente": "HCDN",
    "archivo": "27801_2.4_HCDN_2026-02-11_orden-del-dia-4-dictamenes-extracto-del-diario.pdf",
    "ubicacion": "",
-   "mas": 0,
-   "nota": "Orden del Día 4 (extraído del Diario de Sesiones del 12/02/2026, págs. 6 a 62): dictamen de mayoría con modificaciones del 11/02/2026 (61 firmas y 5 disidencias parciales) y cinco dictámenes de minoría (dos con un texto alternativo y tres que aconsejan el rechazo). El dictamen anterior (Orden del Día 787/2025, del 06/05/2025) no está en la carpeta",
+   "mas": 1,
+   "nota": "Orden del Día 4 (extraído del Diario de Sesiones del 12/02/2026, págs. 6 a 62): dictamen de mayoría con modificaciones del 11/02/2026 (61 firmas y 5 disidencias parciales) y cinco dictámenes de minoría (dos con un texto alternativo y tres que aconsejan el rechazo). El dictamen anterior (Orden del Día 787/2025, del 06/05/2025, impreso el 09/05/2025) está en un archivo aparte",
    "url": ""
   },
   {
@@ -499,12 +499,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27801_5.3_HSN_2026-02-19_orden-del-dia-705.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 705/2025 del Senado (19/02/2026): el PDF no está en la carpeta",
+   "nota": "Orden del Día 705/2025 (19/02/2026): dictamen conjunto de las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda, que aconseja la aprobación sin cambios; lo firman diecisiete senadores (Guzmán Coraita, Atauche, Pagotto, Monteverde, Bullrich, Olivera Lucero, Monte de Oca, Abdala, Vischi, Juri, Losada, Schneider, Cristina, Espínola, Arce, Terenzi y Ávila) y pasa directamente al orden del día (art. 110 del reglamento). Incluye la comunicación de Diputados con el texto sancionado (29 páginas, escaneo)",
    "url": ""
   },
   {
@@ -564,7 +564,7 @@
    "archivo": "27801_6.3_ELAB_2026-12-16_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: dictamen de mayoría de Diputados (Orden del Día 4) y texto de la ley, artículo por artículo",
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo, dictamen de mayoría de Diputados (Orden del Día 4) y texto de la ley, artículo por artículo",
    "url": ""
   },
   {
