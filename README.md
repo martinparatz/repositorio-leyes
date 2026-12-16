@@ -22,5 +22,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27797 Ley Nicolás: calidad y seguridad sanitaria | [ficha](leyes/27797/ficha.html) | [informe](leyes/27797/informe.html) | [interactivo](leyes/27797/interactivo.html) | [json](leyes/27797/ley.json) |
 | 27799 Inocencia fiscal: Régimen Penal Tributario | [ficha](leyes/27799/ficha.html) | [informe](leyes/27799/informe.html) | [interactivo](leyes/27799/interactivo.html) | [json](leyes/27799/ley.json) |
 | 27801 Régimen Penal Juvenil | [ficha](leyes/27801/ficha.html) | [informe](leyes/27801/informe.html) | [interactivo](leyes/27801/interactivo.html) | [json](leyes/27801/ley.json) |
+| 27826 Inocencia fiscal II | [ficha](leyes/27826/ficha.html) | [informe](leyes/27826/informe.html) | [interactivo](leyes/27826/interactivo.html) | [json](leyes/27826/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.

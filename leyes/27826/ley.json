@@ -1,0 +1,682 @@
+{
+ "ley": {
+  "numero": "27826",
+  "nombre": "Inocencia fiscal II",
+  "expediente": "0006-PE-2026 (en el Senado: 0008-CD-2026)",
+  "origen": "Poder Ejecutivo (Javier Milei)",
+  "camara_origen": "Diputados",
+  "tipo": "formación simple (art. 81 CN): media sanción de Diputados el 26/08/2026; el Senado, cámara revisora, la sancionó sin modificaciones el 17/09/2026",
+  "sancion": "2026-09-17",
+  "promulgacion": "Decreto 1160/2026 (promulgación expresa, 08/10/2026)",
+  "publicacion_bo": "2026-10-09",
+  "aviso_bo": "348757",
+  "infoleg_id": "431078"
+ },
+ "eventos": [
+  {
+   "fecha": "2026-07-24",
+   "titulo": "Ingreso a Diputados",
+   "camara": "Diputados",
+   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Santilli y los ministros Pettovello y Caputo) envía el proyecto que modifica las leyes 11.683, 27.799 y 25.191, conocido como «Inocencia Fiscal II» (expediente 0006-PE-2026, Mensaje 223/2026 del 23 de julio). Se publica en el Trámite Parlamentario N.º 98 y se gira a las comisiones de Presupuesto y Hacienda, y de Legislación Penal.",
+   "codigos": [
+    "1.1",
+    "1.2",
+    "1.4",
+    "2.1"
+   ]
+  },
+  {
+   "fecha": "2026-08-12",
+   "titulo": "Dictamen de mayoría (Orden del Día 209)",
+   "camara": "Diputados",
+   "detalle": "Las comisiones firman un dictamen de mayoría con modificaciones (39 firmas y una disidencia, de la diputada Scaglia) y tres dictámenes de minoría que aconsejan el rechazo (Castagneto y otros, Coletta y Del Caño). Se imprime el 18 de agosto como Orden del Día 209/2026.",
+   "codigos": [
+    "2.4",
+    "3.1"
+   ]
+  },
+  {
+   "fecha": "2026-08-26",
+   "titulo": "Sesión especial y media sanción",
+   "camara": "Diputados",
+   "detalle": "En la 6.ª reunión (5.ª sesión ordinaria especial del 144.º período) la Cámara aprueba el dictamen de mayoría. A las 22:52 se vota en general: 139 votos afirmativos contra 110, con 2 abstenciones. Una moción de votar por títulos se aprueba (143 a 108) y los cuatro títulos se aprueban en forma nominal con el mismo resultado (139 a 110) entre las 23:00 y las 23:06. Según el resumen de la HCDN, se aprobó sin modificaciones y se comunicó al Senado. La misma sesión trató la carta orgánica del Banco Central (O.D. 211) y el acuerdo Mercosur-Singapur (O.D. 208).",
+   "codigos": [
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.1"
+   ]
+  },
+  {
+   "fecha": "2026-08-27",
+   "titulo": "Ingreso al Senado (CD-8/26)",
+   "camara": "Senado",
+   "detalle": "El proyecto ingresa a la mesa de entradas del Senado como CD-8/26 (0008-CD-2026).",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2026-09-04",
+   "titulo": "Giro a comisiones del Senado",
+   "camara": "Senado",
+   "detalle": "Se gira a las comisiones de Justicia y Asuntos Penales, y de Presupuesto y Hacienda.",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2026-09-10",
+   "titulo": "Dictamen en el Senado (Orden del Día 372)",
+   "camara": "Senado",
+   "detalle": "El dictamen de mayoría, firmado el 9 de septiembre por quince senadores y con disidencias parciales de Vischi y Losada, ingresa el 10 de septiembre como Orden del Día 372/2026. El senador Capitanich firma un dictamen de minoría que aconseja el rechazo (Anexo del 17 de septiembre).",
+   "codigos": [
+    "5.1",
+    "5.3"
+   ]
+  },
+  {
+   "fecha": "2026-09-17",
+   "titulo": "Sanción definitiva en el Senado",
+   "camara": "Senado",
+   "detalle": "En la 10.ª reunión (7.ª sesión ordinaria), abierta a las 11:23, el Senado da cuenta del expediente y lo trata como punto 22 del sumario. Informa el senador Olivera Lucero; hablan, entre otros, Capitanich, Bahl, Salino, Schneider, Mayans y Bullrich. Salino propone cambios (entre ellos, sobre las personas expuestas políticamente) y el miembro informante no los acepta. A las 17:25 se aprueba en general por 44 votos contra 23 y los cuatro títulos se aprueban con el mismo resultado hasta las 17:33: el texto de Diputados no cambia y es ley.",
+   "codigos": [
+    "5.4",
+    "5.5",
+    "7.1"
+   ]
+  },
+  {
+   "fecha": "2026-10-08",
+   "titulo": "Promulgación expresa (Decreto 1160/2026)",
+   "camara": "Poder Ejecutivo",
+   "detalle": "El Poder Ejecutivo promulga la ley por el Decreto 1160/2026, firmado por el presidente Milei, el jefe de Gabinete Santilli y el ministro de Economía Caputo, sin observaciones (art. 78 CN). El texto está fechado el 8 de octubre; la ficha del Senado lo registra el 9.",
+   "codigos": [
+    "7.2"
+   ]
+  },
+  {
+   "fecha": "2026-10-09",
+   "titulo": "Publicación en el Boletín Oficial",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La ley se publica en el Boletín Oficial N.º 36.010 (aviso 348757), junto con el decreto de promulgación (aviso 348758). Según su artículo 19, rige desde el día de su publicación, con excepción de los artículos 13 y 16.",
+   "codigos": [
+    "7.4",
+    "8.4"
+   ]
+  },
+  {
+   "fecha": "2026-11-12",
+   "titulo": "Resolución General 5927/2026 de ARCA",
+   "camara": "Poder Ejecutivo",
+   "detalle": "ARCA reglamenta el régimen especial de reducción de multas por infracciones formales (50 % del importe) que crea el título III de la ley.",
+   "codigos": [
+    "8.1"
+   ]
+  }
+ ],
+ "votos": [
+  {
+   "id": "D1",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2026-08-26",
+   "hora": "22:52",
+   "que": "O.D. 209. Dictamen de mayoría con modificaciones. En general",
+   "afirm": 139,
+   "neg": 110,
+   "abst": 2,
+   "aus": 5,
+   "sv": 1,
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5974",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Acta 9 del sitio de votaciones de la HCDN (no se dispone del Diario de Sesiones)",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "D2",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2026-08-26",
+   "hora": "22:56",
+   "que": "Moción de votar el proyecto por títulos",
+   "afirm": 143,
+   "neg": 108,
+   "abst": 0,
+   "aus": 5,
+   "sv": 1,
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5975",
+   "nota": "Moción de la diputada Rodríguez Machado, aprobada en votación nominal (acta 10)",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  },
+  {
+   "id": "D3",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2026-08-26",
+   "hora": "23:06",
+   "que": "O.D. 209. Título IV (artículos 19 y 20)",
+   "afirm": 139,
+   "neg": 110,
+   "abst": 2,
+   "aus": 5,
+   "sv": 1,
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5979",
+   "nota": "Los cuatro títulos se votaron en forma nominal con el mismo resultado (actas 11 a 14, de las 23:00 a las 23:06). Con este título quedó sancionado el proyecto",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  },
+  {
+   "id": "S1",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-09-17",
+   "hora": "17:25",
+   "que": "O.D. 372/26. En general",
+   "afirm": 44,
+   "neg": 23,
+   "abst": 0,
+   "aus": 5,
+   "sv": 0,
+   "url": "documentos/27826_5.5_HSN_2026-09-17_actas-4-a-8.pdf",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Acta 4 de la versión taquigráfica, que está pendiente de aprobación",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "S2",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-09-17",
+   "hora": "17:33",
+   "que": "O.D. 372/26. Título IV (artículos 19 y 20)",
+   "afirm": 44,
+   "neg": 23,
+   "abst": 0,
+   "aus": 5,
+   "sv": 0,
+   "url": "documentos/27826_5.5_HSN_2026-09-17_actas-4-a-8.pdf",
+   "nota": "Los cuatro títulos se votaron por medios electrónicos, uno por uno, con el mismo resultado (actas 5 a 8, de las 17:27 a las 17:33). El miembro informante, senador Olivera Lucero, no aceptó modificaciones; con este título el proyecto quedó sancionado",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  }
+ ],
+ "tiempos": {
+  "dias_total": 55,
+  "dias_ingreso_a_media_sancion": 33,
+  "dias_senado": 22,
+  "dias_sancion_a_promulgacion": 21,
+  "mediana_universo": 758.5,
+  "n_universo": 94,
+  "mas_rapida_que": 89
+ },
+ "cuadro_comparado": {
+  "articulos_proyecto": 16,
+  "articulos_dictamen": 20,
+  "articulos_media_sancion": 20,
+  "articulos_texto_final": 20,
+  "sin_cambios_de_fondo": 3,
+  "ajustes_de_redaccion": 11,
+  "reformulados": 2,
+  "nuevos": 4,
+  "eliminados": 0,
+  "cambios_en_el_recinto_de_diputados": 0,
+  "cambios_en_el_senado": 0
+ },
+ "principales_cambios": [
+  "El proyecto del Poder Ejecutivo (0006-PE-2026, Mensaje 223/2026) tenía 16 artículos. Modificaba la ley 27.799 («Inocencia Fiscal»), sancionada en diciembre de 2025: abría el régimen simplificado de la declaración jurada de Ganancias a todas las personas humanas y sucesiones indivisas residentes, redefinía la «discrepancia significativa» con la que ARCA puede impugnar la declaración (15 % de diferencia, umbral mínimo del 5 % del monto del artículo 1° del Régimen Penal Tributario, o facturas apócrifas), limitaba el uso de presunciones, preveía el reintegro en 45 días si se revoca la impugnación y fijaba reglas para los fondos canalizados por el sistema financiero; además, reemplazaba las multas de la ley 25.191 (trabajadores rurales, RENATRE) por escalas con actualización anual por UVA.",
+  "El dictamen de mayoría de Diputados (Orden del Día 209, del 12 de agosto de 2026) llegó a 20 artículos: agregó un artículo nuevo, el 2 (reducción del 25 % de las multas formales de la ley 11.683 para MiPyMEs y personas humanas, art. 49 bis), el artículo 38 bis de la ley 27.799 (que enumera a los funcionarios públicos alcanzados) con su efecto en el artículo 38 (pueden presentar la declaración simplificada, pero sin sus beneficios), una excepción de vigencia para esos funcionarios y un nuevo título III con un régimen especial de reducción del 50 % de multas por infracciones formales (arts. 17 y 18). Cotejada con el proyecto, la ley deja 3 artículos iguales, 11 con ajustes menores (de redacción o de numeración cruzada), 2 modificados (3 y 13) y 4 nuevos (2, 4, 17 y 18).",
+  "Según el resumen de la sesión de la HCDN, Diputados aprobó el dictamen sin modificaciones el 26 de agosto de 2026, a los 33 días del ingreso: 139 votos afirmativos contra 110, con 2 abstenciones, y lo mismo en cada uno de los cuatro títulos. No se dispone del Diario de Sesiones con el debate.",
+  "El Senado no cambió el texto de Diputados. Lo aprobó el 17 de septiembre de 2026, a los 22 días de la media sanción, por 44 votos afirmativos contra 23, con el mismo resultado en cada título. El miembro informante, senador Olivera Lucero, no aceptó las modificaciones que propuso el senador Salino. La versión taquigráfica de esa sesión figura como pendiente de aprobación.",
+  "La ley se promulgó por el Decreto 1160/2026 (8 de octubre de 2026) y se publicó el 9 de octubre; rige desde su publicación, con excepción de los artículos 13 y 16. La Resolución General 5927/2026 de ARCA (12 de noviembre) reglamentó el régimen especial de reducción de multas."
+ ],
+ "vida_posterior": {
+  "normas_vinculadas": 2,
+  "reglamentarias_relacionadas": 1,
+  "modifican_o_complementan": 2,
+  "decreto_promulgacion": 1,
+  "normas_que_modifica": 3
+ },
+ "documentos": [
+  {
+   "codigo": "1.1",
+   "etapa": "1 Origen",
+   "documento": "Proyecto de ley con sus fundamentos",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27826_1.1_HCDN_2026-07-24_proyecto-y-mensaje-223-2026.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Proyecto del Poder Ejecutivo (16 artículos) con la nota de remisión del 23/07/2026 y el Mensaje 223/2026, firmado por Milei, Santilli, Pettovello y Caputo; 13 páginas",
+   "url": ""
+  },
+  {
+   "codigo": "1.2",
+   "etapa": "1 Origen",
+   "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27826_1.1_HCDN_2026-07-24_proyecto-y-mensaje-223-2026.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Mensaje 223/2026 (23/07/2026) va dentro del mismo PDF del proyecto. No hay tratado adjunto",
+   "url": ""
+  },
+  {
+   "codigo": "1.3",
+   "etapa": "1 Origen",
+   "documento": "Proyectos acumulados o conexos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El dictamen trata solo el expediente 0006-PE-2026; no figuran proyectos acumulados",
+   "url": ""
+  },
+  {
+   "codigo": "1.4",
+   "etapa": "1 Origen",
+   "documento": "Ficha del expediente y Boletines de Asuntos Entrados",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27826_1.4_HCDN_s-f_ficha-expediente-0006-PE-2026.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente 0006-PE-2026 (en el Senado, 0008-CD-2026); Trámite Parlamentario N.º 98 del 24/07/2026",
+   "url": ""
+  },
+  {
+   "codigo": "2.1",
+   "etapa": "2 Comisiones origen",
+   "documento": "Giro a comisiones (Trámite Parlamentario)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27826_1.4_HCDN_s-f_ficha-expediente-0006-PE-2026.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Presupuesto y Hacienda, y Legislación Penal, en Diputados. En el Senado: Justicia y Asuntos Penales, y Presupuesto y Hacienda",
+   "url": ""
+  },
+  {
+   "codigo": "2.2",
+   "etapa": "2 Comisiones origen",
+   "documento": "Convocatorias y asistencia a reuniones de comisión",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.4",
+   "etapa": "2 Comisiones origen",
+   "documento": "Dictamen de comisión (mayoría y disidencias)",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27826_2.4_HCDN_2026-08-18_orden-del-dia-209.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Orden del Día 209/2026: dictamen de mayoría con modificaciones del 12/08/2026 (39 firmas y una disidencia, de la diputada Scaglia) y tres dictámenes de minoría que aconsejan el rechazo (Castagneto y otros, Coletta y Del Caño); impreso el 18/08/2026; 21 páginas",
+   "url": ""
+  },
+  {
+   "codigo": "2.5",
+   "etapa": "2 Comisiones origen",
+   "documento": "Informes técnicos (OPC, Biblioteca)",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.6",
+   "etapa": "2 Comisiones origen",
+   "documento": "Delegación en comisión (art. 79 CN)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en el recinto; no hubo delegación en comisión",
+   "url": ""
+  },
+  {
+   "codigo": "3.1",
+   "etapa": "3 Sesión origen",
+   "documento": "Orden del Día (dictamen impreso)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27826_2.4_HCDN_2026-08-18_orden-del-dia-209.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Orden del Día 209/2026, impreso el 18/08/2026, con término del artículo 113 el 27/08/2026",
+   "url": ""
+  },
+  {
+   "codigo": "3.2",
+   "etapa": "3 Sesión origen",
+   "documento": "Convocatoria, plan de labor y acta de Labor Parlamentaria",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Descartado por decisión de Martin (15/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "3.3",
+   "etapa": "3 Sesión origen",
+   "documento": "Versión taquigráfica o Diario de Sesiones",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Diario de Sesiones del 26/08/2026 (6.ª reunión, 5.ª sesión ordinaria especial) no está publicado en la carpeta de la HCDN, que solo tiene el resumen de la sesión; por eso no se dispone del debate de Diputados. Martin aportó el enlace al video de la sesión",
+   "url": "https://www.youtube.com/watch?v=CmelrCKkOPg&list=PLJXExP_6-OFA&index=11"
+  },
+  {
+   "codigo": "3.4",
+   "etapa": "3 Sesión origen",
+   "documento": "Acta de votación nominal en general",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "Sitio de votaciones de la HCDN (sin copia)",
+   "mas": 0,
+   "nota": "Acta 9 del 26/08/2026 (22:52): votación en general, en el sitio de votaciones de la HCDN (consultada el 16/12/2026; no se guardó copia)",
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5974"
+  },
+  {
+   "codigo": "3.5",
+   "etapa": "3 Sesión origen",
+   "documento": "Actas de votación en particular",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "Sitio de votaciones de la HCDN (sin copia)",
+   "mas": 3,
+   "nota": "Actas 11 a 14 (23:00 a 23:06): títulos I a IV, votados en forma nominal, en el sitio de votaciones de la HCDN (sin copia)",
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5979"
+  },
+  {
+   "codigo": "3.6",
+   "etapa": "3 Sesión origen",
+   "documento": "Composición de la cámara ese día",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "Sitio de votaciones de la HCDN (sin copia)",
+   "mas": 0,
+   "nota": "Presentes y ausentes en cada acta del sitio de votaciones de la HCDN (257 miembros)",
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5974"
+  },
+  {
+   "codigo": "3.7",
+   "etapa": "3 Sesión origen",
+   "documento": "Moción de tratamiento sobre tablas y su votación",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "Sitio de votaciones de la HCDN (sin copia)",
+   "mas": 0,
+   "nota": "Acta 10 (22:56): moción de votar el proyecto por títulos, de la diputada Rodríguez Machado, aprobada por 143 votos contra 108. Se trató con dictamen: no hubo moción sobre tablas",
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5975"
+  },
+  {
+   "codigo": "3.8",
+   "etapa": "3 Sesión origen",
+   "documento": "Inserciones y fundamentos de voto escritos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se buscaron las inserciones de este proyecto",
+   "url": ""
+  },
+  {
+   "codigo": "4.1",
+   "etapa": "4 Media sanción",
+   "documento": "Texto aprobado por la cámara de origen",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27826_2.4_HCDN_2026-08-18_orden-del-dia-209.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Según el resumen de la sesión, el proyecto se aprobó sin modificaciones respecto del dictamen de mayoría; el texto aprobado es el del dictamen (O.D. 209). No se dispone del Diario con el texto de la sanción",
+   "url": ""
+  },
+  {
+   "codigo": "4.2",
+   "etapa": "4 Media sanción",
+   "documento": "Nota de remisión a la cámara revisora",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "5.1",
+   "etapa": "5 Cámara revisora",
+   "documento": "Giro y dictamen de comisión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "",
+   "ubicacion": "Ficha en el sitio del Senado (sin copia)",
+   "mas": 0,
+   "nota": "Ficha del expediente CD-8/26 en el sitio del Senado (consultada el 16/12/2026; no se guardó copia): ingreso a mesa de entradas el 27/08/2026, giro a Justicia y Asuntos Penales y a Presupuesto y Hacienda el 04/09/2026, dictamen ingresado el 10/09/2026 (Orden del Día 372/2026) y se da cuenta el 17/09/2026 (D.A.E. 69/2026)",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/8.26/CD/PL"
+  },
+  {
+   "codigo": "5.3",
+   "etapa": "5 Cámara revisora",
+   "documento": "Orden del Día de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27826_5.3_HSN_2026-09-10_orden-del-dia-372.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Orden del Día 372/2026 (10/09/2026): dictamen conjunto de las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda, firmado el 9/09/2026 por quince senadores (Guzmán Coraita, Monteverde, Pagotto, Schneider, Bullrich, Atauche, Monte de Oca, Olivera Lucero, Juez, Abdala, Huala, Juri, Arce, Cristina y Fama), con disidencias parciales de Vischi y Losada; pasa directamente al orden del día (art. 110 del reglamento). El Anexo del 17/09/2026 trae el dictamen de minoría del senador Capitanich, que aconseja el rechazo",
+   "url": ""
+  },
+  {
+   "codigo": "5.4",
+   "etapa": "5 Cámara revisora",
+   "documento": "Versión taquigráfica o Diario de la sesión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27826_5.4_HSN_2026-09-17_vt-sesion-ordinaria-pendiente-de-aprobacion.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Versión taquigráfica del 17/09/2026 (10.ª reunión, 7.ª sesión pública ordinaria del 144.º período); el asunto es el punto 22 del sumario; 173 páginas. El documento figura como «pendiente de aprobación» y con actas provisorias sujetas a revisión",
+   "url": ""
+  },
+  {
+   "codigo": "5.5",
+   "etapa": "5 Cámara revisora",
+   "documento": "Actas de votación nominal de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27826_5.5_HSN_2026-09-17_actas-4-a-8.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Actas 4 a 8: en general (acta 4) y títulos I a IV (actas 5 a 8), extraídas del Apéndice de la versión taquigráfica (provisoria)",
+   "url": ""
+  },
+  {
+   "codigo": "6.1",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Texto con las modificaciones de la revisora",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado aprobó el texto de Diputados sin modificaciones",
+   "url": ""
+  },
+  {
+   "codigo": "6.2",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Sesión de aceptación o insistencia (taquigráfica y acta)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado sancionó el texto de Diputados sin modificaciones; no hubo vuelta a la cámara de origen",
+   "url": ""
+  },
+  {
+   "codigo": "6.3",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Cuadro comparado de versiones",
+   "estado": "encontrado",
+   "fuente": "ELAB",
+   "archivo": "27826_6.3_ELAB_2026-12-16_cuadro-comparado.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo, dictamen de mayoría de Diputados (Orden del Día 209, que coincide con el texto sancionado) y texto de la ley, artículo por artículo",
+   "url": ""
+  },
+  {
+   "codigo": "7.1",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
+   "estado": "encontrado en otro documento",
+   "fuente": "BO",
+   "archivo": "27826_7.4_BO_2026-10-09_ley-27826-aviso-348757.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Texto de la ley sancionada el 17/09/2026, registrada bajo el N.º 27.826, en la publicación del Boletín Oficial",
+   "url": ""
+  },
+  {
+   "codigo": "7.2",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Decreto de promulgación o constancia de promulgación tácita",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27826_7.2_BO_2026-10-09_decreto-1160-2026-aviso-348758.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Decreto 1160/2026 del 08/10/2026 (promulgación expresa, art. 78 CN)",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348758/20261009"
+  },
+  {
+   "codigo": "7.3",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Veto, promulgación parcial e insistencia",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Promulgada sin observaciones",
+   "url": ""
+  },
+  {
+   "codigo": "7.4",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Publicación en el Boletín Oficial",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27826_7.4_BO_2026-10-09_ley-27826-aviso-348757.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Boletín Oficial N.º 36.010 del 09/10/2026, aviso 348757",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348757/20261009"
+  },
+  {
+   "codigo": "7.5",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Fe de erratas de la comunicación intercámaras",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se registra una fe de erratas en la ficha del Senado ni en la sesión",
+   "url": ""
+  },
+  {
+   "codigo": "8.1",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Decretos reglamentarios y resoluciones",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27826_8.1_INFOLEG_2026-11-12_resolucion-general-5927-2026-agencia-de-recaudacion-y-control-aduanero-texto.htm",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Resolución General 5927/2026 de ARCA (12/11/2026), que reglamenta el régimen especial de reducción de multas del título III",
+   "url": ""
+  },
+  {
+   "codigo": "8.2",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Normas que la modifican, complementan, derogan o suspenden",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27826_8.2_INFOLEG_s-f_normas-que-la-modifican-o-complementan-listado.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Listados de InfoLeg: la ley modifica o complementa tres normas (leyes 11.683, 25.191 y 27.799) y la complementan dos: el Decreto 1160/2026 y la Resolución General 5927/2026 de ARCA",
+   "url": ""
+  },
+  {
+   "codigo": "8.4",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Texto actualizado y ficha InfoLeg",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27826_8.4_INFOLEG_s-f_ficha-infoleg.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Ficha y texto original de InfoLeg (no hay texto actualizado: InfoLeg no registra modificaciones del texto de la ley)",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=1&id=431078"
+  },
+  {
+   "codigo": "9.1",
+   "etapa": "9 Contexto",
+   "documento": "DNU previos o conexos y Comisión Bicameral",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "9.2",
+   "etapa": "9 Contexto",
+   "documento": "Cobertura de prensa y declaraciones oficiales",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  }
+ ],
+ "generado": "2026-12-16"
+}
