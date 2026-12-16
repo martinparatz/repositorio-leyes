@@ -14,5 +14,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27756 Movilidad previsional (vetada) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [interactivo](leyes/27756/interactivo.html) | [json](leyes/27756/ley.json) |
 | 27790 Emergencia en Bahía Blanca (vetada) | [ficha](leyes/27790/ficha.html) | [informe](leyes/27790/informe.html) | [interactivo](leyes/27790/interactivo.html) | [json](leyes/27790/ley.json) |
 | 27798 Presupuesto 2026 | [ficha](leyes/27798/ficha.html) | [informe](leyes/27798/informe.html) | [interactivo](leyes/27798/interactivo.html) | [json](leyes/27798/ley.json) |
+| 27805 Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [interactivo](leyes/27805/interactivo.html) | [json](leyes/27805/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.

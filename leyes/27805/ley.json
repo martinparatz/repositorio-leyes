@@ -1,0 +1,698 @@
+{
+ "ley": {
+  "numero": "27805",
+  "nombre": "Regularización de armas de fuego y prórroga del Programa Nacional de Entrega Voluntaria de Armas de Fuego (Ley 26.216)",
+  "expediente": "0007-PE-2024 (en el Senado: CD-20/24)",
+  "origen": "Poder Ejecutivo (Javier Milei)",
+  "camara_origen": "Diputados",
+  "tipo": "formación simple (art. 81 CN): media sanción de Diputados el 01/10/2024; el Senado, cámara revisora, la sancionó sin modificaciones el 14/05/2026",
+  "sancion": "2026-05-14",
+  "promulgacion": "Promulgación de hecho (art. 80 CN), 10/06/2026",
+  "publicacion_bo": "2026-06-18",
+  "aviso_bo": "343270",
+  "infoleg_id": "426779"
+ },
+ "eventos": [
+  {
+   "fecha": "2024-05-15",
+   "titulo": "Ingreso a Diputados",
+   "camara": "Diputados",
+   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Nicolás Posse y la ministra de Seguridad Patricia Bullrich) envía el proyecto de ley de regularización de armas de fuego y prórroga del Programa Nacional de Entrega Voluntaria de Armas de Fuego (Mensaje 26/2024, expediente 0007-PE-2024), de 7 artículos. Se publica en el Trámite Parlamentario N.º 55 y se gira a las comisiones de Seguridad Interior, de Legislación Penal y de Presupuesto y Hacienda.",
+   "codigos": [
+    "1.1",
+    "1.2",
+    "1.4",
+    "2.1"
+   ]
+  },
+  {
+   "fecha": "2024-06-25",
+   "titulo": "Dictamen de comisiones (Orden del Día 172)",
+   "camara": "Diputados",
+   "detalle": "Tras reuniones de comisiones el 12 y el 25 de junio, las tres comisiones firman un dictamen de mayoría con modificaciones, de 6 artículos, con más de 40 firmas y cuatro disidencias parciales, y un dictamen de minoría de 7 artículos (21 firmas) que mantenía el proyecto del Ejecutivo con otros cambios. Se imprime el 28 de junio como Orden del Día 172/2024.",
+   "codigos": [
+    "1.3",
+    "2.4",
+    "3.1"
+   ]
+  },
+  {
+   "fecha": "2024-10-01",
+   "titulo": "Sesión especial y media sanción",
+   "camara": "Diputados",
+   "detalle": "La sesión especial, convocada para las 11:30, llega al proyecto a la tarde. Informa la diputada Rodríguez Machado. La Cámara aprueba el dictamen de mayoría en general por 142 votos contra 89 y 1 abstención (19:01); en particular, aprueba a mano alzada los artículos 1, 3, 4 y 5 y el artículo 2, en votación nominal, por 125 votos contra 94 y 13 abstenciones (19:09). Habló además el diputado Soria, entre otros.",
+   "codigos": [
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "4.1"
+   ]
+  },
+  {
+   "fecha": "2024-10-03",
+   "titulo": "Ingreso al Senado",
+   "camara": "Senado",
+   "detalle": "El proyecto ingresa al Senado como CD-20/24 (Mesa de Entradas el 3 de octubre; se le da cuenta el 24 de abril de 2025 según la ficha) y se gira el 4 de octubre a las comisiones de Seguridad Interior y Narcotráfico y de Justicia y Asuntos Penales.",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2024-11-13",
+   "titulo": "Primer dictamen en el Senado (Orden del Día 218)",
+   "camara": "Senado",
+   "detalle": "Las dos comisiones firman, con 13 firmas, un dictamen favorable al texto de Diputados (que tiene a la vista los proyectos S-643/23 de la senadora Fernández Sagasti y S-817/24 de la senadora Losada), que pasa directamente al orden del día. El senador Parrilli presenta un dictamen de minoría (anexo del 5 de diciembre). El proyecto no llega al recinto.",
+   "codigos": [
+    "5.3"
+   ]
+  },
+  {
+   "fecha": "2026-03-04",
+   "titulo": "Vuelta a comisión por renovación bienal",
+   "camara": "Senado",
+   "detalle": "Por la renovación bienal del Cuerpo caduca el Orden del Día 218/2024 y, según el artículo 106 del Reglamento, el expediente vuelve a comisión. Se gira de nuevo a las comisiones de Seguridad Interior y Narcotráfico y de Justicia y Asuntos Penales el 5 de marzo.",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2026-04-22",
+   "titulo": "Segundo dictamen en el Senado (Orden del Día 21)",
+   "camara": "Senado",
+   "detalle": "Las comisiones firman un nuevo dictamen favorable, sin modificaciones, con 16 firmas y ninguna disidencia, con la senadora Losada a la cabeza; tiene a la vista el proyecto S-537/26 de la senadora Fernández Sagasti. Pasa directamente al orden del día (art. 110 del Reglamento).",
+   "codigos": [
+    "5.3"
+   ]
+  },
+  {
+   "fecha": "2026-05-14",
+   "titulo": "Sanción definitiva en el Senado",
+   "camara": "Senado",
+   "detalle": "En la sesión ordinaria, abierta a las 15:23 y conducida en este punto por el presidente provisional Abdala, informa la senadora Losada y hablan los senadores Soria y Fernández Sagasti; cierra la senadora Bullrich. Se vota por medios electrónicos: en general 40 votos afirmativos contra 26; artículos 1 a 3, 40 contra 26; artículo 4 (programa de entrega voluntaria), 64 contra 2 que, con los votos aclarados a viva voz, fue 66 a 0; artículos 5 y 6, 40 contra 24. El texto no se modifica.",
+   "codigos": [
+    "5.4",
+    "5.5",
+    "7.1"
+   ]
+  },
+  {
+   "fecha": "2026-06-10",
+   "titulo": "Promulgación de hecho",
+   "camara": "Poder Ejecutivo",
+   "detalle": "El Poder Ejecutivo no veta ni promulga por decreto: la ley queda promulgada de hecho el 10 de junio (art. 80 CN), según la ficha del Senado. No hay decreto de promulgación.",
+   "codigos": [
+    "7.2"
+   ]
+  },
+  {
+   "fecha": "2026-06-18",
+   "titulo": "Publicación en el Boletín Oficial",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La ley se publica en el Boletín Oficial N.º 35.932 (aviso 343270), con la certificación de la promulgación de hecho del 17 de junio. Rige a los 30 días siguientes al de su publicación.",
+   "codigos": [
+    "7.4",
+    "8.4"
+   ]
+  }
+ ],
+ "votos": [
+  {
+   "id": "A7",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2024-10-01",
+   "hora": "19:01",
+   "que": "O.D. 172. Dictamen de mayoría. En general",
+   "afirm": 142,
+   "neg": 89,
+   "abst": 1,
+   "aus": 24,
+   "sv": 1,
+   "url": "ficha.html",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. El diputado Soria, registrado ausente, dijo su voto negativo a viva voz; el Diario lo consigna",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "A8",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2024-10-01",
+   "hora": "19:09",
+   "que": "O.D. 172. Artículo 2 (votación nominal pedida para este artículo)",
+   "afirm": 125,
+   "neg": 94,
+   "abst": 13,
+   "aus": 24,
+   "sv": 1,
+   "url": "ficha.html",
+   "nota": "Los artículos 1, 3, 4 y 5 se votaron a mano alzada y el 6 es de forma",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "2693",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-05-14",
+   "hora": "22:18",
+   "que": "O.D. 21/26. En general",
+   "afirm": 40,
+   "neg": 26,
+   "abst": 0,
+   "aus": 6,
+   "sv": 0,
+   "url": "documentos/27805_5.5_HSN_2026-05-14_acta-2693.pdf",
+   "nota": "Mayoría: más de la mitad de los votos emitidos",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "2694",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-05-14",
+   "hora": "22:19",
+   "que": "O.D. 21/26. Artículos 1 a 3 (regularización y exención penal)",
+   "afirm": 40,
+   "neg": 26,
+   "abst": 0,
+   "aus": 6,
+   "sv": 0,
+   "url": "documentos/27805_5.5_HSN_2026-05-14_acta-2694.pdf",
+   "nota": "",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  },
+  {
+   "id": "2695",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-05-14",
+   "hora": "22:21",
+   "que": "O.D. 21/26. Artículo 4 (prórroga del programa de entrega voluntaria)",
+   "afirm": 64,
+   "neg": 2,
+   "abst": 0,
+   "aus": 6,
+   "sv": 0,
+   "url": "documentos/27805_5.5_HSN_2026-05-14_acta-2695.pdf",
+   "nota": "Las senadoras Juri y López aclararon a viva voz que votaban afirmativo; con eso el resultado fue 66 a 0, según la versión taquigráfica",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  },
+  {
+   "id": "2696",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-05-14",
+   "hora": "22:22",
+   "que": "O.D. 21/26. Artículos 5 y 6 (sanción definitiva)",
+   "afirm": 40,
+   "neg": 24,
+   "abst": 0,
+   "aus": 8,
+   "sv": 0,
+   "url": "documentos/27805_5.5_HSN_2026-05-14_acta-2696.pdf",
+   "nota": "Con esta votación el proyecto es ley",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  }
+ ],
+ "tiempos": {
+  "dias_total": 729,
+  "dias_ingreso_a_media_sancion": 139,
+  "dias_senado": 588,
+  "dias_sancion_a_promulgacion": 27,
+  "mediana_universo": 758.5,
+  "n_universo": 94,
+  "mas_rapida_que": 49
+ },
+ "cuadro_comparado": {
+  "articulos_proyecto": 7,
+  "articulos_dictamen": 6,
+  "articulos_media_sancion": 6,
+  "articulos_texto_final": 6,
+  "sin_cambios_de_fondo": 3,
+  "reformulados": 3,
+  "nuevos": 0,
+  "articulos_del_proyecto_que_no_llegaron": 1,
+  "cambios_en_el_senado": 0
+ },
+ "principales_cambios": [
+  "El proyecto del Poder Ejecutivo (7 artículos) llegó a la ley con 6: tres artículos son iguales (el plazo del programa de entrega voluntaria hasta el 31 de diciembre de 2027, la vigencia a los 30 días y la cláusula de forma), tres cambiaron de contenido y uno desapareció.",
+  "El dictamen de mayoría de Diputados (Orden del Día 172, del 25 de junio de 2024) quitó el depositario legal y la obligación de transferir el arma, limitó la regularización y la exención penal a las personas humanas, agregó la condición de que no haya imputación judicial previa por la tenencia ilegal y sumó el deber de la ANMaC de informar los peligros de la tenencia y las modalidades de entrega voluntaria.",
+  "Se eliminó el artículo 4 del proyecto, que facultaba al Poder Ejecutivo a prorrogar por igual período el término de la ley.",
+  "El Senado no cambió una coma de la media sanción. Dictaminó dos veces: el primer dictamen (noviembre de 2024) caducó con la renovación bienal y el segundo (abril de 2026) llegó al recinto el 14 de mayo de 2026.",
+  "La ley se promulgó de hecho el 10 de junio de 2026 y se publicó el 18 de junio."
+ ],
+ "vida_posterior": {
+  "normas_vinculadas": 0,
+  "reglamentarias_relacionadas": 0,
+  "modifican_o_complementan": 0,
+  "decreto_promulgacion": 0,
+  "normas_que_modifica": 3
+ },
+ "documentos": [
+  {
+   "codigo": "1.1",
+   "etapa": "1 Origen",
+   "documento": "Proyecto de ley con sus fundamentos",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27805_1.1_HCDN_2024-05-15_proyecto-0007-PE-2024.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Nota de remisión (15/05/2024), Mensaje 26/2024 y proyecto de ley del Poder Ejecutivo (7 artículos)",
+   "url": ""
+  },
+  {
+   "codigo": "1.2",
+   "etapa": "1 Origen",
+   "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27805_1.1_HCDN_2024-05-15_proyecto-0007-PE-2024.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Mensaje 26/2024, en el mismo archivo que el proyecto (sin tratado adjunto)",
+   "url": ""
+  },
+  {
+   "codigo": "1.3",
+   "etapa": "1 Origen",
+   "documento": "Proyectos acumulados o conexos",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27805_3.1_HCDN_s-f_OD-172-2024.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Proyectos tenidos a la vista en el dictamen: 2576-D-2023 (Mirabella), 3433-D-2023 (Grosso) y 1252-D-2024 (Soria)",
+   "url": ""
+  },
+  {
+   "codigo": "1.4",
+   "etapa": "1 Origen",
+   "documento": "Ficha del expediente y Boletines de Asuntos Entrados",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27805_1.4_HCDN_s-f_ficha-expediente-0007-PE-2024.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente 0007-PE-2024; Trámite Parlamentario N.º 55 del 15/05/2024",
+   "url": ""
+  },
+  {
+   "codigo": "2.1",
+   "etapa": "2 Comisiones origen",
+   "documento": "Giro a comisiones (Trámite Parlamentario)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27805_1.4_HCDN_s-f_ficha-expediente-0007-PE-2024.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Seguridad Interior, Legislación Penal y Presupuesto y Hacienda",
+   "url": ""
+  },
+  {
+   "codigo": "2.2",
+   "etapa": "2 Comisiones origen",
+   "documento": "Convocatorias y asistencia a reuniones de comisión",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.4",
+   "etapa": "2 Comisiones origen",
+   "documento": "Dictamen de comisión (mayoría y disidencias)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27805_3.1_HCDN_s-f_OD-172-2024.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Dictamen de mayoría con modificaciones y dictamen de minoría, ambos del 25/06/2024 (Orden del Día 172/2024)",
+   "url": ""
+  },
+  {
+   "codigo": "2.5",
+   "etapa": "2 Comisiones origen",
+   "documento": "Informes técnicos (OPC, Biblioteca)",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.6",
+   "etapa": "2 Comisiones origen",
+   "documento": "Delegación en comisión (art. 79 CN)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en el recinto; no hubo delegación en comisión",
+   "url": ""
+  },
+  {
+   "codigo": "3.1",
+   "etapa": "3 Sesión origen",
+   "documento": "Orden del Día (dictamen impreso)",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27805_3.1_HCDN_s-f_OD-172-2024.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Orden del Día 172/2024 (impreso el 28/06/2024, con fe de erratas)",
+   "url": ""
+  },
+  {
+   "codigo": "3.2",
+   "etapa": "3 Sesión origen",
+   "documento": "Convocatoria, plan de labor y acta de Labor Parlamentaria",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Descartado por decisión de Martin (15/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "3.3",
+   "etapa": "3 Sesión origen",
+   "documento": "Versión taquigráfica o Diario de Sesiones",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "mas": 0,
+   "nota": "Diario de Sesiones del 01/10/2024 (12.ª reunión, 9.ª sesión especial del 142.º período ordinario)",
+   "url": ""
+  },
+  {
+   "codigo": "3.4",
+   "etapa": "3 Sesión origen",
+   "documento": "Acta de votación nominal en general",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "mas": 0,
+   "nota": "Acta Nº 7 en el Apéndice del Diario de Sesiones del 01/10/2024 (pág. 1405)",
+   "url": ""
+  },
+  {
+   "codigo": "3.5",
+   "etapa": "3 Sesión origen",
+   "documento": "Actas de votación en particular",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "mas": 0,
+   "nota": "Acta Nº 8 (artículo 2) en el Apéndice del Diario de Sesiones del 01/10/2024 (pág. 1417); los artículos 1, 3, 4 y 5 se votaron a mano alzada",
+   "url": ""
+  },
+  {
+   "codigo": "3.6",
+   "etapa": "3 Sesión origen",
+   "documento": "Composición de la cámara ese día",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "mas": 0,
+   "nota": "Actas de votación nominal del Apéndice del Diario (257 miembros)",
+   "url": ""
+  },
+  {
+   "codigo": "3.7",
+   "etapa": "3 Sesión origen",
+   "documento": "Moción de tratamiento sobre tablas y su votación",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se trató con dictamen impreso (Orden del Día 172/2024), en una sesión especial",
+   "url": ""
+  },
+  {
+   "codigo": "3.8",
+   "etapa": "3 Sesión origen",
+   "documento": "Inserciones y fundamentos de voto escritos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se buscaron las inserciones de este proyecto en el Diario",
+   "url": ""
+  },
+  {
+   "codigo": "4.1",
+   "etapa": "4 Media sanción",
+   "documento": "Texto aprobado por la cámara de origen",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27805_4.1_HSN_2024-10-01_texto-media-sancion-cd-20-24.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Texto de la media sanción del 01/10/2024 comunicado al Senado (CD-20/24); escaneo",
+   "url": ""
+  },
+  {
+   "codigo": "4.2",
+   "etapa": "4 Media sanción",
+   "documento": "Nota de remisión a la cámara revisora",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "5.1",
+   "etapa": "5 Cámara revisora",
+   "documento": "Giro y dictamen de comisión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27805_5.1_HSN_s-f_ficha-expediente-cd-20-24.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente CD-20/24: giro a Seguridad Interior y Narcotráfico y a Justicia y Asuntos Penales el 04/10/2024 y nuevo giro el 05/03/2026",
+   "url": ""
+  },
+  {
+   "codigo": "5.3",
+   "etapa": "5 Cámara revisora",
+   "documento": "Orden del Día de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27805_5.3_HSN_s-f_OD-21-2026.pdf",
+   "ubicacion": "",
+   "mas": 2,
+   "nota": "Orden del Día 21/2026 (22/04/2026), y el anterior, Orden del Día 218/2024 (13/11/2024, caducó) con su anexo de dictamen en minoría",
+   "url": ""
+  },
+  {
+   "codigo": "5.4",
+   "etapa": "5 Cámara revisora",
+   "documento": "Versión taquigráfica o Diario de la sesión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27805_5.4_HSN_2026-05-14_vt-sesion-ordinaria.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Versión taquigráfica del 14/05/2026 (4.ª reunión, 3.ª sesión ordinaria del período 144.º); en CONGRESO\\HSN\\144 - 2026\\VT-14-05-2026-OR-03.pdf",
+   "url": ""
+  },
+  {
+   "codigo": "5.5",
+   "etapa": "5 Cámara revisora",
+   "documento": "Actas de votación nominal de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27805_5.5_HSN_2026-05-14_acta-2693.pdf",
+   "ubicacion": "",
+   "mas": 3,
+   "nota": "Actas 2693 a 2696 (actas 6 a 9 de la sesión): en general, artículos 1 a 3, artículo 4 y artículos 5 y 6",
+   "url": ""
+  },
+  {
+   "codigo": "6.1",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Texto con las modificaciones de la revisora",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado aprobó el texto de Diputados sin modificaciones",
+   "url": ""
+  },
+  {
+   "codigo": "6.2",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Sesión de aceptación o insistencia (taquigráfica y acta)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado sancionó el texto de Diputados sin modificaciones; no hubo vuelta a la cámara de origen",
+   "url": ""
+  },
+  {
+   "codigo": "6.3",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Cuadro comparado de versiones",
+   "estado": "encontrado",
+   "fuente": "ELAB",
+   "archivo": "27805_6.3_ELAB_2026-12-16_cuadro-comparado.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Elaboración propia: proyecto original, dictamen y texto de la ley",
+   "url": ""
+  },
+  {
+   "codigo": "7.1",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27805_7.1_HSN_2026-05-14_texto-sancionado-ley-27805.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Texto sancionado del 14/05/2026, registrado bajo el N.º 27.805; escaneo",
+   "url": ""
+  },
+  {
+   "codigo": "7.2",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Decreto de promulgación o constancia de promulgación tácita",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27805_7.4_BO_2026-06-18_ley-27805-aviso-343270.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Promulgación de hecho el 10/06/2026 (art. 80 CN): no hay decreto; la certificación de la Dirección de Secretaría General Administrativa del 17/06/2026 figura al pie de la ley publicada",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/343270/20260618"
+  },
+  {
+   "codigo": "7.3",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Veto, promulgación parcial e insistencia",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Promulgada de hecho, sin observaciones",
+   "url": ""
+  },
+  {
+   "codigo": "7.4",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Publicación en el Boletín Oficial",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27805_7.4_BO_2026-06-18_ley-27805-aviso-343270.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Boletín Oficial N.º 35.932 del 18/06/2026, aviso 343270",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/343270/20260618"
+  },
+  {
+   "codigo": "7.5",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Fe de erratas de la comunicación intercámaras",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se registran",
+   "url": ""
+  },
+  {
+   "codigo": "8.1",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Decretos reglamentarios y resoluciones",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "InfoLeg no registra normas que la reglamenten o la complementen al 16/12/2026",
+   "url": ""
+  },
+  {
+   "codigo": "8.2",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Normas que la modifican, complementan, derogan o suspenden",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27805_8.2_INFOLEG_s-f_normas-que-la-modifican-o-complementan-listado.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Listados de InfoLeg: la ley modifica o complementa tres normas (Ley 20.429, Ley 26.216 y Ley 27.690) y ninguna norma la modifica ni la complementa",
+   "url": ""
+  },
+  {
+   "codigo": "8.4",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Texto actualizado y ficha InfoLeg",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27805_8.4_INFOLEG_s-f_ficha-infoleg.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Ficha y texto original de InfoLeg",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=1&id=426779"
+  },
+  {
+   "codigo": "9.1",
+   "etapa": "9 Contexto",
+   "documento": "DNU previos o conexos y Comisión Bicameral",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "9.2",
+   "etapa": "9 Contexto",
+   "documento": "Cobertura de prensa y declaraciones oficiales",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  }
+ ],
+ "generado": "2026-12-16"
+}
