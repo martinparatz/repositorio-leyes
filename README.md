@@ -10,5 +10,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27783 PASO 2025 | [ficha](leyes/27783/ficha.html) | [informe](leyes/27783/informe.html) | [interactivo](leyes/27783/interactivo.html) | [json](leyes/27783/ley.json) |
 | 27795 Financiamiento universitario | [ficha](leyes/27795/ficha.html) | [informe](leyes/27795/informe.html) | [interactivo](leyes/27795/interactivo.html) | [json](leyes/27795/ley.json) |
 | 27739 Lavado de activos | [ficha](leyes/27739/ficha.html) | [informe](leyes/27739/informe.html) | [interactivo](leyes/27739/interactivo.html) | [json](leyes/27739/ley.json) |
+| 27750 Extradición con Brasil | [ficha](leyes/27750/ficha.html) | [informe](leyes/27750/informe.html) | [interactivo](leyes/27750/interactivo.html) | [json](leyes/27750/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.
