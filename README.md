@@ -24,5 +24,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27801 Régimen Penal Juvenil | [ficha](leyes/27801/ficha.html) | [informe](leyes/27801/informe.html) | [interactivo](leyes/27801/interactivo.html) | [json](leyes/27801/ley.json) |
 | 27826 Inocencia fiscal II | [ficha](leyes/27826/ficha.html) | [informe](leyes/27826/informe.html) | [interactivo](leyes/27826/interactivo.html) | [json](leyes/27826/ley.json) |
 | 27828 Zona Fría y subsidios al gas | [ficha](leyes/27828/ficha.html) | [informe](leyes/27828/informe.html) | [interactivo](leyes/27828/interactivo.html) | [json](leyes/27828/ley.json) |
+| 27804 Glaciares (modificación de la ley 26.639) | [ficha](leyes/27804/ficha.html) | [informe](leyes/27804/informe.html) | [interactivo](leyes/27804/interactivo.html) | [json](leyes/27804/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.
