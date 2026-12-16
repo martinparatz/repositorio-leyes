@@ -136,19 +136,20 @@
   "mas_rapida_que": 64
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
+  "articulos_proyecto": 9,
   "articulos_dictamen": 9,
   "articulos_media_sancion": 10,
   "articulos_texto_final": 10,
-  "sin_cambios_de_fondo": 8,
-  "reformulados": 1,
+  "sin_cambios_de_fondo": 3,
+  "ajustes_de_redaccion": 4,
+  "reformulados": 2,
   "nuevos": 1,
   "cambios_en_el_recinto_de_diputados": 2,
   "cambios_en_el_senado": 0
  },
  "principales_cambios": [
   "El texto de la ley es el del dictamen de mayoría de Diputados (Orden del Día 679, del 19 de noviembre de 2024) con dos cambios leídos en el recinto: se agregó la palabra «Penal» en el artículo 431 quáter y una cláusula transitoria como nuevo artículo 8. Por eso pasó de 9 a 10 artículos.",
-  "El dictamen unificó el proyecto del Poder Ejecutivo (Mensaje 45/2024) con cinco proyectos de legisladores y tuvo a la vista un sexto. No se obtuvo el texto original del Ejecutivo, por lo que el cuadro comparativo no lo incluye.",
+  "Respecto del proyecto del Poder Ejecutivo (Mensaje 45/2024), el dictamen de mayoría reescribió el ámbito de aplicación del juicio en ausencia (artículos 431 ter y 343 bis): lo limitó a los delitos del Estatuto de Roma y a los de la Convención Interamericana contra el Terrorismo, y quitó la desaparición forzada, la tortura y el financiamiento del terrorismo como categorías propias. Agregó además un plazo de cien años de preservación de los registros del juicio y la posibilidad de que los defensores interpongan recursos directamente.",
   "El juicio en ausencia se aplica únicamente a los delitos comprendidos en el Estatuto de Roma (artículos 6º, 7º, 8º y 8º bis) y en la Convención Interamericana contra el Terrorismo, y procede contra un imputado declarado rebelde que, conociendo el proceso, no se presenta o elude a la justicia, una vez hechos intentos razonables por tenerlo a derecho.",
   "El Senado no cambió el texto de Diputados. Lo aprobó el 20 de febrero de 2025 en un debate conjunto con los órdenes del día de reiterancia y de crimen organizado: 45 votos contra 22 (46 a 21 en el acta, antes de que la senadora Corpacci aclarara su voto).",
   "La ley se promulgó por el Decreto 172/2025 el 6 de marzo de 2025 y se publicó el 7 de marzo; rige a los diez días."
@@ -165,24 +166,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27784_1.1_HCDN_2024-07-12_proyecto-0009-PE-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No están el Mensaje 45/2024 ni el texto original del proyecto del Poder Ejecutivo en la carpeta; el dictamen de Diputados lo menciona (mensaje del 11/07/2024)",
+   "nota": "Proyecto del Poder Ejecutivo (9 artículos) con la nota de remisión del 12/07/2024 y el Mensaje 45/2024; PDF de la página de Trámite Parlamentario de Diputados",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27784_1.1_HCDN_2024-07-12_proyecto-0009-PE-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Mensaje 45/2024: no está en la carpeta",
+   "nota": "El Mensaje 45/2024 (11/07/2024) va dentro del mismo PDF del proyecto; no hay tratado adjunto",
    "url": ""
   },
   {
@@ -470,7 +471,7 @@
    "archivo": "27784_6.3_ELAB_2026-12-16_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: dictamen de mayoría, sanción y texto de la ley (sin el texto original del Poder Ejecutivo)",
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo, dictamen de mayoría y texto de la ley",
    "url": ""
   },
   {
