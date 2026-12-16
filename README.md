@@ -20,5 +20,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27785 Reincidencia, reiterancia, concurso de delitos y unificación de condenas | [ficha](leyes/27785/ficha.html) | [informe](leyes/27785/informe.html) | [interactivo](leyes/27785/interactivo.html) | [json](leyes/27785/ley.json) |
 | 27786 Abordaje integral del crimen organizado | [ficha](leyes/27786/ficha.html) | [informe](leyes/27786/informe.html) | [interactivo](leyes/27786/interactivo.html) | [json](leyes/27786/ley.json) |
 | 27797 Ley Nicolás: calidad y seguridad sanitaria | [ficha](leyes/27797/ficha.html) | [informe](leyes/27797/informe.html) | [interactivo](leyes/27797/interactivo.html) | [json](leyes/27797/ley.json) |
+| 27799 Inocencia fiscal: Régimen Penal Tributario | [ficha](leyes/27799/ficha.html) | [informe](leyes/27799/informe.html) | [interactivo](leyes/27799/interactivo.html) | [json](leyes/27799/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.
