@@ -48,12 +48,20 @@
    ]
   },
   {
+   "fecha": "2025-02-07",
+   "titulo": "Ingreso al Senado (CD-35/24)",
+   "camara": "Senado",
+   "detalle": "El proyecto ingresa a la mesa de entradas del Senado como CD-35/24 y se gira solo a la comisión de Justicia y Asuntos Penales.",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
    "fecha": "2025-02-12",
    "titulo": "Dictamen en el Senado (Orden del Día 595)",
    "camara": "Senado",
-   "detalle": "El proyecto llega al Senado como CD-35/24, con giro a la comisión de Justicia y Asuntos Penales. El dictamen se emite el 12 de febrero de 2025 como Orden del Día 595/2024.",
+   "detalle": "La comisión de Justicia y Asuntos Penales aconseja aprobar el texto de Diputados sin cambios. Lo firman nueve senadores y, por el artículo 110 del reglamento, el dictamen pasa directamente al orden del día: es la Orden del Día 595/2024.",
    "codigos": [
-    "5.1",
     "5.3"
    ]
   },
@@ -394,24 +402,24 @@
    "codigo": "5.1",
    "etapa": "5 Cámara revisora",
    "documento": "Giro y dictamen de comisión de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27784_5.3_HSN_2025-02-12_orden-del-dia-595.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está la ficha del expediente CD-35/24 del Senado; el giro a Justicia y Asuntos Penales figura en la ficha de Diputados",
-   "url": ""
+   "nota": "Ficha del expediente CD-35/24 en el sitio del Senado (consultada el 16/12/2026; no se guardó copia): ingreso a mesa de entradas el 07/02/2025, giro único a Justicia y Asuntos Penales (07 al 12/02/2025), dictamen ingresado el 12/02/2025 y se da cuenta el 20/02/2025. El dictamen está en la Orden del Día 595",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/35.24/CD/PL"
   },
   {
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27784_5.3_HSN_2025-02-12_orden-del-dia-595.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 595/2024 (12/02/2025): no está el PDF en la carpeta; se lo menciona en la versión taquigráfica",
+   "nota": "Orden del Día 595/2024 (12/02/2025): dictamen de la comisión de Justicia y Asuntos Penales, aconseja la aprobación sin cambios; lo firman nueve senadores (Pagotto, Juez, Terenzi, Ávila, Arce, Blanco, Valenzuela, Losada y Romero) y pasa directamente al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
