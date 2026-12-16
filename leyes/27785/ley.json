@@ -50,12 +50,20 @@
    ]
   },
   {
+   "fecha": "2025-02-07",
+   "titulo": "Ingreso al Senado (CD-36/24)",
+   "camara": "Senado",
+   "detalle": "El proyecto ingresa a la mesa de entradas del Senado como CD-36/24 y se gira solo a la comisión de Justicia y Asuntos Penales.",
+   "codigos": [
+    "5.1"
+   ]
+  },
+  {
    "fecha": "2025-02-12",
    "titulo": "Dictamen en el Senado (Orden del Día 594)",
    "camara": "Senado",
-   "detalle": "El proyecto llega al Senado como CD-36/24, con giro a la comisión de Justicia y Asuntos Penales. El dictamen se emite el 12 de febrero de 2025 como Orden del Día 594/2024.",
+   "detalle": "La comisión de Justicia y Asuntos Penales aconseja aprobar el texto de Diputados sin cambios. Lo firman nueve senadores y, por el artículo 110 del reglamento, el dictamen pasa directamente al orden del día: es la Orden del Día 594/2024.",
    "codigos": [
-    "5.1",
     "5.3"
    ]
   },
@@ -63,7 +71,7 @@
    "fecha": "2025-02-20",
    "titulo": "Sanción definitiva en el Senado",
    "camara": "Senado",
-   "detalle": "En la 13.ª reunión (1.ª sesión extraordinaria) el Senado trata en un mismo debate los órdenes del día 595 (juicio en ausencia), 594 (reincidencia y reiterancia) e 217 (crimen organizado), con votaciones separadas. Informa el senador Pagotto y hablan, entre otros, Parrilli, Mayans, Juez, Lousteau y Vigo. A las 22:47 se aprueba en general por 67 votos afirmativos y ninguno negativo. Los artículos 1 y 2 se aprueban también por unanimidad (67 a 0), los artículos 3 a 10 por 38 contra 29 y el artículo 11, de forma, por 66 contra 1. No hay cambios: es ley.",
+   "detalle": "En la 13.ª reunión (1.ª sesión extraordinaria) el Senado trata en un mismo debate los órdenes del día 595 (juicio en ausencia), 594 (reincidencia y reiterancia) e 217 (crimen organizado), con votaciones separadas. Informa el senador Pagotto y hablan, entre otros, Parrilli, Mayans, Juez, Lousteau y Vigo. A las 22:47 se aprueba en general por 67 votos afirmativos y ninguno negativo. Los artículos 1 y 2 se aprueban también por unanimidad (67 a 0), los artículos 3 a 10 por 38 contra 29 y el artículo 11, de forma, por 66 contra 1. No hay cambios: es ley. El expediente se da cuenta en el Senado ese mismo día.",
    "codigos": [
     "5.4",
     "5.5",
@@ -241,24 +249,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27785_3.3_HCDN_2025-02-06_diario-de-sesiones.pdf",
+   "archivo": "27785_1.1_HCDN_2024-04-16_proyecto-y-mensaje-0004-PE-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Proyecto del Poder Ejecutivo (11 artículos) y Mensaje 18/2024 (15/04/2024), transcriptos como antecedente 1 de la Orden del Día 485 en el Diario de Sesiones del 06/02/2025 (págs. 146 a 149); el PDF suelto del proyecto no está en la carpeta",
+   "nota": "Proyecto del Poder Ejecutivo (11 artículos) con la nota de remisión del 16/04/2024 y el Mensaje 18/2024 (15/04/2024), en el PDF del expediente 0004-PE-2024",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27785_3.3_HCDN_2025-02-06_diario-de-sesiones.pdf",
+   "archivo": "27785_1.1_HCDN_2024-04-16_proyecto-y-mensaje-0004-PE-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Mensaje 18/2024, firmado por el presidente Milei, Posse, Bullrich y Cúneo Libarona, en el Diario de Sesiones (pág. 146); no hay tratado adjunto",
+   "nota": "Mensaje 18/2024, firmado por el presidente Milei, Posse, Bullrich y Cúneo Libarona, en el mismo PDF del expediente; no hay tratado adjunto",
    "url": ""
   },
   {
@@ -313,12 +321,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27785_3.3_HCDN_2025-02-06_diario-de-sesiones.pdf",
+   "archivo": "27785_2.4_HCDN_2024-09-30_orden-del-dia-485.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Dictamen de mayoría con modificaciones y cuatro disidencias parciales (Agost Carreño, Aguirre, Brügge y González), y dictamen de minoría (aconseja el rechazo), del 25/09/2024; transcriptos en el Diario de Sesiones, págs. 136 a 145",
+   "nota": "Dictamen de mayoría con modificaciones y cuatro disidencias parciales (Agost Carreño, Aguirre, Brügge y González), y dictamen de minoría (aconseja el rechazo), del 25/09/2024, en la Orden del Día 485",
    "url": ""
   },
   {
@@ -349,12 +357,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27785_3.3_HCDN_2025-02-06_diario-de-sesiones.pdf",
+   "archivo": "27785_2.4_HCDN_2024-09-30_orden-del-dia-485.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 485/2024 (30/09/2024): su texto está en el Diario de Sesiones del 06/02/2025; el PDF suelto no está en la carpeta",
+   "nota": "Orden del Día 485/2024, impresa el 30/09/2024 (término del art. 113 del reglamento: 09/10/2024)",
    "url": ""
   },
   {
@@ -469,24 +477,24 @@
    "codigo": "5.1",
    "etapa": "5 Cámara revisora",
    "documento": "Giro y dictamen de comisión de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27785_5.3_HSN_2025-02-12_orden-del-dia-594.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está la ficha del expediente CD-36/24 del Senado; el giro a Justicia y Asuntos Penales figura en la ficha de Diputados",
-   "url": ""
+   "nota": "Ficha del expediente CD-36/24 en el sitio del Senado (consultada el 16/12/2026; no se guardó copia): ingreso a mesa de entradas el 07/02/2025, giro único a Justicia y Asuntos Penales (07 al 12/02/2025), dictamen ingresado el 12/02/2025 y se da cuenta el 20/02/2025. El dictamen está en la Orden del Día 594",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/36.24/CD/PL"
   },
   {
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27785_5.3_HSN_2025-02-12_orden-del-dia-594.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 594/2024 (12/02/2025): no está el PDF en la carpeta; se lo menciona en la versión taquigráfica y en la ficha de Diputados",
+   "nota": "Orden del Día 594/2024 (12/02/2025): dictamen de la comisión de Justicia y Asuntos Penales, aconseja la aprobación sin cambios; lo firman nueve senadores (Pagotto, Juez, Terenzi, Ávila, Arce, Blanco, Valenzuela, Losada y Romero) y pasa directamente al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
