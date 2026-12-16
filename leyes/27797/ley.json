@@ -61,7 +61,7 @@
    "fecha": "2024-10-16",
    "titulo": "Dictamen en el Senado (Orden del Día 194)",
    "camara": "Senado",
-   "detalle": "El dictamen de las comisiones de Salud y de Legislación General ingresa a la mesa de entradas el 16 de octubre de 2024 como Orden del Día 194/2024. El 7 de mayo de 2025 el Senado vota una moción de preferencia con dictamen para tratarlo.",
+   "detalle": "El dictamen de las comisiones de Salud y de Legislación General, firmado por diecisiete senadores, ingresa a la mesa de entradas el 16 de octubre de 2024 como Orden del Día 194/2024: aconseja aprobar el texto sin cambios y, por el artículo 110 del reglamento, pasa directamente al orden del día. El 7 de mayo de 2025 el Senado vota una moción de preferencia con dictamen para tratarlo.",
    "codigos": [
     "5.1",
     "5.3"
@@ -71,7 +71,7 @@
    "fecha": "2025-09-18",
    "titulo": "Sanción definitiva en el Senado",
    "camara": "Senado",
-   "detalle": "En la 9.ª reunión (6.ª sesión ordinaria), presidida por Abdala, el Senado trata en conjunto dictámenes de la Comisión de Salud (punto 10 del sumario). Informa la senadora Corpacci; habla también el senador Terenzi. A las 18:20 se aprueba en general y en particular (37 artículos) el Orden del Día 194/24 por 69 votos afirmativos y uno negativo (Álvarez Rivero), con 2 ausentes. No hay cambios: es ley. Un día antes Diputados había comunicado una fe de erratas.",
+   "detalle": "En la 9.ª reunión (6.ª sesión ordinaria), presidida por Abdala, el Senado trata en conjunto dictámenes de la Comisión de Salud (punto 10 del sumario). Informa la senadora Corpacci; habla también el senador Terenzi. A las 18:20 se aprueba en general y en particular (37 artículos) el Orden del Día 194/24 por 69 votos afirmativos y uno negativo (Álvarez Rivero), con 2 ausentes. No hay cambios: es ley. Un día antes Diputados había comunicado una fe de erratas (CD-18/25) que corrige «Capítulo IX» por «Capítulo VIII» en las disposiciones finales.",
    "codigos": [
     "5.4",
     "5.5",
@@ -179,12 +179,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27797_3.3_HCDN_2023-12-07_diario-de-sesiones.pdf",
+   "archivo": "27797_1.1_HCDN_2022-07-28_proyecto-3805-D-2022.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Texto y fundamentos del proyecto 3805-D-2022 (Quetglas y otros; 33 artículos) en los antecedentes del Diario de Sesiones del 07/12/2023 (págs. 15 a 24 del PDF); el PDF suelto del proyecto no está en la carpeta",
+   "nota": "Proyecto 3805-D-2022 (Quetglas y otros; 33 artículos en ocho capítulos) con sus fundamentos; 15 páginas",
    "url": ""
   },
   {
@@ -251,12 +251,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27797_3.3_HCDN_2023-12-07_diario-de-sesiones.pdf",
+   "archivo": "27797_3.1_HCDN_2023-07-06_orden-del-dia-721.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Dictamen de mayoría con modificaciones del 04/07/2023 (37 artículos), con el informe de la diputada Fein, en el Diario de Sesiones del 07/12/2023 (págs. 10 a 15 del PDF); no tiene disidencias ni dictamen de minoría",
+   "nota": "Dictamen de mayoría con modificaciones del 04/07/2023 (37 artículos), de las comisiones de Acción Social y Salud Pública, de Legislación General y de Presupuesto y Hacienda, con el informe de la diputada Fein; no tiene disidencias ni dictamen de minoría",
    "url": ""
   },
   {
@@ -287,12 +287,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27797_3.3_HCDN_2023-12-07_diario-de-sesiones.pdf",
+   "archivo": "27797_3.1_HCDN_2023-07-06_orden-del-dia-721.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 721/2023 (06/07/2023): su texto está en el Diario de Sesiones del 07/12/2023; el PDF suelto de la orden del día no está en la carpeta",
+   "nota": "Orden del Día 721/2023, impresa el 06/07/2023 (término del art. 113 del reglamento: 17/07/2023)",
    "url": ""
   },
   {
@@ -419,12 +419,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27797_5.3_HSN_2024-10-16_orden-del-dia-194.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 194/2024 del Senado (16/10/2024): el PDF no está en la carpeta",
+   "nota": "Orden del Día 194/2024 (16/10/2024): dictamen de las comisiones de Salud y de Legislación General, aconseja la aprobación sin cambios; lo firman diecisiete senadores y pasa directamente al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
@@ -539,12 +539,12 @@
    "codigo": "7.5",
    "etapa": "7 Sanción y publicación",
    "documento": "Fe de erratas de la comunicación intercámaras",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27797_7.5_HCDN_2025-09-17_fe-de-erratas-cd-18-25.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "La ficha del Senado registra que Diputados comunicó una fe de erratas el 17/09/2025 (CD-18/25); su contenido no está en la carpeta",
+   "nota": "Nota del secretario parlamentario de Diputados, Adrián Pagán, del 17/09/2025 (expediente CD-18/25 del Senado): en el último capítulo, «Disposiciones finales», donde dice «Capítulo IX» debe decir «Capítulo VIII»",
    "url": ""
   },
   {
