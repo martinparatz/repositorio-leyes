@@ -17,7 +17,7 @@
    "fecha": "2024-04-16",
    "titulo": "Ingreso a Diputados",
    "camara": "Diputados",
-   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Posse y los ministros Cúneo Libarona, de Justicia, y Bullrich, de Seguridad) envía el proyecto de abordaje integral del crimen organizado (Mensaje 16/2024, del 15 de abril, expediente 0001-PE-2024): define el ámbito de aplicación, crea la «zona sujeta a investigación especial», faculta a la Dirección Nacional de Inteligencia Criminal, incorpora al Código Penal los artículos 210 ter y 210 quáter y prevé la extinción de dominio. Se publica en el Trámite Parlamentario N.º 35 y se gira a las comisiones de Legislación Penal y de Seguridad Interior.",
+   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Posse y los ministros Cúneo Libarona, de Justicia, y Bullrich, de Seguridad) envía el proyecto de abordaje integral del crimen organizado (Mensaje 15/2024, del 15 de abril, expediente 0001-PE-2024): define el ámbito de aplicación, crea la «zona sujeta a investigación especial», faculta a la Dirección Nacional de Inteligencia Criminal, incorpora al Código Penal los artículos 210 ter y 210 quáter y prevé la extinción de dominio. Se publica en el Trámite Parlamentario N.º 35 y se gira a las comisiones de Legislación Penal y de Seguridad Interior.",
    "codigos": [
     "1.1",
     "1.2",
@@ -29,7 +29,7 @@
    "fecha": "2024-07-31",
    "titulo": "Dictamen de comisión (Orden del Día 235)",
    "camara": "Diputados",
-   "detalle": "Las comisiones de Legislación Penal y de Seguridad Interior firman un dictamen de mayoría con modificaciones que unifica el proyecto del Ejecutivo con los de López y otros, Mirabella y Aguirre. Lo firman 22 diputados, con cinco disidencias (Agost Carreño, Brügge, Campagnoli, Coletta y Frade). Un dictamen de minoría aconseja rechazarlo. Se imprime el 2 de agosto como Orden del Día 235/2024.",
+   "detalle": "Las comisiones de Legislación Penal y de Seguridad Interior firman un dictamen de mayoría con modificaciones que unifica el proyecto del Ejecutivo con los de López y otros, Mirabella y Aguirre. Lo firman 22 diputados, con cinco disidencias (Agost Carreño, Brügge, Campagnoli, Coletta y Frade). Un dictamen de minoría, de Glinski y otros (16 firmas), aconseja rechazarlo. Se imprime el 2 de agosto como Orden del Día 235/2024.",
    "codigos": [
     "1.3",
     "2.4",
@@ -61,7 +61,7 @@
    "fecha": "2024-11-13",
    "titulo": "Dictamen en el Senado (Orden del Día 217)",
    "camara": "Senado",
-   "detalle": "El dictamen de las comisiones de Seguridad Interior y Narcotráfico y de Justicia y Asuntos Penales ingresa a la mesa de entradas el 13 de noviembre y se imprime como Orden del Día 217/2024.",
+   "detalle": "El dictamen de las comisiones de Seguridad Interior y Narcotráfico y de Justicia y Asuntos Penales, con trece firmas, ingresa a la mesa de entradas el 13 de noviembre. Aconseja aprobar el texto sin cambios y, por el artículo 110 del reglamento, pasa directamente al orden del día: es la Orden del Día 217/2024.",
    "codigos": [
     "5.3"
    ]
@@ -169,7 +169,7 @@
   "cambios_en_el_senado": 0
  },
  "principales_cambios": [
-  "El proyecto del Poder Ejecutivo (Mensaje 16/2024) tenía 15 artículos. El dictamen de mayoría de Diputados llegó a 16: agregó un artículo inicial con el objeto de la ley y la definición de organización criminal (tres o más personas que actúan concertadamente para cometer delitos especialmente graves) y un artículo final que invita a las provincias y a la Ciudad Autónoma de Buenos Aires a adherir; eliminó el artículo que facultaba a la Dirección Nacional de Inteligencia Criminal a intercambiar información con otros Estados; amplió la lista de delitos; reescribió la zona sujeta a investigación especial; y reemplazó la extinción de dominio por el decomiso anticipado de bienes, aun sin condena.",
+  "El proyecto del Poder Ejecutivo (Mensaje 15/2024; el dictamen de Diputados lo cita como 16/24) tenía 15 artículos. El dictamen de mayoría de Diputados llegó a 16: agregó un artículo inicial con el objeto de la ley y la definición de organización criminal (tres o más personas que actúan concertadamente para cometer delitos especialmente graves) y un artículo final que invita a las provincias y a la Ciudad Autónoma de Buenos Aires a adherir; eliminó el artículo que facultaba a la Dirección Nacional de Inteligencia Criminal a intercambiar información con otros Estados; amplió la lista de delitos; reescribió la zona sujeta a investigación especial; y reemplazó la extinción de dominio por el decomiso anticipado de bienes, aun sin condena.",
   "En el recinto, el 1 de octubre de 2024, se modificaron cinco artículos: del ámbito de aplicación (artículos 2 y 7) se quitaron los artículos 149 bis, 149 ter, 186, 187, 211 y 212 del Código Penal; la investigación conjunta pasó a una Comisión Investigadora Conjunta convocada por la Fiscalía Federal, y se excluyó el juicio abreviado en estos casos (artículo 4); la extensión a otras áreas pasó a requerir una decisión judicial fundada (artículo 5); y la detención por hasta 48 horas, o hasta 15 días en casos complejos, exige urgencia fundada (artículo 6).",
   "La ley crea la zona sujeta a investigación especial, que declara la autoridad judicial; permite a las fuerzas de seguridad federales, provinciales y de la Ciudad detener a una persona por hasta 48 horas con autorización del Ministerio Público Fiscal, y por hasta 15 días prorrogables en casos complejos; incorpora al Código Penal los artículos 210 ter (asociación ilícita para cometer los delitos del artículo 2, de 8 a 20 años) y 210 quáter (agravamiento de la pena para los miembros de la organización); y permite decomisar bienes aun sin condena.",
   "El Senado no cambió el texto de Diputados. Lo aprobó el 20 de febrero de 2025 en un debate conjunto con los órdenes del día de juicio en ausencia y de reincidencia: 38 votos contra 0, en general y en particular, con 34 ausentes. Incorporó una fe de erratas de Diputados, que corrige un acento en el artículo 3.",
@@ -187,24 +187,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "",
-   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "archivo": "27786_1.1_HCDN_2024-04-16_proyecto-y-mensaje-0001-PE-2024.pdf",
+   "ubicacion": "",
    "mas": 0,
-   "nota": "Proyecto del Poder Ejecutivo (15 artículos) y Mensaje 16/2024 (15/04/2024), transcriptos como antecedente del Orden del Día 235 en el Diario de Sesiones del 01/10/2024 (págs. 703 a 706); el PDF suelto del proyecto no está en la carpeta",
+   "nota": "Proyecto del Poder Ejecutivo (15 artículos) con la nota de remisión del 16/04/2024 y el Mensaje 15/2024 (15/04/2024), en el PDF del expediente 0001-PE-2024",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "",
-   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "archivo": "27786_1.1_HCDN_2024-04-16_proyecto-y-mensaje-0001-PE-2024.pdf",
+   "ubicacion": "",
    "mas": 0,
-   "nota": "Mensaje 16/2024, firmado por el presidente Milei, Posse, Cúneo Libarona y Bullrich, en el Diario de Sesiones (pág. 703); no hay tratado adjunto",
+   "nota": "Mensaje 15/2024 (MEN-2024-15-APN-PTE), firmado por el presidente Milei, Posse, Cúneo Libarona y Bullrich, en el mismo PDF del expediente; el dictamen de Diputados y la ficha lo citan como Mensaje 16/24; no hay tratado adjunto",
    "url": ""
   },
   {
@@ -213,10 +213,10 @@
    "documento": "Proyectos acumulados o conexos",
    "estado": "encontrado en otro documento",
    "fuente": "HCDN",
-   "archivo": "",
-   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "archivo": "27786_2.4_HCDN_2024-08-02_orden-del-dia-235.pdf",
+   "ubicacion": "",
    "mas": 0,
-   "nota": "Proyectos que la comisión tuvo a la vista: 138-D-2023 y 139-D-2023 (López y otros), 439-D-2024 (Mirabella) y 1.156-D-2024 (Aguirre), según el dictamen y la ficha del expediente",
+   "nota": "Proyectos que la comisión tuvo a la vista: 138-D-2023 y 139-D-2023 (López y otros), 439-D-2024 (Mirabella) y 1.156-D-2024 (Aguirre), según el dictamen (Orden del Día 235)",
    "url": ""
   },
   {
@@ -259,12 +259,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "",
-   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "archivo": "27786_2.4_HCDN_2024-08-02_orden-del-dia-235.pdf",
+   "ubicacion": "",
    "mas": 0,
-   "nota": "Dictamen de mayoría con modificaciones, con cinco disidencias (Agost Carreño, Brügge, Campagnoli, Coletta y Frade), y dictamen de minoría (aconseja el rechazo), del 31/07/2024; transcriptos en el Diario de Sesiones, págs. 686 a 702",
+   "nota": "Dictamen de mayoría con modificaciones (22 firmas) y cinco disidencias (Agost Carreño, Brügge, Campagnoli, Coletta y Frade), y dictamen de minoría (16 firmas, aconseja el rechazo), del 31/07/2024, en la Orden del Día 235",
    "url": ""
   },
   {
@@ -295,12 +295,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "",
-   "ubicacion": "86 MB, en CONGRESO\\HCDN\\142 - 2024\\2024.10.1.pdf",
+   "archivo": "27786_2.4_HCDN_2024-08-02_orden-del-dia-235.pdf",
+   "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 235/2024 (02/08/2024): su texto está en el Diario de Sesiones del 01/10/2024; el PDF suelto no está en la carpeta",
+   "nota": "Orden del Día 235/2024, impresa el 02/08/2024 (término del art. 113 del reglamento: 13/08/2024)",
    "url": ""
   },
   {
@@ -427,12 +427,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27786_5.3_HSN_2024-11-13_orden-del-dia-217.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 217/2024 (13/11/2024): no está el PDF en la carpeta; se lo menciona en la versión taquigráfica y en la ficha del Senado",
+   "nota": "Orden del Día 217/2024 (13/11/2024): dictamen de las comisiones de Seguridad Interior y Narcotráfico y de Justicia y Asuntos Penales, aconseja la aprobación sin cambios; lo firman trece senadores y pasa directamente al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
