@@ -12,5 +12,6 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27739 Lavado de activos | [ficha](leyes/27739/ficha.html) | [informe](leyes/27739/informe.html) | [interactivo](leyes/27739/interactivo.html) | [json](leyes/27739/ley.json) |
 | 27750 Extradición con Brasil | [ficha](leyes/27750/ficha.html) | [informe](leyes/27750/informe.html) | [interactivo](leyes/27750/interactivo.html) | [json](leyes/27750/ley.json) |
 | 27756 Movilidad previsional (vetada) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [interactivo](leyes/27756/interactivo.html) | [json](leyes/27756/ley.json) |
+| 27790 Emergencia en Bahía Blanca (vetada) | [ficha](leyes/27790/ficha.html) | [informe](leyes/27790/informe.html) | [interactivo](leyes/27790/interactivo.html) | [json](leyes/27790/ley.json) |
 
 Estructura: `leyes/<n>/{ficha,informe,interactivo}.html`, `ley.json` y `documentos/`.
