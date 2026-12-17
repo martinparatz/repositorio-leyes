@@ -1,0 +1,631 @@
+{
+ "ley": {
+  "numero": "27800",
+  "nombre": "Acuerdo Interino de Comercio Mercosur-Unión Europea: aprobación",
+  "expediente": "0014-PE-2025 (en el Senado: CD-34/25)",
+  "origen": "Poder Ejecutivo (Javier Milei)",
+  "camara_origen": "Diputados",
+  "tipo": "formación simple (art. 81 CN): media sanción de Diputados el 12/02/2026; el Senado, cámara revisora, la sancionó sin modificaciones el 26/02/2026",
+  "sancion": "2026-02-26",
+  "promulgacion": "Decreto 111/2026 (promulgación expresa, 26/02/2026)",
+  "publicacion_bo": "2026-02-26",
+  "aviso_bo": "5992203",
+  "infoleg_id": "423457"
+ },
+ "eventos": [
+  {
+   "fecha": "2026-02-05",
+   "titulo": "Ingreso a Diputados (0014-PE-2025)",
+   "camara": "Diputados",
+   "detalle": "El Poder Ejecutivo (Javier Milei, con el jefe de Gabinete Adorni y el canciller Quirno) envía el 5 de febrero de 2026, en pleno período extraordinario, el mensaje y proyecto de ley que aprueba el Acuerdo Interino de Comercio entre el Mercosur y la Unión Europea, firmado en Asunción el 17 de enero. Se publica en el Trámite Parlamentario N.º 215 y se gira a las comisiones de Relaciones Exteriores y Culto, y del Mercosur.",
+   "codigos": [
+    "1.1",
+    "1.2",
+    "1.4",
+    "2.1"
+   ]
+  },
+  {
+   "fecha": "2026-02-11",
+   "titulo": "Dictamen en Diputados (Orden del Día 5)",
+   "camara": "Diputados",
+   "detalle": "Seis días después del ingreso, el plenario de las comisiones de Relaciones Exteriores y Culto y del Mercosur firma, con 39 firmas, sin disidencias ni dictámenes de minoría, un dictamen favorable con modificaciones: el artículo 1 pasa de «veintitrés capítulos y doce anexos» a «veintitrés capítulos con todos sus anexos y apéndices». Es la Orden del Día 5 del período extraordinario.",
+   "codigos": [
+    "2.4",
+    "3.1"
+   ]
+  },
+  {
+   "fecha": "2026-02-12",
+   "titulo": "Media sanción de Diputados (203 a 42)",
+   "camara": "Diputados",
+   "detalle": "En la 21.ª reunión (2.ª sesión especial del período extraordinario), abierta a las 11:18 con 129 diputados, la Cámara trató primero el Régimen Penal Juvenil (ley 27.801) y después, como punto 27, el acuerdo. Hablaron, entre otros, Jaime Quiroga, Arabia, Cafiero, Carignano, Banfi, Bregman, Pitrola, Pichetto, Taiana y Santillán Juárez Brahim, que cerró el debate. A las 23:46 se aprobó en general y en particular por 203 votos afirmativos, 42 negativos y 4 abstenciones (7 ausentes), y se comunicó al Senado.",
+   "codigos": [
+    "3.3",
+    "3.4",
+    "3.6",
+    "4.1"
+   ]
+  },
+  {
+   "fecha": "2026-02-18",
+   "titulo": "Dictamen en el Senado (Orden del Día 703)",
+   "camara": "Senado",
+   "detalle": "El proyecto ingresa al Senado como CD-34/25. Según la ficha de la HCDN, el dictamen de la comisión es la Orden del Día 703/25, del 18 de febrero de 2026.",
+   "codigos": [
+    "5.1",
+    "5.3"
+   ]
+  },
+  {
+   "fecha": "2026-02-26",
+   "titulo": "Sanción definitiva en el Senado (69 a 3)",
+   "camara": "Senado",
+   "detalle": "En la 15.ª reunión (4.ª sesión pública especial extraordinaria), abierta a las 11:11, el Senado trata el acuerdo como punto 8 del sumario, después del pliego de un embajador y antes de la reforma de la ley de glaciares. Informa el senador Paoltroni, de Formosa, y cierra el debate la senadora Bullrich, presidenta del bloque oficialista; hablan, entre otros, Mayans, Fernández Sagasti, Bahl, Capitanich, Abad y Losada. A las 15:24 se aprueba en general y en particular por 69 votos afirmativos contra 3, con los 72 senadores presentes, y queda sancionado el texto de Diputados sin cambios.",
+   "codigos": [
+    "5.4",
+    "5.5"
+   ]
+  },
+  {
+   "fecha": "2026-02-26",
+   "titulo": "Promulgación expresa (Decreto 111/2026)",
+   "camara": "Poder Ejecutivo",
+   "detalle": "El mismo día de la sanción, el Poder Ejecutivo promulga la ley por el Decreto 111/2026, firmado por el presidente Milei, el jefe de Gabinete Adorni y el canciller Quirno, sin observaciones (art. 78 CN).",
+   "codigos": [
+    "7.2"
+   ]
+  },
+  {
+   "fecha": "2026-02-26",
+   "titulo": "Publicación en el Boletín Oficial",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La ley se publica ese mismo día en el Boletín Oficial N.º 35.859, en un suplemento, junto con el decreto de promulgación. Los anexos del acuerdo solo figuran en la edición web.",
+   "codigos": [
+    "7.4",
+    "8.4"
+   ]
+  },
+  {
+   "fecha": "2026-04-30",
+   "titulo": "Normas de implementación (Res. 50/2026 y Disp. 1/2026)",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La Secretaría de Agricultura, Ganadería y Pesca (Resolución 50/2026) regula la gestión de los contingentes arancelarios de exportación y la Subsecretaría de Comercio Exterior (Disposición 1/2026) fija el procedimiento de emisión de la declaración de origen.",
+   "codigos": [
+    "8.1"
+   ]
+  },
+  {
+   "fecha": "2026-05-01",
+   "titulo": "Inicio de la aplicación provisional",
+   "camara": "Poder Ejecutivo",
+   "detalle": "Según la ficha de InfoLeg, el acuerdo comienza a aplicarse de manera provisional el 1 de mayo de 2026; la fecha se publicó conforme a la ley 24.080 en el Boletín Oficial del 4 de mayo, pág. 157.",
+   "codigos": [
+    "8.4"
+   ]
+  },
+  {
+   "fecha": "2026-08-18",
+   "titulo": "ARCA: ventanilla única y contingentes de importación",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La Resolución General 5888/2026 de la Agencia de Recaudación y Control Aduanero regula la ventanilla única de comercio exterior argentino para los contingentes arancelarios de importación.",
+   "codigos": [
+    "8.1"
+   ]
+  },
+  {
+   "fecha": "2026-08-31",
+   "titulo": "Programa de implementación (Res. 139/2026)",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La Resolución 139/2026 del Ministerio de Relaciones Exteriores, Comercio Internacional y Culto crea un programa de seguimiento y asistencia para la implementación de acuerdos comerciales.",
+   "codigos": [
+    "8.1"
+   ]
+  }
+ ],
+ "votos": [
+  {
+   "id": "D1",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2026-02-12",
+   "hora": "23:46",
+   "que": "O.D. 5. En general y en particular",
+   "afirm": 203,
+   "neg": 42,
+   "abst": 4,
+   "aus": 7,
+   "sv": 1,
+   "url": "documentos/27800_3.4_HCDN_2026-02-12_acta-3.pdf",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. 250 presentes y 7 ausentes. Se abstuvieron los diputados Hadad, Sand, Strada y Zulli. Una sola votación en general y en particular; con ella quedó sancionado el proyecto",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "S1",
+   "etapa": 1,
+   "camara": "Senado",
+   "fecha": "2026-02-26",
+   "hora": "15:24",
+   "que": "O.D. 703/25. En general y en particular",
+   "afirm": 69,
+   "neg": 3,
+   "abst": 0,
+   "aus": 0,
+   "sv": 0,
+   "url": "documentos/27800_5.5_HSN_2026-02-26_acta-2.pdf",
+   "nota": "Mayoría: más de la mitad de los legisladores presentes; los 72 senadores presentes votaron. Los tres votos negativos fueron los de los senadores Cándida López, De Pedro y Di Tullio. Con esta votación el proyecto se convirtió en ley",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  }
+ ],
+ "tiempos": {
+  "dias_total": 21,
+  "dias_ingreso_a_media_sancion": 7,
+  "dias_senado": 14,
+  "dias_sancion_a_promulgacion": 0,
+  "mediana_universo": 758.5,
+  "n_universo": 94,
+  "mas_rapida_que": 91
+ },
+ "cuadro_comparado": {
+  "articulos_proyecto": 2,
+  "articulos_dictamen": 2,
+  "articulos_media_sancion": 2,
+  "articulos_texto_final": 2,
+  "modificaciones_del_dictamen": 1,
+  "cambios_en_el_recinto_de_diputados": 0,
+  "cambios_en_el_senado": 0,
+  "nota": "El dictamen modificó el artículo 1 (anexos y apéndices); la ley agrega «nacional» en el artículo 2"
+ },
+ "principales_cambios": [
+  "El proyecto del Poder Ejecutivo (0014-PE-2025, mensaje del 5 de febrero de 2026) tiene dos artículos: aprueba el Acuerdo Interino de Comercio entre el Mercosur y la Unión Europea, celebrado en Asunción el 17 de enero de 2026, y comunica la ley al Poder Ejecutivo. El texto del acuerdo, de 23 capítulos con sus anexos y apéndices, es el anexo de la ley. Quedó sancionado sin más cambio que el del dictamen de Diputados, que reescribió la referencia a los anexos en el artículo 1.",
+  "En Diputados, las comisiones de Relaciones Exteriores y Culto y del Mercosur dictaminaron el 11 de febrero de 2026, seis días después del ingreso, con 39 firmas y sin disidencias. El 12 de febrero, en una sesión especial del período extraordinario, la Cámara lo aprobó a las 23:46 por 203 votos contra 42, con 4 abstenciones (Hadad, Sand, Strada y Zulli).",
+  "El Senado lo sancionó sin modificaciones el 26 de febrero de 2026, a los 14 días de la media sanción, por 69 votos contra 3 (Cándida López, De Pedro y Di Tullio), con los 72 senadores presentes y sin abstenciones.",
+  "La ley se promulgó el mismo día de la sanción, por el Decreto 111/2026, y se publicó ese día en un suplemento del Boletín Oficial. Según InfoLeg, la aplicación provisional del acuerdo empezó el 1 de mayo de 2026, y cuatro resoluciones y disposiciones de 2026 regulan los contingentes arancelarios, la declaración de origen, la ventanilla única y un programa de implementación."
+ ],
+ "vida_posterior": {
+  "normas_vinculadas": 6,
+  "reglamentarias_relacionadas": 4,
+  "modifican_o_complementan": 5,
+  "decreto_promulgacion": 1,
+  "normas_que_modifica": 1
+ },
+ "documentos": [
+  {
+   "codigo": "1.1",
+   "etapa": "1 Origen",
+   "documento": "Proyecto de ley con sus fundamentos",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_2.4_HCDN_2026-02-11_orden-del-dia-5-dictamen-y-mensaje-extracto-del-diario.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Proyecto del Poder Ejecutivo (2 artículos) con el Mensaje del 5 de febrero de 2026 (firmado por Milei, Adorni y Quirno), transcripto como «antecedente» del dictamen en el Diario de Sesiones (págs. 173 a 176). El PDF suelto del expediente 0014-PE-2025 no está en la carpeta",
+   "url": ""
+  },
+  {
+   "codigo": "1.2",
+   "etapa": "1 Origen",
+   "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_2.4_HCDN_2026-02-11_orden-del-dia-5-dictamen-y-mensaje-extracto-del-diario.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "El mensaje (citado en el dictamen como «mensaje 5/26») va dentro del extracto del Diario de Sesiones. El texto del acuerdo, que es el anexo del proyecto, está en el Trámite Parlamentario N.º 215 de la HCDN y no se descargó (23 capítulos con sus anexos y apéndices)",
+   "url": ""
+  },
+  {
+   "codigo": "1.3",
+   "etapa": "1 Origen",
+   "documento": "Proyectos acumulados o conexos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "La ficha de la HCDN no registra proyectos acumulados",
+   "url": ""
+  },
+  {
+   "codigo": "1.4",
+   "etapa": "1 Origen",
+   "documento": "Ficha del expediente y Boletines de Asuntos Entrados",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27800_1.4_HCDN_s-f_resultado-busqueda-0014-PE-2025.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente 0014-PE-2025 en la HCDN: firmantes, giros, dictámenes y últimos movimientos; Trámite Parlamentario N.º 215 del 05/02/2026",
+   "url": ""
+  },
+  {
+   "codigo": "2.1",
+   "etapa": "2 Comisiones origen",
+   "documento": "Giro a comisiones (Trámite Parlamentario)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_1.4_HCDN_s-f_resultado-busqueda-0014-PE-2025.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "En Diputados: Relaciones Exteriores y Culto, y Mercosur. En el Senado, según la ficha de la HCDN: Relaciones Exteriores y Culto",
+   "url": ""
+  },
+  {
+   "codigo": "2.2",
+   "etapa": "2 Comisiones origen",
+   "documento": "Convocatorias y asistencia a reuniones de comisión",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.4",
+   "etapa": "2 Comisiones origen",
+   "documento": "Dictamen de comisión (mayoría y disidencias)",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27800_2.4_HCDN_2026-02-11_orden-del-dia-5-dictamen-y-mensaje-extracto-del-diario.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Orden del Día 5 (extraído del Diario de Sesiones del 12/02/2026, págs. 173 a 176): dictamen del 11/02/2026 de las comisiones de Relaciones Exteriores y Culto y del Mercosur, favorable con modificaciones, con 39 firmas y sin disidencias ni dictámenes de minoría. El PDF suelto de la orden del día no está en la carpeta",
+   "url": ""
+  },
+  {
+   "codigo": "2.5",
+   "etapa": "2 Comisiones origen",
+   "documento": "Informes técnicos (OPC, Biblioteca)",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.6",
+   "etapa": "2 Comisiones origen",
+   "documento": "Delegación en comisión (art. 79 CN)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en el recinto; no hubo delegación en comisión",
+   "url": ""
+  },
+  {
+   "codigo": "3.1",
+   "etapa": "3 Sesión origen",
+   "documento": "Orden del Día (dictamen impreso)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_2.4_HCDN_2026-02-11_orden-del-dia-5-dictamen-y-mensaje-extracto-del-diario.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Orden del Día 5 (período extraordinario), dictamen del 11/02/2026, tal como se imprime en el Diario de Sesiones (la ficha de la HCDN lo registra como «O.D. 5/2025»)",
+   "url": ""
+  },
+  {
+   "codigo": "3.2",
+   "etapa": "3 Sesión origen",
+   "documento": "Convocatoria, plan de labor y acta de Labor Parlamentaria",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Descartado por decisión de Martin (15/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "3.3",
+   "etapa": "3 Sesión origen",
+   "documento": "Versión taquigráfica o Diario de Sesiones",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27800_3.3_HCDN_2026-02-12_diario-de-sesiones.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Diario de Sesiones del 12/02/2026 (21.ª reunión, 2.ª sesión especial del período extraordinario); el asunto es el punto 27 del sumario (dictamen y debate en las págs. 173 a 204); 277 páginas",
+   "url": ""
+  },
+  {
+   "codigo": "3.4",
+   "etapa": "3 Sesión origen",
+   "documento": "Acta de votación nominal en general",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27800_3.4_HCDN_2026-02-12_acta-3.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Acta 3: votación en general y en particular de la Orden del Día 5 (extraída del Apéndice del Diario, págs. 240 a 252)",
+   "url": ""
+  },
+  {
+   "codigo": "3.5",
+   "etapa": "3 Sesión origen",
+   "documento": "Actas de votación en particular",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_3.4_HCDN_2026-02-12_acta-3.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en general y en particular en una sola votación (acta 3)",
+   "url": ""
+  },
+  {
+   "codigo": "3.6",
+   "etapa": "3 Sesión origen",
+   "documento": "Composición de la cámara ese día",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_3.4_HCDN_2026-02-12_acta-3.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Presentes y ausentes en el acta 3 (257 miembros)",
+   "url": ""
+  },
+  {
+   "codigo": "3.7",
+   "etapa": "3 Sesión origen",
+   "documento": "Moción de tratamiento sobre tablas y su votación",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se trató con dictamen, en una sesión especial del período extraordinario convocada para tratar la Orden del Día 5",
+   "url": ""
+  },
+  {
+   "codigo": "3.8",
+   "etapa": "3 Sesión origen",
+   "documento": "Inserciones y fundamentos de voto escritos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se buscaron las inserciones de este proyecto (el Diario incluye 23 inserciones sobre distintos temas de la sesión)",
+   "url": ""
+  },
+  {
+   "codigo": "4.1",
+   "etapa": "4 Media sanción",
+   "documento": "Texto aprobado por la cámara de origen",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_4.1_HCDN_2026-02-12_texto-de-la-sancion-extracto-del-diario.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Comunicación de Diputados al Senado del 12/02/2026 (firmada por Martín Menem y Adrián Pagán) con los dos artículos sancionados, en el Apéndice del Diario de Sesiones (pág. 214; la página incluye el final de otra sanción de la misma sesión)",
+   "url": ""
+  },
+  {
+   "codigo": "4.2",
+   "etapa": "4 Media sanción",
+   "documento": "Nota de remisión a la cámara revisora",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "5.1",
+   "etapa": "5 Cámara revisora",
+   "documento": "Giro y dictamen de comisión de la revisora",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27800_1.4_HCDN_s-f_resultado-busqueda-0014-PE-2025.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "En el Senado (CD-34/25): giro a Relaciones Exteriores y Culto y dictamen del 18/02/2026 (Orden del Día 703/25), según la ficha de la HCDN",
+   "url": ""
+  },
+  {
+   "codigo": "5.3",
+   "etapa": "5 Cámara revisora",
+   "documento": "Orden del Día de la revisora",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Falta el PDF de la Orden del Día 703/25 del Senado (dictamen del 18/02/2026 según la ficha de la HCDN); se pidió a Martin",
+   "url": ""
+  },
+  {
+   "codigo": "5.4",
+   "etapa": "5 Cámara revisora",
+   "documento": "Versión taquigráfica o Diario de la sesión de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27800_5.4_HSN_2026-02-26_vt-sesion-especial-extraordinaria.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Versión taquigráfica del 26/02/2026 (15.ª reunión, 4.ª sesión pública especial extraordinaria del 143.º período); el asunto es el punto 8 del sumario (págs. 10 a 59); 154 páginas",
+   "url": ""
+  },
+  {
+   "codigo": "5.5",
+   "etapa": "5 Cámara revisora",
+   "documento": "Actas de votación nominal de la revisora",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27800_5.5_HSN_2026-02-26_acta-2.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Acta 2: votación en general y en particular de la O.D. 703/25 (pág. 136 de la versión taquigráfica; es una imagen)",
+   "url": ""
+  },
+  {
+   "codigo": "6.1",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Texto con las modificaciones de la revisora",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado aprobó el texto de Diputados sin modificaciones",
+   "url": ""
+  },
+  {
+   "codigo": "6.2",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Sesión de aceptación o insistencia (taquigráfica y acta)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado sancionó el texto de Diputados sin modificaciones; no hubo vuelta a la cámara de origen",
+   "url": ""
+  },
+  {
+   "codigo": "6.3",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Cuadro comparado de versiones",
+   "estado": "encontrado",
+   "fuente": "ELAB",
+   "archivo": "27800_6.3_ELAB_2026-12-17_cuadro-comparado.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo, dictamen de Diputados (= texto sancionado por las dos cámaras) y texto de la ley, artículo por artículo",
+   "url": ""
+  },
+  {
+   "codigo": "7.1",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
+   "estado": "encontrado en otro documento",
+   "fuente": "BO",
+   "archivo": "27800_7.4_BO_2026-02-26_ley-27800-aviso-5992203.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Texto de la ley sancionada el 26/02/2026, registrada bajo el N.º 27.800 y firmada por Abdala, Menem, Giustinian y Pagán, en la publicación del Boletín Oficial; los anexos solo están en la edición web",
+   "url": ""
+  },
+  {
+   "codigo": "7.2",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Decreto de promulgación o constancia de promulgación tácita",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27800_7.2_BO_2026-02-26_decreto-111-2026-aviso-5992204.pdf",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Decreto 111/2026 del 26/02/2026 (promulgación expresa, art. 78 CN), el mismo día de la sanción",
+   "url": ""
+  },
+  {
+   "codigo": "7.3",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Veto, promulgación parcial e insistencia",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Promulgada sin observaciones",
+   "url": ""
+  },
+  {
+   "codigo": "7.4",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Publicación en el Boletín Oficial",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27800_7.4_BO_2026-02-26_ley-27800-aviso-5992203.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Boletín Oficial N.º 35.859 del 26/02/2026 (suplemento), pág. 3; aviso 5992203 según el nombre de archivo de la carpeta",
+   "url": ""
+  },
+  {
+   "codigo": "7.5",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Fe de erratas de la comunicación intercámaras",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se registra una fe de erratas en la ficha de la HCDN ni en la sesión",
+   "url": ""
+  },
+  {
+   "codigo": "8.1",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Decretos reglamentarios y resoluciones",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27800_8.1_INFOLEG_2026-04-30_resolucion-50-2026-secretaria-de-agricultura-ganaderia-y-pesca-texto.htm",
+   "ubicacion": "",
+   "mas": 3,
+   "nota": "Cuatro normas de implementación, todas de 2026: Resolución 50/2026 de la Secretaría de Agricultura, Ganadería y Pesca (30/04), que regula la gestión de contingentes arancelarios de exportación; Disposición 1/2026 de la Subsecretaría de Comercio Exterior (30/04), sobre el procedimiento de emisión de la declaración de origen; Resolución General 5888/2026 de ARCA (18/08), sobre la ventanilla única y los contingentes de importación; y Resolución 139/2026 del Ministerio de Relaciones Exteriores, Comercio Internacional y Culto (31/08), que crea un programa de seguimiento y asistencia para la implementación de acuerdos comerciales",
+   "url": ""
+  },
+  {
+   "codigo": "8.2",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Normas que la modifican, complementan, derogan o suspenden",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27800_8.2_INFOLEG_s-f_normas-que-la-modifican-o-complementan-listado.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Listados de InfoLeg: la ley complementa una norma (la ley 24.080, de publicación de tratados) y la complementan cinco: el Decreto 111/2026 y las cuatro normas de implementación (Res. 50/2026, Disp. 1/2026, RG 5888/2026 y Res. 139/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "8.4",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Texto actualizado y ficha InfoLeg",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27800_8.4_INFOLEG_s-f_ficha-infoleg.html",
+   "ubicacion": "",
+   "mas": 1,
+   "nota": "Ficha y texto original de InfoLeg (no hay texto actualizado). La ficha anota el inicio de aplicación provisional el 01/05/2026, con publicación conforme a la ley 24.080 en el B.O. del 04/05/2026, pág. 157",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=423457"
+  },
+  {
+   "codigo": "9.1",
+   "etapa": "9 Contexto",
+   "documento": "DNU previos o conexos y Comisión Bicameral",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "9.2",
+   "etapa": "9 Contexto",
+   "documento": "Cobertura de prensa y declaraciones oficiales",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  }
+ ],
+ "generado": "2026-12-17"
+}
