@@ -33,6 +33,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27822 | Creación de la Sala II de la Cámara Federal de Apelaciones de Mar del Plata | [ficha](leyes/27822/ficha.html) | [informe](leyes/27822/informe.html) | [cuadro](leyes/27822/cambios.html) | [json](leyes/27822/ley.json) |
 | 27823 | Camino de Brochero: patrimonio inmaterial de la República Argentina | [ficha](leyes/27823/ficha.html) | [informe](leyes/27823/informe.html) | [cuadro](leyes/27823/cambios.html) | [json](leyes/27823/ley.json) |
 | 27826 | Inocencia fiscal II | [ficha](leyes/27826/ficha.html) | [informe](leyes/27826/informe.html) | [cuadro](leyes/27826/cambios.html) | [json](leyes/27826/ley.json) |
+| 27827 | Héroe Nacional Brigadier Estanislao López | [ficha](leyes/27827/ficha.html) | [informe](leyes/27827/informe.html) | [cuadro](leyes/27827/cambios.html) | [json](leyes/27827/ley.json) |
 | 27828 | Zona Fría y subsidios al gas | [ficha](leyes/27828/ficha.html) | [informe](leyes/27828/informe.html) | [cuadro](leyes/27828/cambios.html) | [json](leyes/27828/ley.json) |
 | 27831 | Inviolabilidad de la propiedad privada | [ficha](leyes/27831/ficha.html) | [informe](leyes/27831/informe.html) | [cuadro](leyes/27831/cambios.html) | [json](leyes/27831/ley.json) |
 
