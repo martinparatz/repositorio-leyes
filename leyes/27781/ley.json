@@ -70,7 +70,7 @@
    "fecha": "2024-01-10",
    "titulo": "Dictamen del Senado (Orden del Día 431)",
    "camara": "Senado",
-   "detalle": "El plenario de las comisiones de Asuntos Constitucionales y de Justicia y Asuntos Penales del Senado dictamina en enero de 2024 (la ficha de la HCDN lo fecha el 10 de enero). Es el Orden del Día 431, con una disidencia parcial y un anexo con un dictamen de minoría con modificaciones.",
+   "detalle": "El plenario de las comisiones de Asuntos Constitucionales y de Justicia y Asuntos Penales del Senado dictamina el 10 de enero de 2024, durante las sesiones extraordinarias: aconseja aprobar el proyecto en revisión, con la disidencia parcial de la senadora Crexell. Es el Orden del Día 431, al que se agrega un anexo con un dictamen de minoría con modificaciones.",
    "codigos": [
     "5.1",
     "5.3"
@@ -248,13 +248,13 @@
   "mas_rapida_que": 29
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
+  "articulos_proyecto": 9,
   "articulos_dictamen": null,
   "articulos_media_sancion": 36,
   "articulos_texto_final": 44,
   "cambios_en_diputados": null,
   "cambios_en_dictamen": null,
-  "nota": "El Senado agregó 8 artículos (el 60 y el 64 bis del Código Electoral, cuatro de la ley 26.571 y dos de la ley 23.298) y modificó otros; Diputados aceptó todo. Falta el proyecto original"
+  "nota": "El Senado agregó 8 artículos (el 60 y el 64 bis del Código Electoral, cuatro de la ley 26.571 y dos de la ley 23.298) y modificó otros; Diputados aceptó todo. El proyecto original tenía 9 artículos"
  },
  "principales_cambios": [
   "El proyecto de la diputada Graciela Ocaña (0219-D-2021) proponía reemplazar las boletas partidarias por una boleta única de papel. Diputados, que lo trató junto con otros 21 proyectos sobre el tema, lo emplazó a las comisiones el 5 de mayo de 2022 y le dio media sanción el 8 de junio de 2022, a los 461 días de su ingreso, con 36 artículos.",
@@ -273,12 +273,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "",
+   "archivo": "27781_1.1_HCDN_2021-03-04_proyecto-0219-D-2021.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto 0219-D-2021 de la diputada Graciela Ocaña (PRO), con sus fundamentos, publicado en el Trámite Parlamentario N.º 4 del 04/03/2021, y el de los otros 21 proyectos que se trataron en forma conjunta",
+   "nota": "Proyecto de ley 0219-D-2021 de la diputada Graciela Ocaña (PRO) y otros, con sus fundamentos: modifica el Código Electoral Nacional para establecer la boleta única de sufragio (9 artículos, 9 páginas). Publicado en el Trámite Parlamentario N.º 4. No se tienen los otros 21 proyectos tratados en forma conjunta",
    "url": ""
   },
   {
@@ -513,12 +513,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
+   "estado": "encontrado",
    "fuente": "HSN",
-   "archivo": "",
+   "archivo": "27781_5.3_HSN_2024-01-10_OD-431-dictamen.pdf",
    "ubicacion": "",
-   "mas": 0,
-   "nota": "Falta el PDF del Orden del Día 431 del Senado (cuya versión taquigráfica cita como 431/23), con el anexo del dictamen de minoría",
+   "mas": 1,
+   "nota": "Orden del Día 431 del Senado (sesiones extraordinarias de 2023), del 10/01/2024 (37 páginas): dictamen de las comisiones de Asuntos Constitucionales y de Justicia y Asuntos Penales, que aconseja aprobar el proyecto en revisión sin texto propio, con la disidencia parcial de la senadora Crexell. Se publica además el anexo del 10/01/2024 con el dictamen de minoría y su proyecto de ley con modificaciones (23 páginas)",
    "url": ""
   },
   {
@@ -549,12 +549,12 @@
    "codigo": "6.1",
    "etapa": "6 Modificaciones e insistencia",
    "documento": "Texto con las modificaciones de la revisora",
-   "estado": "no encontrado",
+   "estado": "encontrado",
    "fuente": "HSN",
-   "archivo": "",
+   "archivo": "27781_6.1_HSN_2024-09-12_comunicacion-CD-60-24-texto-del-senado.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No se obtuvo el texto que el Senado comunicó a Diputados; las modificaciones, que el miembro informante leyó en el recinto, están en las págs. 77 a 89 de la versión taquigráfica (5.4) y en su inserción, y se reconstruyen en el cuadro comparado a partir del texto sancionado por Diputados y de la ley",
+   "nota": "Comunicación CD-60/24 del 12/09/2024 del Senado a Diputados, con el texto sancionado con sus modificaciones (31 páginas)",
    "url": ""
   },
   {
