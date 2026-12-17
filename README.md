@@ -23,6 +23,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27801 | Régimen Penal Juvenil | [ficha](leyes/27801/ficha.html) | [informe](leyes/27801/informe.html) | [cuadro](leyes/27801/cambios.html) | [json](leyes/27801/ley.json) |
 | 27804 | Glaciares (modificación de la ley 26.639) | [ficha](leyes/27804/ficha.html) | [informe](leyes/27804/informe.html) | [cuadro](leyes/27804/cambios.html) | [json](leyes/27804/ley.json) |
 | 27805 | Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [cuadro](leyes/27805/cambios.html) | [json](leyes/27805/ley.json) |
+| 27819 | Acuerdo de Libre Comercio Mercosur-Singapur | [ficha](leyes/27819/ficha.html) | [informe](leyes/27819/informe.html) | [cuadro](leyes/27819/cambios.html) | [json](leyes/27819/ley.json) |
 | 27820 | San Miguel de Tucumán, capital simbólica de la República Argentina los 9 de julio | [ficha](leyes/27820/ficha.html) | [informe](leyes/27820/informe.html) | [cuadro](leyes/27820/cambios.html) | [json](leyes/27820/ley.json) |
 | 27821 | Organización en dos Salas de la Cámara Federal de Apelaciones de Tucumán | [ficha](leyes/27821/ficha.html) | [informe](leyes/27821/informe.html) | [cuadro](leyes/27821/cambios.html) | [json](leyes/27821/ley.json) |
 | 27822 | Creación de la Sala II de la Cámara Federal de Apelaciones de Mar del Plata | [ficha](leyes/27822/ficha.html) | [informe](leyes/27822/informe.html) | [cuadro](leyes/27822/cambios.html) | [json](leyes/27822/ley.json) |
