@@ -25,6 +25,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27805 | Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [cuadro](leyes/27805/cambios.html) | [json](leyes/27805/ley.json) |
 | 27815 | Acuerdo contra la pesca ilegal (Estado rector del puerto) | [ficha](leyes/27815/ficha.html) | [informe](leyes/27815/informe.html) | [cuadro](leyes/27815/cambios.html) | [json](leyes/27815/ley.json) |
 | 27816 | Convenio de Seguridad Social con la Confederación Suiza | [ficha](leyes/27816/ficha.html) | [informe](leyes/27816/informe.html) | [cuadro](leyes/27816/cambios.html) | [json](leyes/27816/ley.json) |
+| 27817 | Convenio de Seguridad Social con la República de San Marino | [ficha](leyes/27817/ficha.html) | [informe](leyes/27817/informe.html) | [cuadro](leyes/27817/cambios.html) | [json](leyes/27817/ley.json) |
 | 27819 | Acuerdo de Libre Comercio Mercosur-Singapur | [ficha](leyes/27819/ficha.html) | [informe](leyes/27819/informe.html) | [cuadro](leyes/27819/cambios.html) | [json](leyes/27819/ley.json) |
 | 27820 | San Miguel de Tucumán, capital simbólica de la República Argentina los 9 de julio | [ficha](leyes/27820/ficha.html) | [informe](leyes/27820/informe.html) | [cuadro](leyes/27820/cambios.html) | [json](leyes/27820/ley.json) |
 | 27821 | Organización en dos Salas de la Cámara Federal de Apelaciones de Tucumán | [ficha](leyes/27821/ficha.html) | [informe](leyes/27821/informe.html) | [cuadro](leyes/27821/cambios.html) | [json](leyes/27821/ley.json) |
