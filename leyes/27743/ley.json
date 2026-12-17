@@ -616,13 +616,13 @@
   "mas_rapida_que": 87
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
+  "articulos_proyecto": 102,
   "articulos_dictamen": null,
   "articulos_media_sancion": 113,
   "articulos_texto_final": 105,
   "cambios_en_diputados": null,
   "cambios_en_dictamen": null,
-  "nota": "El Senado suprimió 7 artículos del título II, el artículo 100 y el 111, y agregó uno sobre regalías mineras; Diputados insistió en los títulos III y V. Falta el proyecto del Poder Ejecutivo"
+  "nota": "El Senado suprimió 7 artículos del título II, el artículo 100 y el 111, y agregó uno sobre regalías mineras; Diputados insistió en los títulos III y V. El proyecto del Poder Ejecutivo tenía 102 artículos"
  },
  "principales_cambios": [
   "El proyecto del Poder Ejecutivo (0005-PE-2024) reunía ocho títulos de medidas fiscales: un régimen de regularización de obligaciones tributarias, aduaneras y de la seguridad social; un régimen de regularización de activos (blanqueo); el impuesto sobre los bienes personales; el impuesto a la transferencia de inmuebles; el impuesto a las ganancias; el régimen simplificado para pequeños contribuyentes (monotributo); un régimen de transparencia fiscal al consumidor y otras medidas. Diputados le dio media sanción el 30 de abril de 2024 con 113 artículos, a los 12 días de su ingreso.",
@@ -641,24 +641,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "",
+   "archivo": "27743_1.1_HCDN_2024-04-17_proyecto-0005-PE-2024-con-mensaje-20-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto del Poder Ejecutivo 0005-PE-2024, con el Mensaje 20/2024 del 17/04/2024 (firmado por Milei, Francos y Bullrich, según la ficha de la HCDN), publicado en el Trámite Parlamentario N.º 36",
+   "nota": "Nota de remisión del 17/04/2024 (NO-2024-39198082-APN-SRPYSC#JGM), Mensaje 20/2024 (firmado por Milei, Francos y Bullrich) y proyecto de ley de medidas fiscales paliativas y relevantes (102 artículos, ocho títulos), con sus fundamentos; 54 páginas. Publicado en el Trámite Parlamentario N.º 36",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no aplica",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27743_1.1_HCDN_2024-04-17_proyecto-0005-PE-2024-con-mensaje-20-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El mensaje acompaña al proyecto (1.1); no hay tratado adjunto",
+   "nota": "El Mensaje 20/2024 está en el mismo PDF del proyecto (1.1); no hay tratado adjunto",
    "url": ""
   },
   {
@@ -881,12 +881,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
+   "estado": "encontrado",
    "fuente": "HSN",
-   "archivo": "",
+   "archivo": "27743_5.3_HSN_2024-05-30_OD-38-2024-dictamen-extracto.pdf",
    "ubicacion": "",
-   "mas": 0,
-   "nota": "Falta el PDF del Orden del Día 38/2024 del Senado (dictamen del 30/05/2024) y su anexo de minoría (impreso el 07/06/2024)",
+   "mas": 1,
+   "nota": "Orden del Día 38/2024 del Senado (30/05/2024): dictamen de la comisión de Presupuesto y Hacienda con el texto aconsejado, págs. 1 a 95 de las 191 del original (el resto son páginas escaneadas del expediente, que quedan en la carpeta de Martin por su tamaño, 31 MB). Se publica además el anexo del 07/06/2024 con el dictamen de minoría (87 páginas)",
    "url": ""
   },
   {
@@ -917,12 +917,12 @@
    "codigo": "6.1",
    "etapa": "6 Modificaciones e insistencia",
    "documento": "Texto con las modificaciones de la revisora",
-   "estado": "no encontrado",
+   "estado": "encontrado",
    "fuente": "HSN",
-   "archivo": "",
+   "archivo": "27743_6.1_HSN_2024-06-13_comunicacion-CD-38-24-texto-del-senado.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No se obtuvo el texto que el Senado comunicó a Diputados el 13/06/2024; las modificaciones se reconstruyen en el cuadro comparado a partir del texto sancionado por Diputados, las actas del Senado y la ley",
+   "nota": "Comunicación CD-38/24 del 13/06/2024 del Senado a Diputados, con el texto aprobado con sus adiciones y correcciones (48 páginas, escaneadas)",
    "url": ""
   },
   {
@@ -946,7 +946,7 @@
    "archivo": "27743_6.3_ELAB_2026-12-17_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: tratamiento de cada uno de los ocho títulos por Diputados, el Senado y Diputados de nuevo, y artículos de la ley; no se dispone del proyecto del Poder Ejecutivo",
+   "nota": "Elaboración propia: tratamiento de cada uno de los ocho títulos por Diputados, el Senado y Diputados de nuevo, y artículos de la ley; incluye los 102 artículos del proyecto del Poder Ejecutivo",
    "url": ""
   },
   {
