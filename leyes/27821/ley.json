@@ -1,0 +1,590 @@
+{
+ "ley": {
+  "numero": "27821",
+  "nombre": "Organización en dos Salas de la Cámara Federal de Apelaciones de Tucumán",
+  "expediente": "S-130/26 (en Diputados: 0022-S-2026)",
+  "origen": "Senadora Sandra Mendoza y senador Guillermo Andrada (Convicción Federal)",
+  "camara_origen": "Senado",
+  "tipo": "formación simple (art. 81 CN): media sanción del Senado el 04/06/2026; Diputados, cámara revisora, la sancionó sin modificaciones el 26/08/2026",
+  "sancion": "2026-08-26",
+  "promulgacion": "Decreto 1008/2026 (promulgación expresa, 14/09/2026)",
+  "publicacion_bo": "2026-09-15",
+  "aviso_bo": "347431",
+  "infoleg_id": "430084"
+ },
+ "eventos": [
+  {
+   "fecha": "2026-03-11",
+   "titulo": "Ingreso al Senado (S-130/26)",
+   "camara": "Senado",
+   "detalle": "La senadora Sandra Mendoza (Tucumán) y el senador Guillermo Andrada (Catamarca), ambos del bloque Convicción Federal, presentan el proyecto que organiza en dos Salas, de dos miembros cada una y con la presidencia común de un juez de Cámara, la Cámara Federal de Apelaciones de Tucumán. Reproduce el expediente S-586/24. Ingresa el 11 de marzo de 2026 (Diario de Asuntos Entrados N.º 7) y se gira a las comisiones de Justicia y Asuntos Penales, y de Presupuesto y Hacienda. La senadora Beatriz Ávila presenta después el S-562/26, con el mismo objeto.",
+   "codigos": [
+    "1.4",
+    "2.1"
+   ]
+  },
+  {
+   "fecha": "2026-05-20",
+   "titulo": "Dictamen en el Senado (Orden del Día 105)",
+   "camara": "Senado",
+   "detalle": "Según la ficha de la HCDN, las comisiones dictaminan el 20 de mayo, con modificaciones, un texto unificado de los proyectos de Mendoza y Andrada (S-130/26) y de Ávila (S-562/26): según la senadora Ávila, organiza en dos Salas permanentes la Cámara Federal de Tucumán, que funciona como Sala única desde 1990 con cinco jueces. Se imprime como Orden del Día 105/26.",
+   "codigos": [
+    "2.4",
+    "3.1"
+   ]
+  },
+  {
+   "fecha": "2026-06-04",
+   "titulo": "Media sanción del Senado (61 a 0)",
+   "camara": "Senado",
+   "detalle": "En la 5.ª reunión (4.ª sesión ordinaria), abierta a las 11:21, el asunto es el punto 25 del sumario, después del acuerdo con los acreedores Bainbridge y Attestor. Por moción del senador Espínola se tratan y votan juntas las órdenes del día 103/26 (una nueva Sala en la Cámara Federal de Mar del Plata, del senador Abad) y 105/26. Hablan, por Tucumán, las senadoras Ávila y Mendoza; además, los senadores Abad, Zamora y Pagotto. A las 18:59 se aprueban en general y en particular, en una sola votación, por 61 votos afirmativos, ninguno negativo y ninguna abstención (11 ausentes), y se comunican a Diputados. La sesión se levanta a las 19:00.",
+   "codigos": [
+    "3.3",
+    "3.4",
+    "3.6",
+    "3.7"
+   ]
+  },
+  {
+   "fecha": "2026-08-19",
+   "titulo": "Dictamen de Diputados (Orden del Día 263)",
+   "camara": "Diputados",
+   "detalle": "El proyecto pasa a Diputados como 0022-S-2026 y se gira a las comisiones de Presupuesto y Hacienda, y de Justicia, que dictaminan el 19 de agosto, sin modificaciones. Se imprime como Orden del Día 263/2026 el 21 de agosto.",
+   "codigos": [
+    "1.4",
+    "5.1"
+   ]
+  },
+  {
+   "fecha": "2026-08-26",
+   "titulo": "Sanción definitiva en Diputados (205 a 0)",
+   "camara": "Diputados",
+   "detalle": "En la 6.ª reunión (5.ª sesión ordinaria especial), que trató antes, entre otros temas, la reforma de la Carta Orgánica del Banco Central, la Inocencia fiscal II y el acuerdo Mercosur-Singapur, la Cámara vota en la madrugada una serie de proyectos, cada uno por separado. A las 03:05 del 27 de agosto aprueba la O.D. 263 en general y en particular por 205 votos afirmativos, ninguno negativo y ninguna abstención (51 ausentes), y queda sancionada la ley. En la misma sesión se sancionan las leyes 27.820, 27.822 y 27.823, también de origen en el Senado.",
+   "codigos": [
+    "5.5"
+   ]
+  },
+  {
+   "fecha": "2026-09-14",
+   "titulo": "Promulgación expresa (Decreto 1008/2026)",
+   "camara": "Poder Ejecutivo",
+   "detalle": "El Poder Ejecutivo promulga la ley por el Decreto 1008/2026, firmado por el presidente Milei, el jefe de Gabinete Diego Santilli y el ministro de Justicia Juan Bautista Mahiques, sin observaciones (art. 78 CN).",
+   "codigos": [
+    "7.2"
+   ]
+  },
+  {
+   "fecha": "2026-09-15",
+   "titulo": "Publicación en el Boletín Oficial",
+   "camara": "Poder Ejecutivo",
+   "detalle": "La ley se publica en el Boletín Oficial N.º 35.992 (aviso 347431), junto con el decreto de promulgación (aviso 347432).",
+   "codigos": [
+    "7.4",
+    "8.4"
+   ]
+  }
+ ],
+ "votos": [
+  {
+   "id": "S1",
+   "etapa": 0,
+   "camara": "Senado",
+   "fecha": "2026-06-04",
+   "hora": "18:59",
+   "que": "O.D. 103/26 y 105/26. En general y en particular, en una sola votación",
+   "afirm": 61,
+   "neg": 0,
+   "abst": 0,
+   "aus": 11,
+   "sv": 0,
+   "url": "documentos/27821_3.4_HSN_2026-06-04_acta-9.pdf",
+   "nota": "Mayoría: más de la mitad de los legisladores presentes; 61 presentes y 11 ausentes. Las dos órdenes del día (creación de una Sala en la Cámara Federal de Mar del Plata y organización en dos Salas de la Cámara Federal de Tucumán) se trataron y votaron en conjunto, por moción del senador Espínola. Acta 9 de la versión taquigráfica",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  },
+  {
+   "id": "D1",
+   "etapa": 1,
+   "camara": "Diputados",
+   "fecha": "2026-08-27",
+   "hora": "03:05",
+   "que": "O.D. 263/2026. En general y en particular",
+   "afirm": 205,
+   "neg": 0,
+   "abst": 0,
+   "aus": 51,
+   "sv": 1,
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5991",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Acta 26 del sitio de votaciones de la HCDN (no se dispone del Diario de Sesiones); la sesión empezó el 26 de agosto y la votación fue después de la medianoche. Con esta votación quedó sancionada la ley",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": true
+  }
+ ],
+ "tiempos": {
+  "dias_total": 168,
+  "dias_ingreso_a_media_sancion": 85,
+  "dias_diputados": 83,
+  "dias_sancion_a_promulgacion": 19,
+  "mediana_universo": 758.5,
+  "n_universo": 94,
+  "mas_rapida_que": 71
+ },
+ "cuadro_comparado": {
+  "articulos_proyecto": null,
+  "articulos_dictamen": null,
+  "articulos_media_sancion": 6,
+  "articulos_texto_final": 6,
+  "cambios_en_diputados": 0,
+  "nota": "Faltan los textos del proyecto y del dictamen O.D. 105/26"
+ },
+ "principales_cambios": [
+  "El proyecto S-130/26 de la senadora Sandra Mendoza y el senador Guillermo Andrada, que reproduce el S-586/24, proponía organizar en dos Salas de dos miembros cada una, con la presidencia común de un juez de Cámara, la Cámara Federal de Apelaciones de Tucumán, y fijar su reglamento. Las comisiones del Senado lo dictaminaron con modificaciones, con un texto unificado con el S-562/26 de la senadora Beatriz Ávila (Orden del Día 105/26).",
+  "La ley tiene seis artículos: organiza en dos Salas permanentes la Cámara Federal de Apelaciones de Tucumán (art. 1); crea un cargo de Juez de Cámara, que eleva la integración a seis miembros, y condiciona la toma de posesión a que exista el crédito presupuestario (art. 2); hasta entonces, cada Sala se integra con dos jueces y la presidencia común de un tercero (art. 3); las Salas tendrán la misma competencia que la Cámara actual (art. 4); la Cámara debe dictar su reglamento de funcionamiento y subrogancias en 90 días (art. 5); el último es de forma.",
+  "El Senado la aprobó el 4 de junio de 2026 por unanimidad (61 votos), en una votación conjunta con la creación de una Sala en la Cámara Federal de Mar del Plata. Diputados la sancionó sin modificaciones en la madrugada del 27 de agosto (sesión del 26), con 205 votos y ninguno en contra.",
+  "La ley se promulgó por el Decreto 1008/2026 (14 de septiembre de 2026) y se publicó el 15 de septiembre. InfoLeg registra que no modifica ninguna norma y que solo la complementa el decreto de promulgación."
+ ],
+ "vida_posterior": {
+  "normas_vinculadas": 1,
+  "reglamentarias_relacionadas": 0,
+  "modifican_o_complementan": 1,
+  "decreto_promulgacion": 1,
+  "normas_que_modifica": 0
+ },
+ "documentos": [
+  {
+   "codigo": "1.1",
+   "etapa": "1 Origen",
+   "documento": "Proyecto de ley con sus fundamentos",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Falta el PDF del proyecto S-130/26 de la senadora Sandra Mendoza y el senador Guillermo Andrada (en Diputados, 0022-S-2026), reproducción del expediente S-586/24; se pidió a Martin",
+   "url": ""
+  },
+  {
+   "codigo": "1.2",
+   "etapa": "1 Origen",
+   "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Iniciativa legislativa: no hay Mensaje del Poder Ejecutivo",
+   "url": ""
+  },
+  {
+   "codigo": "1.3",
+   "etapa": "1 Origen",
+   "documento": "Proyectos acumulados o conexos",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Senado trató con el S-130/26 el proyecto S-562/26 de la senadora Beatriz Ávila, con el mismo objeto, en un dictamen unificado (O.D. 105/26). Falta el PDF",
+   "url": ""
+  },
+  {
+   "codigo": "1.4",
+   "etapa": "1 Origen",
+   "documento": "Ficha del expediente y Boletines de Asuntos Entrados",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27821_1.4_HCDN_s-f_ficha-expediente-0022-S-2026.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha del expediente 0022-S-2026 en la HCDN (en el Senado, S-130/26): firmantes, giros, dictámenes y trámite. Ingresó al Senado el 11/03/2026 (Diario de Asuntos Entrados N.º 7)",
+   "url": ""
+  },
+  {
+   "codigo": "2.1",
+   "etapa": "2 Comisiones origen",
+   "documento": "Giro a comisiones (Trámite Parlamentario)",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27821_1.4_HCDN_s-f_ficha-expediente-0022-S-2026.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "En el Senado: Justicia y Asuntos Penales, y Presupuesto y Hacienda",
+   "url": ""
+  },
+  {
+   "codigo": "2.2",
+   "etapa": "2 Comisiones origen",
+   "documento": "Convocatorias y asistencia a reuniones de comisión",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.4",
+   "etapa": "2 Comisiones origen",
+   "documento": "Dictamen de comisión (mayoría y disidencias)",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Falta el PDF de la Orden del Día 105/26 del Senado (dictamen del 20/05/2026, con modificaciones, según la ficha de la HCDN); se pidió a Martin",
+   "url": ""
+  },
+  {
+   "codigo": "2.5",
+   "etapa": "2 Comisiones origen",
+   "documento": "Informes técnicos (OPC, Biblioteca)",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "2.6",
+   "etapa": "2 Comisiones origen",
+   "documento": "Delegación en comisión (art. 79 CN)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en el recinto; no hubo delegación en comisión",
+   "url": ""
+  },
+  {
+   "codigo": "3.1",
+   "etapa": "3 Sesión origen",
+   "documento": "Orden del Día (dictamen impreso)",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Orden del Día 105/26 (ver 2.4)",
+   "url": ""
+  },
+  {
+   "codigo": "3.2",
+   "etapa": "3 Sesión origen",
+   "documento": "Convocatoria, plan de labor y acta de Labor Parlamentaria",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Descartado por decisión de Martin (15/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "3.3",
+   "etapa": "3 Sesión origen",
+   "documento": "Versión taquigráfica o Diario de Sesiones",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27821_3.3_HSN_2026-06-04_vt-sesion-ordinaria.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Versión taquigráfica del 04/06/2026 (5.ª reunión, 4.ª sesión ordinaria, período 144.º): el asunto es el punto 25 del sumario (págs. 85 a 92), tratado junto con la creación de una Sala en la Cámara Federal de Mar del Plata (O.D. 103/26, ley 27.822); 104 páginas",
+   "url": ""
+  },
+  {
+   "codigo": "3.4",
+   "etapa": "3 Sesión origen",
+   "documento": "Acta de votación nominal en general",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27821_3.4_HSN_2026-06-04_acta-9.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Acta 9: votación en general y en particular de las O.D. 103/26 y 105/26 (18:59)",
+   "url": ""
+  },
+  {
+   "codigo": "3.5",
+   "etapa": "3 Sesión origen",
+   "documento": "Actas de votación en particular",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27821_3.4_HSN_2026-06-04_acta-9.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se votó en general y en particular en una sola votación (acta 9)",
+   "url": ""
+  },
+  {
+   "codigo": "3.6",
+   "etapa": "3 Sesión origen",
+   "documento": "Composición de la cámara ese día",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27821_3.4_HSN_2026-06-04_acta-9.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Presentes (61) y ausentes (11) en el acta 9",
+   "url": ""
+  },
+  {
+   "codigo": "3.7",
+   "etapa": "3 Sesión origen",
+   "documento": "Moción de tratamiento sobre tablas y su votación",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Se trató con dictamen; la única moción fue la del senador Espínola de tratar y votar en conjunto las dos órdenes del día (aprobada a mano alzada)",
+   "url": ""
+  },
+  {
+   "codigo": "3.8",
+   "etapa": "3 Sesión origen",
+   "documento": "Inserciones y fundamentos de voto escritos",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se buscaron las inserciones de este proyecto",
+   "url": ""
+  },
+  {
+   "codigo": "4.1",
+   "etapa": "4 Media sanción",
+   "documento": "Texto aprobado por la cámara de origen",
+   "estado": "encontrado en otro documento",
+   "fuente": "BO",
+   "archivo": "27821_7.4_BO_2026-09-15_ley-27821-aviso-347431.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se dispone de la comunicación del Senado (suele estar en la Orden del Día de Diputados, que falta). Como Diputados lo aprobó sin modificaciones, el texto sancionado por el Senado es el de la ley publicada en el Boletín Oficial (6 artículos)",
+   "url": ""
+  },
+  {
+   "codigo": "4.2",
+   "etapa": "4 Media sanción",
+   "documento": "Nota de remisión a la cámara revisora",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (10/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "5.1",
+   "etapa": "5 Cámara revisora",
+   "documento": "Giro y dictamen de comisión de la revisora",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27821_1.4_HCDN_s-f_ficha-expediente-0022-S-2026.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "En Diputados: Presupuesto y Hacienda, y Justicia; dictamen del 19/08/2026, sin modificaciones (O.D. 263/2026, del 21/08/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "5.3",
+   "etapa": "5 Cámara revisora",
+   "documento": "Orden del Día de la revisora",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Falta el PDF de la Orden del Día 263/2026 de Diputados; se pidió a Martin",
+   "url": ""
+  },
+  {
+   "codigo": "5.4",
+   "etapa": "5 Cámara revisora",
+   "documento": "Versión taquigráfica o Diario de la sesión de la revisora",
+   "estado": "no encontrado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "El Diario de Sesiones del 26/08/2026 (6.ª reunión, 5.ª sesión ordinaria especial) no está publicado en la carpeta de la HCDN. Se dispone del Boletín de Asuntos Tratados de la sesión, que registra la sanción definitiva",
+   "url": ""
+  },
+  {
+   "codigo": "5.5",
+   "etapa": "5 Cámara revisora",
+   "documento": "Actas de votación nominal de la revisora",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "",
+   "ubicacion": "Sitio de votaciones de la HCDN (sin copia)",
+   "mas": 0,
+   "nota": "Acta 26 de la 6.ª reunión (27/08/2026, 03:05): votación en general y en particular de la O.D. 263, en el sitio de votaciones de la HCDN (consultada el 17/12/2026; no se guardó copia)",
+   "url": "https://votaciones.hcdn.gob.ar/votacion/5991"
+  },
+  {
+   "codigo": "6.1",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Texto con las modificaciones de la revisora",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Diputados aprobó el texto del Senado sin modificaciones",
+   "url": ""
+  },
+  {
+   "codigo": "6.2",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Sesión de aceptación o insistencia (taquigráfica y acta)",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Diputados sancionó el texto del Senado sin modificaciones; no hubo vuelta a la cámara de origen",
+   "url": ""
+  },
+  {
+   "codigo": "6.3",
+   "etapa": "6 Modificaciones e insistencia",
+   "documento": "Cuadro comparado de versiones",
+   "estado": "encontrado",
+   "fuente": "ELAB",
+   "archivo": "27821_6.3_ELAB_2026-12-17_cuadro-comparado.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Elaboración propia: texto de la ley (= sancionado por el Senado), artículo por artículo. Se completará con el proyecto y el dictamen cuando se disponga de sus PDF",
+   "url": ""
+  },
+  {
+   "codigo": "7.1",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
+   "estado": "encontrado en otro documento",
+   "fuente": "BO",
+   "archivo": "27821_7.4_BO_2026-09-15_ley-27821-aviso-347431.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Texto de la ley sancionada el 26/08/2026, registrada bajo el N.º 27.821, en la publicación del Boletín Oficial",
+   "url": ""
+  },
+  {
+   "codigo": "7.2",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Decreto de promulgación o constancia de promulgación tácita",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27821_7.2_BO_2026-09-15_decreto-1008-2026-aviso-347432.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Decreto 1008/2026 del 14/09/2026 (promulgación expresa, art. 78 CN)",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/347432/20260915"
+  },
+  {
+   "codigo": "7.3",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Veto, promulgación parcial e insistencia",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Promulgada sin observaciones",
+   "url": ""
+  },
+  {
+   "codigo": "7.4",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Publicación en el Boletín Oficial",
+   "estado": "encontrado",
+   "fuente": "BO",
+   "archivo": "27821_7.4_BO_2026-09-15_ley-27821-aviso-347431.pdf",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Boletín Oficial N.º 35.992 del 15/09/2026, aviso 347431",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/347431/20260915"
+  },
+  {
+   "codigo": "7.5",
+   "etapa": "7 Sanción y publicación",
+   "documento": "Fe de erratas de la comunicación intercámaras",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "No se registra una fe de erratas en la ficha de la HCDN",
+   "url": ""
+  },
+  {
+   "codigo": "8.1",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Decretos reglamentarios y resoluciones",
+   "estado": "no aplica",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Al 17/12/2026 InfoLeg no registra decretos reglamentarios ni resoluciones de la ley",
+   "url": ""
+  },
+  {
+   "codigo": "8.2",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Normas que la modifican, complementan, derogan o suspenden",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27821_8.2_INFOLEG_s-f_normas-que-la-modifican-o-complementan-listado.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Listados de InfoLeg: la ley no modifica ninguna norma y la complementa una sola, el Decreto 1008/2026",
+   "url": ""
+  },
+  {
+   "codigo": "8.4",
+   "etapa": "8 Vida posterior (BO e InfoLeg)",
+   "documento": "Texto actualizado y ficha InfoLeg",
+   "estado": "encontrado",
+   "fuente": "INFOLEG",
+   "archivo": "27821_8.4_INFOLEG_s-f_ficha-infoleg.html",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Ficha y texto original de InfoLeg (no hay texto actualizado: InfoLeg no registra modificaciones)",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=430084"
+  },
+  {
+   "codigo": "9.1",
+   "etapa": "9 Contexto",
+   "documento": "DNU previos o conexos y Comisión Bicameral",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  },
+  {
+   "codigo": "9.2",
+   "etapa": "9 Contexto",
+   "documento": "Cobertura de prensa y declaraciones oficiales",
+   "estado": "descartado",
+   "fuente": "",
+   "archivo": "",
+   "ubicacion": "",
+   "mas": 0,
+   "nota": "Fuera de alcance por decisión de Martin (11/12/2026)",
+   "url": ""
+  }
+ ],
+ "generado": "2026-12-17"
+}
