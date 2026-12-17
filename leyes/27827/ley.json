@@ -47,10 +47,10 @@
    ]
   },
   {
-   "fecha": "2026-09-03",
+   "fecha": "2026-09-02",
    "titulo": "Dictamen en el Senado (Orden del Día 363/2026)",
    "camara": "Senado",
-   "detalle": "El proyecto está en el Senado como CD-21/25, girado a la comisión de Educación y Cultura (se suprimió el giro a Defensa Nacional). La comisión firma el 3 de septiembre de 2026 el dictamen (Orden del Día 363/2026) que aconseja aprobar el proyecto en revisión.",
+   "detalle": "El proyecto está en el Senado como CD-21/25, girado a la comisión de Educación y Cultura (se suprimió el giro a Defensa Nacional). La comisión firma el 2 de septiembre de 2026 el dictamen, con 9 firmas (la primera, la de la senadora Rojas Decut), que aconseja aprobar el proyecto en revisión y pasa directo al orden del día (art. 110 del reglamento). Se imprime el 3 de septiembre como Orden del Día 363/2026.",
    "codigos": [
     "5.1",
     "5.3"
@@ -146,7 +146,7 @@
  "principales_cambios": [
   "El proyecto del diputado Mirabella (3157-D-2024) tiene tres artículos: declara Héroe Nacional al brigadier Estanislao López, «Patriarca del Federalismo Argentino»; manda al gobierno nacional a realizar acciones para destacar y rememorar su vida y su trayectoria, en el país y en el exterior; y es de forma. Llegó a la ley sin cambios de fondo.",
   "En Diputados, las comisiones de Defensa Nacional y de Cultura dictaminaron el 19 de noviembre de 2024, con 28 firmas y sin disidencias. Pasaron 323 días hasta que la Cámara lo trató, el 8 de octubre de 2025: lo aprobó por 133 votos afirmativos y 5 abstenciones, sin votos negativos.",
-  "El Senado tardó 344 días desde la media sanción: dictaminó el 3 de septiembre de 2026 y lo sancionó sin modificaciones el 17 de septiembre, por 58 votos contra 1.",
+  "El Senado tardó 344 días desde la media sanción: dictaminó el 2 de septiembre de 2026 y lo sancionó sin modificaciones el 17 de septiembre, por 58 votos contra 1.",
   "La ley se promulgó de hecho el 7 de octubre de 2026, sin decreto, y se publicó el 9 de octubre."
  ],
  "vida_posterior": {
@@ -161,12 +161,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27827_1.1_HCDN_2024-06-13_proyecto-3157-D-2024-con-fundamentos.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto 3157-D-2024 con sus fundamentos (Trámite Parlamentario N.º 76 del 13/06/2024); el texto del proyecto está impreso en el Diario de Sesiones del 08/10/2025 (pág. 205); se pidió a Martin",
+   "nota": "Proyecto 3157-D-2024 del diputado Roberto Mirabella, con sus fundamentos (5 páginas; Trámite Parlamentario N.º 76 del 13/06/2024); menciona como antecedente el proyecto 5164-D-2022, del mismo autor",
    "url": ""
   },
   {
@@ -233,12 +233,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27827_3.3_HCDN_2025-10-08_diario-de-sesiones.pdf",
+   "archivo": "27827_2.4_HCDN_2024-11-20_orden-del-dia-718.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Dictamen de las comisiones de Defensa Nacional y de Cultura del 19/11/2024 (28 firmas, sin disidencias), con el proyecto y el informe, impreso en el Diario de Sesiones del 08/10/2025 (pág. 205). El PDF suelto de la O.D. 718 no está en la carpeta",
+   "nota": "Orden del Día 718/2024 de Diputados (1 página, extraída del Diario de Sesiones): dictamen de las comisiones de Defensa Nacional y de Cultura del 19/11/2024, con 28 firmas (la primera, la de López Murphy) y sin disidencias, con el proyecto y el informe; impreso el 20/11/2024 (término del artículo 113: 29/11/2024)",
    "url": ""
   },
   {
@@ -269,12 +269,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "encontrado en otro documento",
+   "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27827_3.3_HCDN_2025-10-08_diario-de-sesiones.pdf",
+   "archivo": "27827_2.4_HCDN_2024-11-20_orden-del-dia-718.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 718/2024 de Diputados (impresa el 20/11/2024 según la ficha de la HCDN), tal como se imprime en el Diario de Sesiones (pág. 205)",
+   "nota": "Orden del Día 718/2024 de Diputados, impresa el 20/11/2024 (ver 2.4)",
    "url": ""
   },
   {
@@ -394,19 +394,19 @@
    "archivo": "27827_1.4_HCDN_s-f_ficha-expediente-3157-D-2024.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "En el Senado: Educación y Cultura (se suprimió el giro a Defensa Nacional); dictamen del 03/09/2026 (Orden del Día 363/2026), según la ficha de la HCDN y la versión taquigráfica (pág. 86)",
+   "nota": "En el Senado: Educación y Cultura (se suprimió el giro a Defensa Nacional); dictamen del 03/09/2026 (Orden del Día 363/2026), firmado el 02/09/2026, según la Orden del Día 363/2026",
    "url": ""
   },
   {
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27827_5.3_HSN_2026-09-03_orden-del-dia-363.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 363/2026 del Senado (dictamen del 03/09/2026); se pidió a Martin",
+   "nota": "Orden del Día 363/2026 del Senado (3 páginas, 03/09/2026): dictamen de la comisión de Educación y Cultura, firmado el 02/09/2026 por 9 senadores (la primera, Rojas Decut), que aconseja aprobar el proyecto en revisión CD-21/25 y pasa directo al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
