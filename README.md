@@ -24,6 +24,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27805 | Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [cuadro](leyes/27805/cambios.html) | [json](leyes/27805/ley.json) |
 | 27820 | San Miguel de Tucumán, capital simbólica de la República Argentina los 9 de julio | [ficha](leyes/27820/ficha.html) | [informe](leyes/27820/informe.html) | [cuadro](leyes/27820/cambios.html) | [json](leyes/27820/ley.json) |
 | 27821 | Organización en dos Salas de la Cámara Federal de Apelaciones de Tucumán | [ficha](leyes/27821/ficha.html) | [informe](leyes/27821/informe.html) | [cuadro](leyes/27821/cambios.html) | [json](leyes/27821/ley.json) |
+| 27822 | Creación de la Sala II de la Cámara Federal de Apelaciones de Mar del Plata | [ficha](leyes/27822/ficha.html) | [informe](leyes/27822/informe.html) | [cuadro](leyes/27822/cambios.html) | [json](leyes/27822/ley.json) |
 | 27826 | Inocencia fiscal II | [ficha](leyes/27826/ficha.html) | [informe](leyes/27826/informe.html) | [cuadro](leyes/27826/cambios.html) | [json](leyes/27826/ley.json) |
 | 27828 | Zona Fría y subsidios al gas | [ficha](leyes/27828/ficha.html) | [informe](leyes/27828/informe.html) | [cuadro](leyes/27828/cambios.html) | [json](leyes/27828/ley.json) |
 | 27831 | Inviolabilidad de la propiedad privada | [ficha](leyes/27831/ficha.html) | [informe](leyes/27831/informe.html) | [cuadro](leyes/27831/cambios.html) | [json](leyes/27831/ley.json) |
