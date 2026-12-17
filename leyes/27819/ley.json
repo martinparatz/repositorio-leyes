@@ -134,13 +134,13 @@
   "mas_rapida_que": 74
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
-  "articulos_dictamen": null,
+  "articulos_proyecto": 2,
+  "articulos_dictamen": 2,
   "articulos_media_sancion": 2,
   "articulos_texto_final": 2,
   "cambios_en_diputados": 0,
-  "cambios_en_dictamen": null,
-  "nota": "Por ahora solo se dispone del texto de la ley; Diputados aprobó el texto del Senado sin modificaciones"
+  "cambios_en_dictamen": 0,
+  "nota": "Sin cambios de fondo: el Senado quitó del art. 1 los tres números de documento (IF) del anexo; Diputados aprobó el texto del Senado sin modificaciones; la ley agrega «nacional» en el art. 2"
  },
  "principales_cambios": [
   "El proyecto del Poder Ejecutivo (PE 74/26) aprueba el Acuerdo de Libre Comercio entre el Mercosur y la República de Singapur, firmado en Río de Janeiro el 7 de diciembre de 2023 tras cinco años de negociaciones. Es el primer acuerdo de libre comercio de amplia cobertura firmado por el bloque en más de una década y el primero con un Estado de la ASEAN, según el informe del miembro informante en el Senado. La ley tiene dos artículos: aprueba el acuerdo, que consta de diecinueve capítulos y un anexo en inglés, español y portugués, y es de forma.",
@@ -159,24 +159,24 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "SEN",
+   "archivo": "27819_1.1_SEN_2026-03-31_mensaje-82-2026-y-proyecto-pe-74-26-con-informe.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto del Poder Ejecutivo (expediente PE 74/26, con el texto del acuerdo, en su ficha de la HCDN); se pidió a Martin",
+   "nota": "Nota de remisión del 1/04/2026, Mensaje 82/2026 del 31/03/2026 (firmado por Milei, Adorni y Quirno), proyecto de ley de 2 artículos e informe explicativo de la Secretaría de Relaciones Económicas Internacionales (11 páginas): primeras 16 páginas del PDF del expediente PE 74/26, que tiene 4.300 páginas con el texto del acuerdo y por su tamaño (325 MB) queda en la carpeta de Martin",
    "url": ""
   },
   {
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "SEN",
+   "archivo": "27819_1.1_SEN_2026-03-31_mensaje-82-2026-y-proyecto-pe-74-26-con-informe.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El mensaje y el texto del acuerdo van con el proyecto del Poder Ejecutivo (ver 1.1)",
+   "nota": "El mensaje está en el mismo PDF (ver 1.1). El texto del acuerdo (19 capítulos, con anexos en inglés, español y portugués) ocupa el resto de las 4.300 páginas del PDF del expediente y no se publica en el sitio por su tamaño",
    "url": ""
   },
   {
@@ -231,12 +231,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27819_2.4_HSN_2026-04-21_orden-del-dia-18-dictamen-y-antecedentes.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 18/2026 del Senado (dictamen de la comisión de Relaciones Exteriores y Culto del 21/04/2026, según la ficha de la HCDN); se pidió a Martin",
+   "nota": "Orden del Día 18/2026 del Senado (21 de abril de 2026): dictamen de la comisión de Relaciones Exteriores y Culto, con 13 firmas, que aconseja aprobar el proyecto PE 74/26 (Mensaje 82/26) y pasa directo al orden del día (art. 110 del reglamento); incluye la nota, el mensaje, el proyecto y el informe del Poder Ejecutivo. Primeras 17 páginas de un PDF de 4.302 páginas, que tiene el texto del acuerdo y queda en la carpeta de Martin",
    "url": ""
   },
   {
@@ -267,12 +267,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27819_2.4_HSN_2026-04-21_orden-del-dia-18-dictamen-y-antecedentes.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 18/2026 del Senado (ver 2.4)",
+   "nota": "Orden del Día 18/2026 (ver 2.4)",
    "url": ""
   },
   {
@@ -363,12 +363,12 @@
    "codigo": "4.1",
    "etapa": "4 Media sanción",
    "documento": "Texto aprobado por la cámara de origen",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HCDN",
+   "archivo": "27819_5.3_HCDN_2026-08-13_orden-del-dia-208.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "La comunicación del Senado a Diputados va dentro de la Orden del Día 208/2026 de Diputados, que falta (ver 5.3)",
+   "nota": "Comunicación del Senado a Diputados del 14/05/2026 (firmada por Bartolomé Abdala y Agustín Giustinian), con los 2 artículos, dentro de la Orden del Día 208/2026 de Diputados",
    "url": ""
   },
   {
@@ -399,12 +399,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27819_5.3_HCDN_2026-08-13_orden-del-dia-208.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 208/2026 de Diputados (dictamen del 12/08/2026, impresa el 13/08/2026); se pidió a Martin",
+   "nota": "Orden del Día 208/2026 de Diputados (impresa el 13/08/2026; término del art. 113: 25/08/2026): dictamen de las comisiones de Relaciones Exteriores y Culto y del Mercosur del 12/08/2026, con 48 firmas, sin modificaciones, con la comunicación del Senado e informe de una oración (2 páginas)",
    "url": ""
   },
   {
@@ -464,7 +464,7 @@
    "archivo": "27819_6.3_ELAB_2026-12-17_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: por ahora solo el texto de la ley, artículo por artículo, porque faltan el proyecto del Poder Ejecutivo y los dictámenes",
+   "nota": "Elaboración propia: proyecto del Poder Ejecutivo, texto sancionado por el Senado (= dictamen de Diputados) y texto de la ley, artículo por artículo",
    "url": ""
   },
   {
