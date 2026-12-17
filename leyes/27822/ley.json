@@ -28,7 +28,7 @@
    "fecha": "2026-05-19",
    "titulo": "Dictamen en el Senado (Orden del Día 103)",
    "camara": "Senado",
-   "detalle": "Según la ficha de la HCDN, las comisiones dictaminan el 19 de mayo, con modificaciones, el proyecto de Abad. Se imprime como Orden del Día 103/26.",
+   "detalle": "Las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda firman el 19 de mayo, con 16 firmas y sin disidencias, un dictamen que aconseja aprobar con modificaciones el proyecto de Abad y Juri: eleva de dos a tres las Secretarías de Cámara (art. 1), reemplaza «Ministerio de Justicia y Derechos Humanos» por «Ministerio de Justicia» (art. 4) y suprime el artículo que obligaba a la Corte y al Consejo de la Magistratura a proveer las partidas en 90 días. Pasa directo al orden del día (art. 110 del reglamento) y se imprime como Orden del Día 103/26.",
    "codigos": [
     "2.4",
     "3.1"
@@ -133,15 +133,16 @@
   "mas_rapida_que": 70
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
-  "articulos_dictamen": null,
+  "articulos_proyecto": 8,
+  "articulos_dictamen": 7,
   "articulos_media_sancion": 7,
   "articulos_texto_final": 7,
+  "cambios_en_dictamen": 3,
   "cambios_en_diputados": 0,
-  "nota": "Faltan los textos del proyecto y del dictamen O.D. 103/26"
+  "nota": "El dictamen O.D. 103/26 modificó el proyecto S-96/26 en 3 puntos (art. 1, art. 4 y supresión del art. 6); la ley tiene el texto del dictamen"
  },
  "principales_cambios": [
-  "El proyecto S-96/26 del senador Maximiliano Abad y la senadora Mariana Juri, que reproduce el S-1064/24, propone crear una segunda Sala en la Cámara Federal de Apelaciones de Mar del Plata, con los cargos de magistrados, funcionarios y personal necesarios, sujeto a disponibilidad presupuestaria. Las comisiones del Senado lo dictaminaron con modificaciones (Orden del Día 103/26).",
+  "El proyecto S-96/26 del senador Maximiliano Abad y la senadora Mariana Juri, que reproduce el S-1064/24, propone crear una segunda Sala en la Cámara Federal de Apelaciones de Mar del Plata, con los cargos de magistrados, funcionarios y personal necesarios, sujeto a disponibilidad presupuestaria. Las comisiones del Senado lo dictaminaron el 19 de mayo de 2026 con tres modificaciones: tres Secretarías de Cámara en lugar de dos, referencia al «Ministerio de Justicia» y supresión del artículo que fijaba un plazo de 90 días para proveer las partidas (Orden del Día 103/26).",
   "La ley tiene siete artículos y un anexo: crea la Sala II, con tres Secretarías de Cámara (art. 1); crea los cargos de jueces, secretarios, funcionarios y personal del Anexo I (art. 2), que son 3 jueces de Cámara, 3 secretarios y 3 prosecretarios letrados, entre otros; las causas se distribuyen según las reglamentaciones vigentes (art. 3); el Consejo de la Magistratura remite las ternas al Poder Ejecutivo (art. 4); la ley se implementa cuando exista el crédito presupuestario (art. 5) y los magistrados y empleados toman posesión recién entonces (art. 6); el último es de forma.",
   "El Senado la aprobó el 4 de junio de 2026 por unanimidad (61 votos), en una votación conjunta con la reorganización de la Cámara Federal de Tucumán (ley 27.821). Diputados la sancionó sin modificaciones en la madrugada del 27 de agosto (sesión del 26), con 210 votos y ninguno en contra.",
   "La ley se promulgó por el Decreto 1009/2026 (14 de septiembre de 2026) y se publicó el 15 de septiembre. InfoLeg registra que no modifica ninguna norma y que solo la complementa el decreto de promulgación."
@@ -158,12 +159,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27822_1.1_SEN_2026-03-06_proyecto-s-96-26-abad-juri.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto S-96/26 del senador Maximiliano Abad y la senadora Mariana Juri (en Diputados, 0021-S-2026), reproducción del expediente S-1064/24; se pidió a Martin",
+   "nota": "Proyecto S-96/26 del senador Maximiliano Abad y la senadora Mariana Juri, con la nota del 6 de marzo de 2026 que pide reproducir el S-1064/24; 8 artículos, Anexo I y fundamentos (6 páginas, «versión preliminar susceptible de corrección»)",
    "url": ""
   },
   {
@@ -230,12 +231,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27822_2.4_HSN_2026-05-19_orden-del-dia-103.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 103/26 del Senado (dictamen del 19/05/2026, con modificaciones, según la ficha de la HCDN); se pidió a Martin",
+   "nota": "Orden del Día 103/26 del Senado (19 de mayo de 2026): dictamen de las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda del 19 de mayo, con 16 firmas y sin disidencias, que aconseja aprobar el proyecto con modificaciones (7 artículos y Anexo I); pasa directo al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
@@ -266,9 +267,9 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27822_2.4_HSN_2026-05-19_orden-del-dia-103.pdf",
    "ubicacion": "",
    "mas": 0,
    "nota": "Orden del Día 103/26 (ver 2.4)",
@@ -363,11 +364,11 @@
    "etapa": "4 Media sanción",
    "documento": "Texto aprobado por la cámara de origen",
    "estado": "encontrado en otro documento",
-   "fuente": "BO",
-   "archivo": "27822_7.4_BO_2026-09-15_ley-27822-aviso-347433.pdf",
+   "fuente": "HCDN",
+   "archivo": "27822_5.3_HCDN_2026-08-21_orden-del-dia-262.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No se dispone de la comunicación del Senado (suele estar en la Orden del Día de Diputados, que falta). Como Diputados lo aprobó sin modificaciones, el texto sancionado por el Senado es el de la ley publicada en el Boletín Oficial (7 artículos y un anexo)",
+   "nota": "Comunicación del Senado a Diputados del 4 de junio de 2026 (firmada por Victoria Villarruel y Dolores Martínez), con los 7 artículos y el Anexo I, dentro de la Orden del Día 262/2026 de Diputados",
    "url": ""
   },
   {
@@ -398,12 +399,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27822_5.3_HCDN_2026-08-21_orden-del-dia-262.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 262/2026 de Diputados; se pidió a Martin",
+   "nota": "Orden del Día 262/2026 de Diputados (impresa el 21/08/2026): dictamen de las comisiones de Presupuesto y Hacienda y de Justicia del 19/08/2026, sin modificaciones, con la comunicación del Senado y el Anexo I (2 páginas)",
    "url": ""
   },
   {

@@ -24,10 +24,10 @@
    ]
   },
   {
-   "fecha": "2026-05-20",
+   "fecha": "2026-05-19",
    "titulo": "Dictamen en el Senado (Orden del Día 105)",
    "camara": "Senado",
-   "detalle": "Según la ficha de la HCDN, las comisiones dictaminan el 20 de mayo, con modificaciones, un texto unificado de los proyectos de Mendoza y Andrada (S-130/26) y de Ávila (S-562/26): según la senadora Ávila, organiza en dos Salas permanentes la Cámara Federal de Tucumán, que funciona como Sala única desde 1990 con cinco jueces. Se imprime como Orden del Día 105/26.",
+   "detalle": "Las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda firman el 19 de mayo, con 19 firmas y sin disidencias, un dictamen con un texto unificado de los proyectos de Mendoza y Andrada (S-130/26) y de Ávila (S-562/26), distinto de ambos: organiza en dos Salas permanentes la Cámara Federal de Tucumán, que funciona como Sala única desde 1990 con cinco jueces, crea un sexto cargo de juez, condicionado al crédito presupuestario, y fija una integración transitoria de dos jueces por Sala. Pasa directo al orden del día (art. 110 del reglamento) y se imprime como Orden del Día 105/26 el 20 de mayo.",
    "codigos": [
     "2.4",
     "3.1"
@@ -132,15 +132,16 @@
   "mas_rapida_que": 71
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
-  "articulos_dictamen": null,
+  "articulos_proyecto": 4,
+  "articulos_proyecto_conexo": 7,
+  "articulos_dictamen": 6,
   "articulos_media_sancion": 6,
   "articulos_texto_final": 6,
   "cambios_en_diputados": 0,
-  "nota": "Faltan los textos del proyecto y del dictamen O.D. 105/26"
+  "nota": "El dictamen O.D. 105/26 unificó y reescribió los proyectos S-130/26 (4 artículos) y S-562/26 (7); la ley tiene el texto del dictamen"
  },
  "principales_cambios": [
-  "El proyecto S-130/26 de la senadora Sandra Mendoza y el senador Guillermo Andrada, que reproduce el S-586/24, proponía organizar en dos Salas de dos miembros cada una, con la presidencia común de un juez de Cámara, la Cámara Federal de Apelaciones de Tucumán, y fijar su reglamento. Las comisiones del Senado lo dictaminaron con modificaciones, con un texto unificado con el S-562/26 de la senadora Beatriz Ávila (Orden del Día 105/26).",
+  "El proyecto S-130/26 de la senadora Sandra Mendoza y el senador Guillermo Andrada, que reproduce el S-586/24, proponía organizar en dos Salas de dos miembros cada una, con la presidencia común de un juez de Cámara, la Cámara Federal de Apelaciones de Tucumán, y fijar su reglamento. Las comisiones del Senado lo dictaminaron el 19 de mayo de 2026 con un texto unificado con el S-562/26 de la senadora Beatriz Ávila (Orden del Día 105/26), de 6 artículos, que agregó un sexto cargo de juez.",
   "La ley tiene seis artículos: organiza en dos Salas permanentes la Cámara Federal de Apelaciones de Tucumán (art. 1); crea un cargo de Juez de Cámara, que eleva la integración a seis miembros, y condiciona la toma de posesión a que exista el crédito presupuestario (art. 2); hasta entonces, cada Sala se integra con dos jueces y la presidencia común de un tercero (art. 3); las Salas tendrán la misma competencia que la Cámara actual (art. 4); la Cámara debe dictar su reglamento de funcionamiento y subrogancias en 90 días (art. 5); el último es de forma.",
   "El Senado la aprobó el 4 de junio de 2026 por unanimidad (61 votos), en una votación conjunta con la creación de una Sala en la Cámara Federal de Mar del Plata. Diputados la sancionó sin modificaciones en la madrugada del 27 de agosto (sesión del 26), con 205 votos y ninguno en contra.",
   "La ley se promulgó por el Decreto 1008/2026 (14 de septiembre de 2026) y se publicó el 15 de septiembre. InfoLeg registra que no modifica ninguna norma y que solo la complementa el decreto de promulgación."
@@ -157,12 +158,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27821_1.1_SEN_2026-03-11_proyecto-s-130-26-mendoza-andrada.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto S-130/26 de la senadora Sandra Mendoza y el senador Guillermo Andrada (en Diputados, 0022-S-2026), reproducción del expediente S-586/24; se pidió a Martin",
+   "nota": "Proyecto S-130/26 de la senadora Sandra Mendoza y el senador Guillermo Andrada, con la nota del 11 de marzo de 2026 que pide reproducir el S-586/24; 4 artículos y fundamentos («versión preliminar susceptible de corrección»)",
    "url": ""
   },
   {
@@ -181,12 +182,12 @@
    "codigo": "1.3",
    "etapa": "1 Origen",
    "documento": "Proyectos acumulados o conexos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27821_1.3_SEN_s-f_proyecto-s-562-26-avila.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "El Senado trató con el S-130/26 el proyecto S-562/26 de la senadora Beatriz Ávila, con el mismo objeto, en un dictamen unificado (O.D. 105/26). Falta el PDF",
+   "nota": "Proyecto S-562/26 de la senadora Beatriz Ávila, «Organización en Salas y Fortalecimiento Funcional de la Cámara Federal de Apelaciones de Tucumán»: 7 artículos, dos Salas de tres jueces cada una. El Senado lo trató con el S-130/26 en un dictamen unificado (O.D. 105/26)",
    "url": ""
   },
   {
@@ -229,12 +230,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27821_2.4_HSN_2026-05-20_orden-del-dia-105.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 105/26 del Senado (dictamen del 20/05/2026, con modificaciones, según la ficha de la HCDN); se pidió a Martin",
+   "nota": "Orden del Día 105/26 del Senado (20 de mayo de 2026): dictamen de las comisiones de Justicia y Asuntos Penales y de Presupuesto y Hacienda del 19 de mayo, con 19 firmas y sin disidencias, con un texto unificado de los proyectos S-130/26 y S-562/26 (6 artículos); pasa directo al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
@@ -265,9 +266,9 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27821_2.4_HSN_2026-05-20_orden-del-dia-105.pdf",
    "ubicacion": "",
    "mas": 0,
    "nota": "Orden del Día 105/26 (ver 2.4)",
@@ -362,11 +363,11 @@
    "etapa": "4 Media sanción",
    "documento": "Texto aprobado por la cámara de origen",
    "estado": "encontrado en otro documento",
-   "fuente": "BO",
-   "archivo": "27821_7.4_BO_2026-09-15_ley-27821-aviso-347431.pdf",
+   "fuente": "HCDN",
+   "archivo": "27821_5.3_HCDN_2026-08-21_orden-del-dia-263.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No se dispone de la comunicación del Senado (suele estar en la Orden del Día de Diputados, que falta). Como Diputados lo aprobó sin modificaciones, el texto sancionado por el Senado es el de la ley publicada en el Boletín Oficial (6 artículos)",
+   "nota": "Comunicación del Senado a Diputados del 4 de junio de 2026 (firmada por Victoria Villarruel y Dolores Martínez), con los 6 artículos, dentro de la Orden del Día 263/2026 de Diputados",
    "url": ""
   },
   {
@@ -397,12 +398,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27821_5.3_HCDN_2026-08-21_orden-del-dia-263.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 263/2026 de Diputados; se pidió a Martin",
+   "nota": "Orden del Día 263/2026 de Diputados (impresa el 21/08/2026; término del art. 113: 01/09/2026): dictamen de las comisiones de Presupuesto y Hacienda y de Justicia del 19/08/2026, sin modificaciones, con la comunicación del Senado (2 páginas)",
    "url": ""
   },
   {

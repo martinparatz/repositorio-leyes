@@ -17,7 +17,7 @@
    "fecha": "2025-05-06",
    "titulo": "Ingreso al Senado (S-681/25)",
    "camara": "Senado",
-   "detalle": "La senadora Alejandra Vigo (Córdoba, bloque Unidad Federal) presenta el proyecto que declara parte integrante del patrimonio inmaterial de la República Argentina el ritual, celebración y peregrinación del «Camino de Brochero», en los términos de la ley 26.118, y de interés nacional el memorándum de entendimiento que hermana las rutas religiosas del Camino de Brochero, en Córdoba, y el Camino de Santiago de Compostela, en España. Reproduce el expediente S-417/23. Ingresa el 6 de mayo de 2025 (Diario de Asuntos Entrados N.º 34) y se gira a la comisión de Educación y Cultura.",
+   "detalle": "La senadora Alejandra Vigo (Córdoba, bloque Unidad Federal) presenta el proyecto que declara parte integrante del patrimonio inmaterial de la República Argentina el ritual, celebración y peregrinación del «Camino de Brochero», en los términos de la ley 26.118, y de interés nacional el memorándum de entendimiento que hermana las rutas religiosas del Camino de Brochero, en Córdoba, y el Camino de Santiago de Compostela, en España. Reproduce el expediente S-417/23. Ingresa el 6 de mayo de 2025 (Diario de Asuntos Entrados N.º 34; la nota de reproducción del proyecto está fechada el 7 de mayo) y se gira a la comisión de Educación y Cultura.",
    "codigos": [
     "1.1",
     "1.4",
@@ -25,10 +25,10 @@
    ]
   },
   {
-   "fecha": "2025-07-02",
+   "fecha": "2025-06-25",
    "titulo": "Dictamen en el Senado (Orden del Día 299)",
    "camara": "Senado",
-   "detalle": "Según la ficha de la HCDN, la comisión de Educación y Cultura dictamina el proyecto, que se imprime como Orden del Día 299/25.",
+   "detalle": "La comisión de Educación y Cultura firma el 25 de junio de 2025 el dictamen, con 9 firmas y sin disidencias, que aconseja aprobar el proyecto S-681/25 sin cambios y pasa directamente al orden del día (art. 110 del reglamento). Se imprime como Orden del Día 299/25 el 2 de julio de 2025.",
    "codigos": [
     "2.4",
     "3.1"
@@ -133,15 +133,16 @@
   "mas_rapida_que": 57
  },
  "cuadro_comparado": {
-  "articulos_proyecto": null,
-  "articulos_dictamen": null,
+  "articulos_proyecto": 4,
+  "articulos_dictamen": 4,
   "articulos_media_sancion": 4,
   "articulos_texto_final": 4,
   "cambios_en_diputados": 0,
-  "nota": "Faltan los textos del proyecto y del dictamen O.D. 299/25"
+  "cambios_en_dictamen": 0,
+  "nota": "El proyecto S-681/25, el dictamen O.D. 299/25 y la ley tienen el mismo texto, salvo diferencias de forma"
  },
  "principales_cambios": [
-  "El proyecto S-681/25 de la senadora Alejandra Vigo, que reproduce el S-417/23, declara parte del patrimonio inmaterial de la República Argentina el ritual, la celebración y la peregrinación del «Camino de Brochero» y declara de interés nacional el memorándum de entendimiento que hermana las rutas religiosas del Camino de Brochero y el Camino de Santiago de Compostela. La comisión de Educación y Cultura del Senado lo dictaminó (Orden del Día 299/25).",
+  "El proyecto S-681/25 de la senadora Alejandra Vigo, que reproduce el S-417/23, declara parte del patrimonio inmaterial de la República Argentina el ritual, la celebración y la peregrinación del «Camino de Brochero» y declara de interés nacional el memorándum de entendimiento que hermana las rutas religiosas del Camino de Brochero y el Camino de Santiago de Compostela. La comisión de Educación y Cultura del Senado lo dictaminó sin cambios el 25 de junio de 2025 (Orden del Día 299/25); la ley conserva el texto del proyecto, salvo diferencias de forma.",
   "La ley tiene cuatro artículos: declara el Camino de Brochero parte integrante del patrimonio inmaterial en los términos de la ley 26.118 (art. 1); declara de interés nacional el memorándum de entendimiento con el Camino de Santiago y la preservación, difusión y promoción de las actividades vinculadas con ambas rutas (art. 2); el Poder Ejecutivo promoverá acciones, por sí y en articulación con la provincia de Córdoba (art. 3); el último es de forma.",
   "El Senado la aprobó el 18 de septiembre de 2025 por 59 votos contra 1, en una votación conjunta, sin debate, con tres declaraciones de monumento histórico nacional. Diputados la sancionó sin modificaciones en la madrugada del 27 de agosto de 2026 (sesión del 26), con 207 votos y ninguno en contra, 342 días después de la media sanción.",
   "La ley se promulgó por el Decreto 1007/2026 (14 de septiembre de 2026) y se publicó el 15 de septiembre. InfoLeg registra que no modifica ninguna norma y que solo la complementa el decreto de promulgación."
@@ -158,12 +159,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27823_1.1_SEN_2025-05-07_proyecto-s-681-25-vigo.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto S-681/25 de la senadora Alejandra Vigo (en Diputados, 0041-S-2025), reproducción del expediente S-417/23; se pidió a Martin",
+   "nota": "Proyecto S-681/25 de la senadora Alejandra Vigo, con la nota del 7 de mayo de 2025 que pide reproducir el S-417/23; 4 artículos y fundamentos (5 páginas, «versión preliminar susceptible de corrección»)",
    "url": ""
   },
   {
@@ -230,12 +231,12 @@
    "codigo": "2.4",
    "etapa": "2 Comisiones origen",
    "documento": "Dictamen de comisión (mayoría y disidencias)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27823_2.4_HSN_2025-07-02_orden-del-dia-299.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 299/25 del Senado (del 02/07/2025, según la ficha de la HCDN); se pidió a Martin",
+   "nota": "Orden del Día 299/25 del Senado (2 de julio de 2025): dictamen de la comisión de Educación y Cultura del 25 de junio de 2025, con 9 firmas y sin disidencias, que aconseja aprobar el proyecto S-681/25 sin cambios; pasa directo al orden del día (art. 110 del reglamento)",
    "url": ""
   },
   {
@@ -266,9 +267,9 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "HSN",
+   "archivo": "27823_2.4_HSN_2025-07-02_orden-del-dia-299.pdf",
    "ubicacion": "",
    "mas": 0,
    "nota": "Orden del Día 299/25 (ver 2.4)",
@@ -363,11 +364,11 @@
    "etapa": "4 Media sanción",
    "documento": "Texto aprobado por la cámara de origen",
    "estado": "encontrado en otro documento",
-   "fuente": "BO",
-   "archivo": "27823_7.4_BO_2026-09-15_ley-27823-aviso-347435.pdf",
+   "fuente": "HCDN",
+   "archivo": "27823_5.3_HCDN_2026-08-21_orden-del-dia-270.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No se dispone de la comunicación del Senado (suele estar en la Orden del Día de Diputados, que falta). Como Diputados lo aprobó sin modificaciones, el texto sancionado por el Senado es el de la ley publicada en el Boletín Oficial (4 artículos)",
+   "nota": "Comunicación del Senado a Diputados del 18/09/2025 (firmada por Victoria Villarruel y Agustín Giustinian), con los 4 artículos, dentro de la Orden del Día 270/2026 de Diputados",
    "url": ""
   },
   {
@@ -398,12 +399,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27823_5.3_HCDN_2026-08-21_orden-del-dia-270.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF de la Orden del Día 270/2026 de Diputados; se pidió a Martin",
+   "nota": "Orden del Día 270/2026 de Diputados (impresa el 21/08/2026; término del art. 113: 01/09/2026): dictamen de las comisiones de Cultura y de Relaciones Exteriores y Culto del 19/08/2026, sin modificaciones, con la comunicación del Senado e informe de una oración (2 páginas)",
    "url": ""
   },
   {
@@ -463,7 +464,7 @@
    "archivo": "27823_6.3_ELAB_2026-12-17_cuadro-comparado.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Elaboración propia: texto de la ley (= sancionado por el Senado), artículo por artículo. Se completará con el proyecto y el dictamen cuando se disponga de sus PDF",
+   "nota": "Elaboración propia: proyecto S-681/25 (= dictamen O.D. 299/25 y texto sancionado por el Senado) y texto de la ley, artículo por artículo",
    "url": ""
   },
   {
