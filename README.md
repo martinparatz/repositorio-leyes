@@ -19,6 +19,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27790 | Emergencia en Bahía Blanca (veto total, insistencia pendiente) | [ficha](leyes/27790/ficha.html) | [informe](leyes/27790/informe.html) | [cuadro](leyes/27790/cambios.html) | [json](leyes/27790/ley.json) |
 | 27791 | Aumento a jubilaciones y pensiones (veto total sostenido) | [ficha](leyes/27791/ficha.html) | [informe](leyes/27791/informe.html) | [cuadro](leyes/27791/cambios.html) | [json](leyes/27791/ley.json) |
 | 27793 | Emergencia en discapacidad (veto total superado por insistencia) | [ficha](leyes/27793/ficha.html) | [informe](leyes/27793/informe.html) | [cuadro](leyes/27793/cambios.html) | [json](leyes/27793/ley.json) |
+| 27794 | Aportes del Tesoro Nacional a las provincias (veto total, insistencia pendiente en Diputados) | [ficha](leyes/27794/ficha.html) | [informe](leyes/27794/informe.html) | [cuadro](leyes/27794/cambios.html) | [json](leyes/27794/ley.json) |
 | 27795 | Financiamiento de la educación universitaria | [ficha](leyes/27795/ficha.html) | [informe](leyes/27795/informe.html) | [cuadro](leyes/27795/cambios.html) | [json](leyes/27795/ley.json) |
 | 27797 | Ley Nicolás: calidad y seguridad sanitaria | [ficha](leyes/27797/ficha.html) | [informe](leyes/27797/informe.html) | [cuadro](leyes/27797/cambios.html) | [json](leyes/27797/ley.json) |
 | 27798 | Presupuesto 2026 | [ficha](leyes/27798/ficha.html) | [informe](leyes/27798/informe.html) | [cuadro](leyes/27798/cambios.html) | [json](leyes/27798/ley.json) |
