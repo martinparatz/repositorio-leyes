@@ -28,7 +28,7 @@
    "fecha": "2025-04-08",
    "titulo": "Sesión especial: sobre tablas rechazado y emplazamiento",
    "camara": "Diputados",
-   "detalle": "En una sesión especial, la Cámara rechaza una moción de tratamiento sobre tablas y aprueba en forma nominal el emplazamiento a las comisiones del artículo 106 del Reglamento, con tres proyectos a la vista. La ficha de la HCDN registra las votaciones pero no sus resultados; falta el Diario de Sesiones de ese día.",
+   "detalle": "En la sesión especial que se abre a las 12:20 con 130 diputados presentes, la Cámara rechaza a mano alzada habilitar el tratamiento sin dictamen de los proyectos previsionales, que requería dos tercios de los votos emitidos. Luego aprueba, a moción del diputado Ricardo Herrera, el emplazamiento de las comisiones de Previsión y Seguridad Social y de Presupuesto y Hacienda, con reunión conjunta el 9 de abril y dictamen el 6 de mayo: 125 votos afirmativos, 77 negativos y 9 abstenciones, entre ellas las del bloque radical (19:28).",
    "codigos": [
     "1.4",
     "3.7"
@@ -95,6 +95,24 @@
   }
  ],
  "votos": [
+  {
+   "id": "A7",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2025-04-08",
+   "hora": "19:28",
+   "que": "Moción de emplazamiento (art. 106 del Reglamento) a las comisiones de Previsión y Seguridad Social y de Presupuesto y Hacienda, del diputado Ricardo Herrera, sobre los proyectos previsionales (entre ellos el 6691-D-2024).",
+   "afirm": 125,
+   "neg": 77,
+   "abst": 9,
+   "aus": 45,
+   "sv": 1,
+   "url": "documentos/27792_3.7_HCDN_2025-04-08_acta-7-emplazamiento.pdf",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Acta 7. El bloque Unión Cívica Radical informó su abstención",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  },
   {
    "id": "A5",
    "etapa": 0,
@@ -205,12 +223,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27792_1.1_HCDN_2024-11-07_proyecto-6691-D-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto 6691-D-2024 (diputado Leopoldo Moreau y cuatro diputados más), ingresado el 07/11/2024 (Trámite Parlamentario N.º 177). Según la ficha de la HCDN, prorrogaba por dos años el capítulo II de la ley 27.705",
+   "nota": "Proyecto 6691-D-2024 (diputado Moreau y cuatro más), Trámite Parlamentario N.º 177 del 07/11/2024: dos artículos y fundamentos; prorrogaba por dos años el capítulo II de la ley 27.705",
    "url": ""
   },
   {
@@ -385,12 +403,12 @@
    "codigo": "3.7",
    "etapa": "3 Sesión origen",
    "documento": "Moción de tratamiento sobre tablas y su votación",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
-   "ubicacion": "",
-   "mas": 0,
-   "nota": "Falta el Diario de Sesiones del 08/04/2025, sesión especial en la que Diputados rechazó una moción de tratamiento sobre tablas y aprobó en forma nominal el emplazamiento a las comisiones (art. 106 del Reglamento). La ficha de la HCDN registra ambas votaciones, sin conteos",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27792_3.7_HCDN_2025-04-08_diario-sesiones.pdf",
+   "ubicacion": "Págs. 106 y 111 a 113 del Diario",
+   "mas": 1,
+   "nota": "Diario de Sesiones del 08/04/2025 (4.ª reunión, 3.ª sesión especial): la habilitación del tratamiento sin dictamen se rechazó a mano alzada (pág. 106) y el emplazamiento del artículo 106 se aprobó en votación nominal (págs. 111 a 113, acta 7)",
    "url": ""
   },
   {
@@ -435,10 +453,10 @@
    "documento": "Giro y dictamen de comisión de la revisora",
    "estado": "encontrado",
    "fuente": "HSN",
-   "archivo": "27792_5.1_HSN_2025-07-10_boletin-de-novedades-5-25.pdf",
+   "archivo": "27792_5.1_HSN_2026-12-18_ficha-expediente-CD-6-25.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Boletín de Novedades N.º 5/25 de la sesión del 10/07/2025: registra el expediente CD-6/25 con el dictamen de las comisiones de Presupuesto y Hacienda y de Trabajo y Previsión Social, aprobado como proyecto de ley 27.792. Falta la ficha del expediente CD-6/25 con la fecha del dictamen",
+   "nota": "Ficha del expediente CD-6/25 en el Senado: ingresó el 10/06/2025 (D.A.E. 50/2025) y se giró el 12/06 a Trabajo y Previsión Social y a Presupuesto y Hacienda; la ficha no registra fecha de dictamen, y el Senado resolvió por DR-109/25 considerar que el expediente contaba con dictamen",
    "url": ""
   },
   {
@@ -450,7 +468,7 @@
    "archivo": "",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el Orden del Día o dictamen del Senado sobre el expediente CD-6/25",
+   "nota": "La ficha del Senado no registra Orden del Día ni fecha de dictamen sobre el expediente CD-6/25",
    "url": ""
   },
   {
@@ -517,12 +535,12 @@
    "codigo": "7.1",
    "etapa": "7 Sanción y publicación",
    "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27792_7.1_HSN_2025-07-10_texto-sancionado-ley-27792.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el texto firmado por las autoridades de ambas cámaras; el texto sancionado figura en el Diario de Sesiones del 04/06/2025 (media sanción, sin cambios del Senado)",
+   "nota": "Texto sancionado de la ley 27792 (CD-6/25), firmado por las autoridades de ambas cámaras (3 páginas); proviene de la ficha del Senado",
    "url": ""
   },
   {
