@@ -21,6 +21,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27793 | Emergencia en discapacidad (veto total superado por insistencia) | [ficha](leyes/27793/ficha.html) | [informe](leyes/27793/informe.html) | [cuadro](leyes/27793/cambios.html) | [json](leyes/27793/ley.json) |
 | 27794 | Aportes del Tesoro Nacional a las provincias (veto total, insistencia pendiente en Diputados) | [ficha](leyes/27794/ficha.html) | [informe](leyes/27794/informe.html) | [cuadro](leyes/27794/cambios.html) | [json](leyes/27794/ley.json) |
 | 27795 | Financiamiento de la educación universitaria | [ficha](leyes/27795/ficha.html) | [informe](leyes/27795/informe.html) | [cuadro](leyes/27795/cambios.html) | [json](leyes/27795/ley.json) |
+| 27796 | Emergencia sanitaria pediátrica y Garrahan (veto total superado por insistencia) | [ficha](leyes/27796/ficha.html) | [informe](leyes/27796/informe.html) | [cuadro](leyes/27796/cambios.html) | [json](leyes/27796/ley.json) |
 | 27797 | Ley Nicolás: calidad y seguridad sanitaria | [ficha](leyes/27797/ficha.html) | [informe](leyes/27797/informe.html) | [cuadro](leyes/27797/cambios.html) | [json](leyes/27797/ley.json) |
 | 27798 | Presupuesto 2026 | [ficha](leyes/27798/ficha.html) | [informe](leyes/27798/informe.html) | [cuadro](leyes/27798/cambios.html) | [json](leyes/27798/ley.json) |
 | 27799 | Inocencia fiscal: Régimen Penal Tributario | [ficha](leyes/27799/ficha.html) | [informe](leyes/27799/informe.html) | [cuadro](leyes/27799/cambios.html) | [json](leyes/27799/ley.json) |
