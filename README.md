@@ -28,6 +28,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27799 | Inocencia fiscal: Régimen Penal Tributario | [ficha](leyes/27799/ficha.html) | [informe](leyes/27799/informe.html) | [cuadro](leyes/27799/cambios.html) | [json](leyes/27799/ley.json) |
 | 27800 | Acuerdo Interino de Comercio Mercosur–Unión Europea | [ficha](leyes/27800/ficha.html) | [informe](leyes/27800/informe.html) | [cuadro](leyes/27800/cambios.html) | [json](leyes/27800/ley.json) |
 | 27801 | Régimen Penal Juvenil | [ficha](leyes/27801/ficha.html) | [informe](leyes/27801/informe.html) | [cuadro](leyes/27801/cambios.html) | [json](leyes/27801/ley.json) |
+| 27802 | Modernización laboral | [ficha](leyes/27802/ficha.html) | [informe](leyes/27802/informe.html) | [cuadro](leyes/27802/cambios.html) | [json](leyes/27802/ley.json) |
 | 27804 | Glaciares (modificación de la ley 26.639) | [ficha](leyes/27804/ficha.html) | [informe](leyes/27804/informe.html) | [cuadro](leyes/27804/cambios.html) | [json](leyes/27804/ley.json) |
 | 27805 | Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [cuadro](leyes/27805/cambios.html) | [json](leyes/27805/ley.json) |
 | 27815 | Acuerdo contra la pesca ilegal (Estado rector del puerto) | [ficha](leyes/27815/ficha.html) | [informe](leyes/27815/informe.html) | [cuadro](leyes/27815/cambios.html) | [json](leyes/27815/ley.json) |
