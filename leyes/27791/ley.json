@@ -355,12 +355,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27791_1.1_HCDN_2025-03-18_proyecto-0684-D-2025.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto 0684-D-2025 (diputado Moreau y otros 11), publicado en el Trámite Parlamentario N.º 15 del 18/03/2025. Su título figura en la ficha de la HCDN",
+   "nota": "Proyecto 0684-D-2025 (diputado Moreau y otros 11), publicado en el Trámite Parlamentario N.º 15 del 18/03/2025: nueve artículos y fundamentos",
    "url": ""
   },
   {
@@ -393,10 +393,10 @@
    "documento": "Ficha del expediente y Boletines de Asuntos Entrados",
    "estado": "encontrado",
    "fuente": "HCDN",
-   "archivo": "27791_1.4_HCDN_s-f_resultado-busqueda-0684-D-2025.html",
+   "archivo": "27791_1.4_HCDN_2026-12-11_ficha-expediente-0684-D-2025.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Resultado de búsqueda de la HCDN para la ley 27791 (expediente 0684-D-2025; en el Senado, 0004-CD-2025). No es la ficha completa del expediente: falta la fecha de ingreso, por lo que se toma la del Trámite Parlamentario N.º 15 (18/03/2025)",
+   "nota": "Ficha completa del expediente 0684-D-2025 en la HCDN (en el Senado, 0004-CD-2025): fecha de ingreso 18/03/2025, firmantes, giro, dictamen y trámite hasta la insistencia",
    "url": ""
   },
   {
@@ -405,7 +405,7 @@
    "documento": "Giro a comisiones (Trámite Parlamentario)",
    "estado": "encontrado en otro documento",
    "fuente": "HCDN",
-   "archivo": "27791_1.4_HCDN_s-f_resultado-busqueda-0684-D-2025.html",
+   "archivo": "27791_1.4_HCDN_2026-12-11_ficha-expediente-0684-D-2025.html",
    "ubicacion": "",
    "mas": 0,
    "nota": "Previsión y Seguridad Social, Presupuesto y Hacienda y Trabajo y Previsión Social (según la ficha); el dictamen lo firmaron Previsión y Seguridad Social y Presupuesto y Hacienda",
@@ -583,12 +583,12 @@
    "codigo": "5.1",
    "etapa": "5 Cámara revisora",
    "documento": "Giro y dictamen de comisión de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27791_5.1_HSN_2026-12-18_ficha-expediente-CD-4-25.html",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta la ficha del expediente CD-4/25 del Senado, con el giro a comisiones y la fecha del dictamen (que se firmó en los días previos a la sesión del 10/07/2025)",
+   "nota": "Ficha del expediente CD-4/25 en el Senado: ingresó el 10/06/2025 (D.A.E. 50/2025) y se giró el 12/06 a Trabajo y Previsión Social y a Presupuesto y Hacienda; la ficha no registra fecha de dictamen, y el Senado resolvió por DR-109/25 considerar que el expediente contaba con dictamen",
    "url": ""
   },
   {
@@ -600,7 +600,7 @@
    "archivo": "",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el Orden del Día o dictamen del Senado sobre el expediente CD-4/25",
+   "nota": "La ficha del Senado no registra Orden del Día ni fecha de dictamen sobre el expediente CD-4/25",
    "url": ""
   },
   {
@@ -667,12 +667,12 @@
    "codigo": "7.1",
    "etapa": "7 Sanción y publicación",
    "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27791_7.1_HSN_2025-07-10_texto-sancionado-ley-27791.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el texto firmado de la sanción del 10/07/2025. Se usa como texto sancionado el de la media sanción, que el Senado aprobó sin cambios",
+   "nota": "Texto sancionado de la ley 27791 (CD-4/25), firmado por las autoridades de ambas cámaras, con el anexo de la fórmula de movilidad (8 páginas); proviene de la ficha del Senado",
    "url": ""
   },
   {
