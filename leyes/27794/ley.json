@@ -241,12 +241,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27794_1.1_HSN_2025-07-02_proyecto-S-1168-25.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto S-1168/25 del senador José Mayans y otros 22 senadores, ingresado el 02/07/2025 (Diario de Asuntos Entrados N.º 59). El texto aprobado se conoce por la comunicación del Senado a Diputados, impresa en la Orden del Día 949",
+   "nota": "Proyecto S-1168/25 del senador José Mayans y otros 22 senadores, con sello de ingreso a la Dirección de Mesa de Entradas del Senado del 02/07/2025 (10 páginas): dos artículos, idénticos al texto sancionado",
    "url": ""
   },
   {
@@ -553,12 +553,12 @@
    "codigo": "7.1",
    "etapa": "7 Sanción y publicación",
    "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27794_7.1_HSN_2025-08-20_texto-sancionado-ley-27794.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el texto firmado de la sanción del 20/08/2025. Se usa el texto del Senado, que Diputados sancionó sin modificaciones",
+   "nota": "Texto sancionado de la ley 27794 (1 página), firmado por las autoridades de ambas cámaras",
    "url": ""
   },
   {
@@ -582,7 +582,7 @@
    "archivo": "27794_7.3_BO_2025-09-12_decreto-652-2025-veto-aviso-331210.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Decreto 652/2025 (11/09/2025): veto total del proyecto 27.794; aviso 331210 del Boletín Oficial del 12/09/2025. Falta el Mensaje 28/25 (PE-120/25) con que se comunicó al Senado",
+   "nota": "Decreto 652/2025 (11/09/2025): veto total del proyecto 27.794; aviso 331210 del Boletín Oficial del 12/09/2025. La nota del Mensaje 28/25 (PE-120/25), con que se comunicó al Senado el 11/09/2025, está en el archivo de ese expediente",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/331210/20250912"
   },
   {
