@@ -28,7 +28,7 @@
    "fecha": "2025-04-08",
    "titulo": "Sesión especial: sobre tablas rechazado y emplazamiento",
    "camara": "Diputados",
-   "detalle": "En una sesión especial, la Cámara vota en forma nominal una moción de tratamiento sobre tablas del proyecto, que no prospera, y a continuación el emplazamiento a las comisiones del artículo 106 del Reglamento, que se aprueba. La ficha de la HCDN registra las dos votaciones pero no sus resultados; falta el Diario de Sesiones de ese día.",
+   "detalle": "En la sesión especial que se abre a las 12:20 con 130 diputados presentes, la Cámara rechaza a mano alzada habilitar el tratamiento sin dictamen de los proyectos previsionales y de discapacidad, que requería dos tercios de los votos emitidos. Luego aprueba, a moción del diputado Daniel Arroyo, el emplazamiento de la Comisión de Presupuesto y Hacienda para que dictamine sobre el proyecto, que ya había pasado por las de Discapacidad y de Acción Social y Salud Pública: 126 votos afirmativos, 70 negativos y 15 abstenciones (19:18).",
    "codigos": [
     "1.4",
     "3.7"
@@ -123,6 +123,24 @@
   }
  ],
  "votos": [
+  {
+   "id": "E6",
+   "etapa": 0,
+   "camara": "Diputados",
+   "fecha": "2025-04-08",
+   "hora": "19:18",
+   "que": "Moción de emplazamiento (art. 106 del Reglamento) a la Comisión de Presupuesto y Hacienda, del diputado Arroyo, sobre el proyecto 7861-D-2024.",
+   "afirm": 126,
+   "neg": 70,
+   "abst": 15,
+   "aus": 45,
+   "sv": 1,
+   "url": "documentos/27793_3.7_HCDN_2025-04-08_acta-6-emplazamiento.pdf",
+   "nota": "Mayoría: más de la mitad de los votos emitidos. Acta 6 de la sesión del 8 de abril",
+   "rtipo": "",
+   "rtxt": "",
+   "clave": false
+  },
   {
    "id": "A6",
    "etapa": 0,
@@ -577,12 +595,12 @@
    "codigo": "3.7",
    "etapa": "3 Sesión origen",
    "documento": "Moción de tratamiento sobre tablas y su votación",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
-   "ubicacion": "",
-   "mas": 0,
-   "nota": "Falta el Diario de Sesiones del 08/04/2025, sesión especial en la que Diputados votó en forma nominal una moción de tratamiento sobre tablas (negativa) y el emplazamiento a las comisiones (afirmativa). La ficha de la HCDN registra ambas votaciones, sin conteos",
+   "estado": "encontrado",
+   "fuente": "HCDN",
+   "archivo": "27793_3.7_HCDN_2025-04-08_diario-sesiones.pdf",
+   "ubicacion": "Págs. 106 a 111 del Diario",
+   "mas": 1,
+   "nota": "Diario de Sesiones del 08/04/2025 (4.ª reunión, 3.ª sesión especial): la habilitación del tratamiento sin dictamen se rechazó a mano alzada (pág. 106) y el emplazamiento del artículo 106, a moción del diputado Arroyo, se aprobó en votación nominal (págs. 106 a 111, acta 6)",
    "url": ""
   },
   {
