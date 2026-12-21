@@ -13,6 +13,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27756 | Movilidad previsional (veto total sostenido) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [cuadro](leyes/27756/cambios.html) | [json](leyes/27756/ley.json) |
 | 27757 | Financiamiento universitario 2024 (veto total aceptado) | [ficha](leyes/27757/ficha.html) | [informe](leyes/27757/informe.html) | [cuadro](leyes/27757/cambios.html) | [json](leyes/27757/ley.json) |
 | 27759 | Registro nacional de datos genéticos (modificación de la ley 26.879) | [ficha](leyes/27759/ficha.html) | [informe](leyes/27759/informe.html) | [cuadro](leyes/27759/cambios.html) | [json](leyes/27759/ley.json) |
+| 27777 | Autorización a cónsules y vicecónsules honorarios propuestos por gobiernos extranjeros | [ficha](leyes/27777/ficha.html) | [informe](leyes/27777/informe.html) | [cuadro](leyes/27777/cambios.html) | [json](leyes/27777/ley.json) |
 | 27778 | Convenio de La Haya sobre responsabilidad parental (modificación de la ley 27.237) | [ficha](leyes/27778/ficha.html) | [informe](leyes/27778/informe.html) | [cuadro](leyes/27778/cambios.html) | [json](leyes/27778/ley.json) |
 | 27781 | Boleta Única de Papel | [ficha](leyes/27781/ficha.html) | [informe](leyes/27781/informe.html) | [cuadro](leyes/27781/cambios.html) | [json](leyes/27781/ley.json) |
 | 27782 | Emergencia por los incendios en Córdoba | [ficha](leyes/27782/ficha.html) | [informe](leyes/27782/informe.html) | [cuadro](leyes/27782/cambios.html) | [json](leyes/27782/ley.json) |
