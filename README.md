@@ -10,6 +10,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27741 | Día de las Iglesias Evangélicas y Protestantes | [ficha](leyes/27741/ficha.html) | [informe](leyes/27741/informe.html) | [cuadro](leyes/27741/cambios.html) | [json](leyes/27741/ley.json) |
 | 27742 | Bases y Puntos de Partida | [ficha](leyes/27742/ficha.html) | [informe](leyes/27742/informe.html) | [cuadro](leyes/27742/cambios.html) | [json](leyes/27742/ley.json) |
 | 27743 | Medidas fiscales paliativas y relevantes | [ficha](leyes/27743/ficha.html) | [informe](leyes/27743/informe.html) | [cuadro](leyes/27743/cambios.html) | [json](leyes/27743/ley.json) |
+| 27744 | Día de Duelo Nacional por las víctimas del atentado a la AMIA | [ficha](leyes/27744/ficha.html) | [informe](leyes/27744/informe.html) | [cuadro](leyes/27744/cambios.html) | [json](leyes/27744/ley.json) |
 | 27750 | Tratado de extradición con Brasil | [ficha](leyes/27750/ficha.html) | [informe](leyes/27750/informe.html) | [cuadro](leyes/27750/cambios.html) | [json](leyes/27750/ley.json) |
 | 27756 | Movilidad previsional (veto total sostenido) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [cuadro](leyes/27756/cambios.html) | [json](leyes/27756/ley.json) |
 | 27757 | Financiamiento universitario 2024 (veto total aceptado) | [ficha](leyes/27757/ficha.html) | [informe](leyes/27757/informe.html) | [cuadro](leyes/27757/cambios.html) | [json](leyes/27757/ley.json) |
