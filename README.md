@@ -11,6 +11,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27743 | Medidas fiscales paliativas y relevantes | [ficha](leyes/27743/ficha.html) | [informe](leyes/27743/informe.html) | [cuadro](leyes/27743/cambios.html) | [json](leyes/27743/ley.json) |
 | 27750 | Tratado de extradición con Brasil | [ficha](leyes/27750/ficha.html) | [informe](leyes/27750/informe.html) | [cuadro](leyes/27750/cambios.html) | [json](leyes/27750/ley.json) |
 | 27756 | Movilidad previsional (veto total sostenido) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [cuadro](leyes/27756/cambios.html) | [json](leyes/27756/ley.json) |
+| 27757 | Financiamiento universitario 2024 (veto total aceptado) | [ficha](leyes/27757/ficha.html) | [informe](leyes/27757/informe.html) | [cuadro](leyes/27757/cambios.html) | [json](leyes/27757/ley.json) |
 | 27781 | Boleta Única de Papel | [ficha](leyes/27781/ficha.html) | [informe](leyes/27781/informe.html) | [cuadro](leyes/27781/cambios.html) | [json](leyes/27781/ley.json) |
 | 27782 | Emergencia por los incendios en Córdoba | [ficha](leyes/27782/ficha.html) | [informe](leyes/27782/informe.html) | [cuadro](leyes/27782/cambios.html) | [json](leyes/27782/ley.json) |
 | 27783 | Suspensión de las PASO durante 2025 | [ficha](leyes/27783/ficha.html) | [informe](leyes/27783/informe.html) | [cuadro](leyes/27783/cambios.html) | [json](leyes/27783/ley.json) |
