@@ -7,6 +7,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | Ley | Nombre | Ficha | Informe | Cuadro | Datos |
 |---|---|---|---|---|---|
 | 27739 | Prevención del lavado de activos (promulgación parcial) | [ficha](leyes/27739/ficha.html) | [informe](leyes/27739/informe.html) | [cuadro](leyes/27739/cambios.html) | [json](leyes/27739/ley.json) |
+| 27740 | Acuerdo del Mercosur para eliminar el cobro de roaming internacional | [ficha](leyes/27740/ficha.html) | [informe](leyes/27740/informe.html) | [cuadro](leyes/27740/cambios.html) | [json](leyes/27740/ley.json) |
 | 27741 | Día de las Iglesias Evangélicas y Protestantes | [ficha](leyes/27741/ficha.html) | [informe](leyes/27741/informe.html) | [cuadro](leyes/27741/cambios.html) | [json](leyes/27741/ley.json) |
 | 27742 | Bases y Puntos de Partida | [ficha](leyes/27742/ficha.html) | [informe](leyes/27742/informe.html) | [cuadro](leyes/27742/cambios.html) | [json](leyes/27742/ley.json) |
 | 27743 | Medidas fiscales paliativas y relevantes | [ficha](leyes/27743/ficha.html) | [informe](leyes/27743/informe.html) | [cuadro](leyes/27743/cambios.html) | [json](leyes/27743/ley.json) |
