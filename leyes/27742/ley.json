@@ -1462,7 +1462,7 @@
       "documento": "Dictamen de comisión (mayoría y disidencias)",
       "estado": "encontrado en otro documento",
       "fuente": "HCDN",
-      "archivo": "27742_3.1_HCDN_s-f_OD-1-2023.pdf",
+      "archivo": "27742_3.1_HCDN_s-f_OD-1-2023-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": 0,
       "nota": "El dictamen es el impreso como Orden del Día",
@@ -1498,7 +1498,7 @@
       "documento": "Orden del Día (dictamen impreso)",
       "estado": "encontrado",
       "fuente": "HCDN",
-      "archivo": "27742_3.1_HCDN_s-f_OD-1-2023.pdf",
+      "archivo": "27742_3.1_HCDN_s-f_OD-1-2023-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": "4",
       "nota": "Bajado a mano por Martin desde Diputados",
@@ -1508,7 +1508,7 @@
         "27742_3.1_HCDN_2024-01-26_OD-1-suplemento-2.pdf",
         "27742_3.1_HCDN_2024-01-26_OD-1-suplemento-3.pdf",
         "27742_3.1_HCDN_2024-01-26_OD-1-suplemento-4.pdf",
-        "27742_3.1_HCDN_s-f_OD-1-2023.pdf"
+        "27742_3.1_HCDN_s-f_OD-1-2023-extracto-4-primeras-paginas.pdf"
       ]
     },
     {
@@ -1532,17 +1532,17 @@
       "documento": "Versión taquigráfica o Diario de Sesiones",
       "estado": "encontrado",
       "fuente": "HCDN",
-      "archivo": "27742_3.3_HCDN_2024-04-29_diario-sesiones.pdf",
+      "archivo": "27742_3.3_HCDN_2024-04-29_diario-sesiones-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": "4",
       "nota": "Bajado por Martin; está en CONGRESO\\HCDN\\142 - 2024\\2024.4.29.pdf (un archivo por sesión, compartido por las leyes de ese día).",
       "url": "",
       "archivos": [
-        "27742_3.3_HCDN_2024-01-31_diario-sesiones.pdf",
-        "27742_3.3_HCDN_2024-02-01_diario-sesiones.pdf",
-        "27742_3.3_HCDN_2024-02-02_diario-sesiones.pdf",
-        "27742_3.3_HCDN_2024-02-06_diario-sesiones.pdf",
-        "27742_3.3_HCDN_2024-04-29_diario-sesiones.pdf"
+        "27742_3.3_HCDN_2024-01-31_diario-sesiones-extracto-4-primeras-paginas.pdf",
+        "27742_3.3_HCDN_2024-02-01_diario-sesiones-extracto-4-primeras-paginas.pdf",
+        "27742_3.3_HCDN_2024-02-02_diario-sesiones-extracto-4-primeras-paginas.pdf",
+        "27742_3.3_HCDN_2024-02-06_diario-sesiones-extracto-4-primeras-paginas.pdf",
+        "27742_3.3_HCDN_2024-04-29_diario-sesiones-extracto-4-primeras-paginas.pdf"
       ]
     },
     {
@@ -1611,7 +1611,7 @@
       "documento": "Texto aprobado por la cámara de origen",
       "estado": "encontrado",
       "fuente": "HSN",
-      "archivo": "27742_4.1_HSN_2024-04-29_texto-media-sancion-cd-1-24.pdf",
+      "archivo": "27742_4.1_HSN_2024-04-29_texto-media-sancion-cd-1-24-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": 0,
       "nota": "Descargado con el navegador de la app (el Senado bloquea scripts)",
@@ -1659,13 +1659,13 @@
       "documento": "Versión taquigráfica o Diario de la sesión de la revisora",
       "estado": "encontrado",
       "fuente": "HSN",
-      "archivo": "27742_5.4_HSN_2024-06-12_version-taquigrafica-VT-12-06-2024-ES-02.pdf",
+      "archivo": "27742_5.4_HSN_2024-06-12_version-taquigrafica-VT-12-06-2024-ES-02-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": "0",
       "nota": "Bajado por Martin; está en CONGRESO\\HSN\\142 - 2024\\VT-12-06-2024-ES-02.pdf (un archivo por sesión, compartido por las leyes de ese día). archivo del 2024-06-12 (sesión que pasó la medianoche o fecha distinta en la planilla)",
       "url": "",
       "archivos": [
-        "27742_5.4_HSN_2024-06-12_version-taquigrafica-VT-12-06-2024-ES-02.pdf"
+        "27742_5.4_HSN_2024-06-12_version-taquigrafica-VT-12-06-2024-ES-02-extracto-4-primeras-paginas.pdf"
       ]
     },
     {
@@ -1698,14 +1698,14 @@
       "documento": "Sesión de aceptación o insistencia (taquigráfica y acta)",
       "estado": "encontrado",
       "fuente": "HCDN",
-      "archivo": "27742_6.2_HCDN_s-f_OD-156-2024.pdf",
+      "archivo": "27742_6.2_HCDN_s-f_OD-156-2024-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": "1",
       "nota": "Bajado a mano por Martin desde Diputados",
       "url": "",
       "archivos": [
-        "27742_6.2_HCDN_2024-06-27_diario-sesiones.pdf",
-        "27742_6.2_HCDN_s-f_OD-156-2024.pdf"
+        "27742_6.2_HCDN_2024-06-27_diario-sesiones-extracto-4-primeras-paginas.pdf",
+        "27742_6.2_HCDN_s-f_OD-156-2024-extracto-4-primeras-paginas.pdf"
       ]
     },
     {
@@ -1726,7 +1726,7 @@
       "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
       "estado": "encontrado",
       "fuente": "HSN",
-      "archivo": "27742_7.1_HSN_2024-06-27_texto-definitivo-ley-27742.pdf",
+      "archivo": "27742_7.1_HSN_2024-06-27_texto-definitivo-ley-27742-extracto-4-primeras-paginas.pdf",
       "ubicacion": "",
       "mas": 1,
       "nota": "Descargado con el navegador de la app",
