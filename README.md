@@ -13,6 +13,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27743 | Medidas fiscales paliativas y relevantes | [ficha](leyes/27743/ficha.html) | [informe](leyes/27743/informe.html) | [cuadro](leyes/27743/cambios.html) | [json](leyes/27743/ley.json) |
 | 27744 | Día de Duelo Nacional por las víctimas del atentado a la AMIA | [ficha](leyes/27744/ficha.html) | [informe](leyes/27744/informe.html) | [cuadro](leyes/27744/cambios.html) | [json](leyes/27744/ley.json) |
 | 27745 | Tratado de extradición con la República Checa | [ficha](leyes/27745/ficha.html) | [informe](leyes/27745/informe.html) | [cuadro](leyes/27745/cambios.html) | [json](leyes/27745/ley.json) |
+| 27746 | Acuerdo de servicios aéreos con los Países Bajos | [ficha](leyes/27746/ficha.html) | [informe](leyes/27746/informe.html) | [cuadro](leyes/27746/cambios.html) | [json](leyes/27746/ley.json) |
 | 27750 | Tratado de extradición con Brasil | [ficha](leyes/27750/ficha.html) | [informe](leyes/27750/informe.html) | [cuadro](leyes/27750/cambios.html) | [json](leyes/27750/ley.json) |
 | 27755 | Día de los Derechos de Soberanía sobre la Plataforma Continental | [ficha](leyes/27755/ficha.html) | [informe](leyes/27755/informe.html) | [cuadro](leyes/27755/cambios.html) | [json](leyes/27755/ley.json) |
 | 27756 | Movilidad previsional (veto total sostenido) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [cuadro](leyes/27756/cambios.html) | [json](leyes/27756/ley.json) |
