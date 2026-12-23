@@ -19,6 +19,8 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27750 | Tratado de extradición con Brasil | [ficha](leyes/27750/ficha.html) | [informe](leyes/27750/informe.html) | [cuadro](leyes/27750/cambios.html) | [json](leyes/27750/ley.json) |
 | 27751 | Tratado de extradición con Rumania | [ficha](leyes/27751/ficha.html) | [informe](leyes/27751/informe.html) | [cuadro](leyes/27751/cambios.html) | [json](leyes/27751/ley.json) |
 | 27752 | Enmiendas al Estatuto de Roma de la Corte Penal Internacional | [ficha](leyes/27752/ficha.html) | [informe](leyes/27752/informe.html) | [cuadro](leyes/27752/cambios.html) | [json](leyes/27752/ley.json) |
+| 27753 | Convenio de Beijing sobre actos ilícitos contra la aviación civil | [ficha](leyes/27753/ficha.html) | [informe](leyes/27753/informe.html) | [cuadro](leyes/27753/cambios.html) | [json](leyes/27753/ley.json) |
+| 27754 | Convenio de doble imposición con Turquía | [ficha](leyes/27754/ficha.html) | [informe](leyes/27754/informe.html) | [cuadro](leyes/27754/cambios.html) | [json](leyes/27754/ley.json) |
 | 27755 | Día de los Derechos de Soberanía sobre la Plataforma Continental | [ficha](leyes/27755/ficha.html) | [informe](leyes/27755/informe.html) | [cuadro](leyes/27755/cambios.html) | [json](leyes/27755/ley.json) |
 | 27756 | Movilidad previsional (veto total sostenido) | [ficha](leyes/27756/ficha.html) | [informe](leyes/27756/informe.html) | [cuadro](leyes/27756/cambios.html) | [json](leyes/27756/ley.json) |
 | 27757 | Financiamiento universitario 2024 (veto total aceptado) | [ficha](leyes/27757/ficha.html) | [informe](leyes/27757/informe.html) | [cuadro](leyes/27757/cambios.html) | [json](leyes/27757/ley.json) |
