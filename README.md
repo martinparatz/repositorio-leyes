@@ -61,6 +61,7 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27800 | Acuerdo Interino de Comercio Mercosur–Unión Europea | [ficha](leyes/27800/ficha.html) | [informe](leyes/27800/informe.html) | [cuadro](leyes/27800/cambios.html) | [json](leyes/27800/ley.json) |
 | 27801 | Régimen Penal Juvenil | [ficha](leyes/27801/ficha.html) | [informe](leyes/27801/informe.html) | [cuadro](leyes/27801/cambios.html) | [json](leyes/27801/ley.json) |
 | 27802 | Modernización laboral | [ficha](leyes/27802/ficha.html) | [informe](leyes/27802/informe.html) | [cuadro](leyes/27802/cambios.html) | [json](leyes/27802/ley.json) |
+| 27803 | Convenio con Austria para evitar la doble imposición | [ficha](leyes/27803/ficha.html) | [informe](leyes/27803/informe.html) | [cuadro](leyes/27803/cambios.html) | [json](leyes/27803/ley.json) |
 | 27804 | Glaciares (modificación de la ley 26.639) | [ficha](leyes/27804/ficha.html) | [informe](leyes/27804/informe.html) | [cuadro](leyes/27804/cambios.html) | [json](leyes/27804/ley.json) |
 | 27805 | Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [cuadro](leyes/27805/cambios.html) | [json](leyes/27805/ley.json) |
 | 27815 | Acuerdo contra la pesca ilegal (Estado rector del puerto) | [ficha](leyes/27815/ficha.html) | [informe](leyes/27815/informe.html) | [cuadro](leyes/27815/cambios.html) | [json](leyes/27815/ley.json) |
@@ -72,6 +73,8 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27821 | Organización en dos Salas de la Cámara Federal de Apelaciones de Tucumán | [ficha](leyes/27821/ficha.html) | [informe](leyes/27821/informe.html) | [cuadro](leyes/27821/cambios.html) | [json](leyes/27821/ley.json) |
 | 27822 | Creación de la Sala II de la Cámara Federal de Apelaciones de Mar del Plata | [ficha](leyes/27822/ficha.html) | [informe](leyes/27822/informe.html) | [cuadro](leyes/27822/cambios.html) | [json](leyes/27822/ley.json) |
 | 27823 | Camino de Brochero: patrimonio inmaterial de la República Argentina | [ficha](leyes/27823/ficha.html) | [informe](leyes/27823/informe.html) | [cuadro](leyes/27823/cambios.html) | [json](leyes/27823/ley.json) |
+| 27824 | Tratado de extradición con Chile | [ficha](leyes/27824/ficha.html) | [informe](leyes/27824/informe.html) | [cuadro](leyes/27824/cambios.html) | [json](leyes/27824/ley.json) |
+| 27825 | Tratado de Medellín (cooperación jurídica electrónica) | [ficha](leyes/27825/ficha.html) | [informe](leyes/27825/informe.html) | [cuadro](leyes/27825/cambios.html) | [json](leyes/27825/ley.json) |
 | 27826 | Inocencia fiscal II | [ficha](leyes/27826/ficha.html) | [informe](leyes/27826/informe.html) | [cuadro](leyes/27826/cambios.html) | [json](leyes/27826/ley.json) |
 | 27827 | Héroe Nacional Brigadier Estanislao López | [ficha](leyes/27827/ficha.html) | [informe](leyes/27827/informe.html) | [cuadro](leyes/27827/cambios.html) | [json](leyes/27827/ley.json) |
 | 27828 | Zona Fría y subsidios al gas | [ficha](leyes/27828/ficha.html) | [informe](leyes/27828/informe.html) | [cuadro](leyes/27828/cambios.html) | [json](leyes/27828/ley.json) |
