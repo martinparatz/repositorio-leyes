@@ -72,6 +72,14 @@ Recorrido de formación y sanción de cada ley 27739-27842, con documentos origi
 | 27803 | Convenio con Austria para evitar la doble imposición | [ficha](leyes/27803/ficha.html) | [informe](leyes/27803/informe.html) | [cuadro](leyes/27803/cambios.html) | [json](leyes/27803/ley.json) |
 | 27804 | Glaciares (modificación de la ley 26.639) | [ficha](leyes/27804/ficha.html) | [informe](leyes/27804/informe.html) | [cuadro](leyes/27804/cambios.html) | [json](leyes/27804/ley.json) |
 | 27805 | Regularización de armas de fuego | [ficha](leyes/27805/ficha.html) | [informe](leyes/27805/informe.html) | [cuadro](leyes/27805/cambios.html) | [json](leyes/27805/ley.json) |
+| 27806 | Convenio sobre cobro internacional de alimentos para niños | [ficha](leyes/27806/ficha.html) | [informe](leyes/27806/informe.html) | [cuadro](leyes/27806/cambios.html) | [json](leyes/27806/ley.json) |
+| 27807 | Tratado de extradición con Polonia | [ficha](leyes/27807/ficha.html) | [informe](leyes/27807/informe.html) | [cuadro](leyes/27807/cambios.html) | [json](leyes/27807/ley.json) |
+| 27808 | Tratado de extradición con Costa Rica | [ficha](leyes/27808/ficha.html) | [informe](leyes/27808/informe.html) | [cuadro](leyes/27808/cambios.html) | [json](leyes/27808/ley.json) |
+| 27809 | Tratado sobre traslado de personas condenadas con Italia | [ficha](leyes/27809/ficha.html) | [informe](leyes/27809/informe.html) | [cuadro](leyes/27809/cambios.html) | [json](leyes/27809/ley.json) |
+| 27810 | Tratado de asistencia jurídica penal con Serbia | [ficha](leyes/27810/ficha.html) | [informe](leyes/27810/informe.html) | [cuadro](leyes/27810/cambios.html) | [json](leyes/27810/ley.json) |
+| 27811 | Tratado de asistencia jurídica penal con Cuba | [ficha](leyes/27811/ficha.html) | [informe](leyes/27811/informe.html) | [cuadro](leyes/27811/cambios.html) | [json](leyes/27811/ley.json) |
+| 27812 | Convenio de Nairobi sobre remoción de restos de naufragio | [ficha](leyes/27812/ficha.html) | [informe](leyes/27812/informe.html) | [cuadro](leyes/27812/cambios.html) | [json](leyes/27812/ley.json) |
+| 27813 | Acuerdo con el Convenio de Basilea sobre su centro regional | [ficha](leyes/27813/ficha.html) | [informe](leyes/27813/informe.html) | [cuadro](leyes/27813/cambios.html) | [json](leyes/27813/ley.json) |
 | 27815 | Acuerdo contra la pesca ilegal (Estado rector del puerto) | [ficha](leyes/27815/ficha.html) | [informe](leyes/27815/informe.html) | [cuadro](leyes/27815/cambios.html) | [json](leyes/27815/ley.json) |
 | 27816 | Convenio de Seguridad Social con la Confederación Suiza | [ficha](leyes/27816/ficha.html) | [informe](leyes/27816/informe.html) | [cuadro](leyes/27816/cambios.html) | [json](leyes/27816/ley.json) |
 | 27817 | Convenio de Seguridad Social con la República de San Marino | [ficha](leyes/27817/ficha.html) | [informe](leyes/27817/informe.html) | [cuadro](leyes/27817/cambios.html) | [json](leyes/27817/ley.json) |
