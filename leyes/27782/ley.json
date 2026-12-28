@@ -139,12 +139,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27782_1.1_HSN_2024-09-25_proyecto-de-ley-0045-S-2024-extracto-4-primeras-paginas.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el PDF del proyecto S-1850/24 presentado el 25/09/2024 por los senadores Luis Juez, Carmen Álvarez Rivero y Alejandra Vigo; su texto, tal como lo comunicó el Senado, está en 4.1",
+   "nota": "Proyecto de ley tal como se presentó, con sus fundamentos",
    "url": ""
   },
   {
@@ -451,12 +451,12 @@
    "codigo": "7.1",
    "etapa": "7 Sanción y publicación",
    "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN-HSN",
+   "archivo": "27782_7.1_HCDN-HSN_2024-10-01_texto-sancion-definitiva-firmado.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Falta el texto sancionado firmado; el texto publicado figura en el Boletín Oficial (7.4)",
+   "nota": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
    "url": ""
   },
   {

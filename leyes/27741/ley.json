@@ -402,12 +402,12 @@
    "codigo": "5.3",
    "etapa": "5 Cámara revisora",
    "documento": "Orden del Día de la revisora",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27741_5.3_HSN_2024-04-18_orden-del-dia-21-2024.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "Orden del Día 21/2024 del Senado: no está en la carpeta de la ley; su existencia y fecha constan en la ficha de la HCDN y en la versión taquigráfica",
+   "nota": "Orden del Día 21/2024 impreso",
    "url": ""
   },
   {
@@ -474,12 +474,12 @@
    "codigo": "7.1",
    "etapa": "7 Sanción y publicación",
    "documento": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado",
+   "fuente": "HCDN-HSN",
+   "archivo": "27741_7.1_HCDN-HSN_2024-04-18_texto-sancion-definitiva-firmado.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está el texto firmado de la sanción en la carpeta de la ley",
+   "nota": "Texto de la sanción definitiva firmado y comunicación al Ejecutivo",
    "url": ""
   },
   {

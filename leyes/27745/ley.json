@@ -280,12 +280,12 @@
    "codigo": "3.1",
    "etapa": "3 Sesión origen",
    "documento": "Orden del Día (dictamen impreso)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": null,
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27745_3.1_HSN_2021-03-18_orden-del-dia-23-2021-extracto-4-primeras-paginas.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está el impreso del dictamen del Senado (Orden del Día 23/2021 (18/03/2021))",
+   "nota": "Orden del Día del Senado impreso (Orden del Día 23/2021 (18/03/2021))",
    "url": ""
   },
   {
