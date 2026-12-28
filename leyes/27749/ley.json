@@ -172,12 +172,12 @@
    "codigo": "1.1",
    "etapa": "1 Origen",
    "documento": "Proyecto de ley con sus fundamentos",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": null,
+   "estado": "encontrado",
+   "fuente": "HSN",
+   "archivo": "27749_1.1_HSN_2013-04-16_proyecto-0015-PE-2013.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está el PDF del proyecto 0015-PE-2013 del Poder Ejecutivo; la ficha de la HCDN resume su objeto: aprobar el Acuerdo de Cooperación Técnica entre el gobierno de la República Argentina y el gobierno de la República de Filipinas",
+   "nota": "Proyecto 0037-S-2013/0015-PE-2013 tal como lo ingresó al Senado",
    "url": ""
   },
   {
