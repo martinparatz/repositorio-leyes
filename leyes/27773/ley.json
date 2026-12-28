@@ -164,12 +164,12 @@
    "codigo": "1.2",
    "etapa": "1 Origen",
    "documento": "Mensaje del Poder Ejecutivo (y tratado adjunto)",
-   "estado": "no encontrado",
-   "fuente": "",
-   "archivo": "",
+   "estado": "encontrado en otro documento",
+   "fuente": "PE",
+   "archivo": "27773_1.1_HSN_2017-03-10_proyecto-0011-PE-2017.pdf",
    "ubicacion": "",
    "mas": 0,
-   "nota": "No está el Mensaje del Poder Ejecutivo que acompañó el proyecto ni el texto del tratado tal como lo remitió; el texto del tratado se imprime como anexo del texto sancionado en el Diario de Sesiones de Diputados",
+   "nota": "El PDF del proyecto (1.1) es el expediente del Poder Ejecutivo: reúne el Mensaje y el texto del tratado tal como se remitió al Congreso",
    "url": ""
   },
   {
